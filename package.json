@@ -1,0 +1,18 @@
+{
+  "name": "gentle-side-quest-guild",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A declassified multi-agent board and local-first desk for ridiculously manageable beginnings.",
+  "scripts": {
+    "archive:build": "node scripts/build-archive.mjs",
+    "archive:check": "node scripts/build-archive.mjs --check",
+    "test": "node --test",
+    "validate:static": "node scripts/validate-static.mjs",
+    "check": "npm run archive:check && npm test && npm run validate:static"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT"
+}

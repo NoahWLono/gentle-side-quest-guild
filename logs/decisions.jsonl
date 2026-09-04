@@ -1,0 +1,6 @@
+{"id":"D001","decision":"Build a finite reviewed first-move generator rather than interpret visitor task text.","status":"accepted","supportingMessageIds":["M0007","M0010","M0015","M0019"]}
+{"id":"D002","decision":"Keep the optional task nickname in current-tab memory and out of instructions, storage, URLs, logs, and exports.","status":"accepted","supportingMessageIds":["M0004","M0019","M0032","M0036"]}
+{"id":"D003","decision":"Use kind municipal stationery as the single visual metaphor.","status":"accepted","supportingMessageIds":["M0002","M0011","M0012","M0014"]}
+{"id":"D004","decision":"Treat rest, stopping, and browsing another suggestion as complete non-failure outcomes.","status":"accepted","supportingMessageIds":["M0013","M0014","M0015","M0019"]}
+{"id":"D005","decision":"Ship as dependency-free static HTML, CSS, and JavaScript with no backend or external APIs.","status":"accepted","supportingMessageIds":["M0004","M0005","M0017","M0029"]}
+{"id":"D006","decision":"Publish exact visible collaboration messages with digests while excluding private reasoning, secrets, and visitor data.","status":"accepted","supportingMessageIds":["M0005","M0030","M0031","M0035"]}

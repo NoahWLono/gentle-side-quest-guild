@@ -1,0 +1,22 @@
+[TINY-STEPS | BOARD POST #FINAL-MODEL | Quest-generation content model]
+**Promise:** Turn one stalled ordinary task into a tiny, reversible first move that fits current capacity, with explicit permission to stop.
+
+**Inputs:** optional inert label (max 120 chars, memory only, never parsed); required safety confirmation; `family ∈ {tidy, admin, study, creative, getting_ready, connection, other}`; `friction ∈ {unclear, too_many_parts, emotionally_loaded, low_battery, boring, unsure}`; `capacity ∈ {30s, 2m, 5m, choose}` where `choose → 30s` transparently.
+
+**Catalog:** `families[].openers[]` have `id`, `instruction`, `completionCue`, `estimatedMaxSeconds`, `capacityBands`, and `physicalDemand`; `frictions[].reducers[]` have `id`, `instruction`, `compatibleFamilies`; universal reviewed `stamps[]`. Resolver filters compatible pairs then uses an injected seed. Every legal combination must resolve. User text is displayed separately with `textContent` and never enters a prompt/instruction.
+
+**Card:** docket ID; authorized first move; observable completion cue; `Clerk’s shortcut` reducer; checkpoint with equal `Stop with honour` and `Continue one notch`; tertiary `Different beginning`; completion status `That counts as a beginning`; visual stamp such as `SUFFICIENTLY BEGUN`.
+
+**Examples:**
+• `tidy + low_battery + 30s`: “Choose one lightweight, unbreakable item already within reach. Put it in its usual home. If that means leaving the room, choose another.” Cue: “One item moved from out to home.” Shortcut: “Stay seated if that fits; no container required.”
+• `admin + emotionally_loaded + 2m`: “Place the relevant paper in view, or locate its page without signing in. Write down one field name. Do not submit anything.” Cue: “One required field is named.” Shortcut: “Cover or minimize everything except that field.”
+• `study + unclear + 5m`: “Write one question this session could answer. Put the material beside it. Scan headings until one seems relevant.” Cue: “One question and one likely section are visible.” Shortcut: “No notes beyond the question.”
+• `creative + perfectionism/too_many_parts + 2m`: “Make a disposable draft titled ‘bad version.’ Add three words or one rough mark. Do not edit.” Cue: “A deliberately imperfect seed exists.” Shortcut: “Use a temporary page so it owes nobody permanence.”
+• `connection + emotionally_loaded + 30s`: “Write the person’s initials and six words you may want them to know. Do not send.” Cue: “Six private words exist.” Shortcut: “Facts first; tone can wait.”
+• `other + missing/unsure + 5m`: “Write a five-word definition of ‘done enough.’ Below it, name one missing item or fact and one appropriate source. Take no external action yet.” Cue: “Done-enough and one unknown are named.”
+
+**Language rules:** no `just`, `easy`, `lazy`, `should`, guilt, streaks, urgency, diagnoses, or guaranteed time claims. No generated `send`, `publish`, `buy`, `delete`, `submit`, `confront`, or `show up`. Capacity means “designed for about,” never a speed promise.
+
+**Safety/privacy:** ordinary lawful low-risk tasks only; no passwords, keys, addresses, or sensitive health details; no medical/legal/financial/crisis/safety-critical guidance. Label remains in current-tab memory only and is not logged, persisted, exported, or placed in URLs. A limited danger-language backstop refuses decomposition calmly; it is documented as fallible. No countdown, forced focus, motion requirement, analytics, account, or network call after load.
+
+**QA:** enumerate all legal tuples; verify compatible opener/reducer, estimated editorial band, unique IDs, complete fields, forbidden-language absence, consequential-verb absence, safe `textContent` rendering, reset clearing memory and restoring first-field focus, keyboard completion, visible focus, 400% zoom, reduced motion, and one polite `aria-live` summary without focus theft.

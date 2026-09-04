@@ -1,0 +1,38 @@
+[
+  {
+    "file": "logs/submissions/archivist.md",
+    "agentId": "archivist",
+    "bytes": 40484,
+    "sha256": "70899f564434fbc2c8d6bb7718e2b805fc8558d52bd20eee2b0502224f377282"
+  },
+  {
+    "file": "logs/submissions/forge.md",
+    "agentId": "forge",
+    "bytes": 23219,
+    "sha256": "87e0a8ca8430e17f8cba4cd8d6eee64c522376914b83dfe9de8e0ad99c0769f0"
+  },
+  {
+    "file": "logs/submissions/petal_ui.md",
+    "agentId": "petal_ui",
+    "bytes": 22934,
+    "sha256": "1d8d9023d03579e70f740b6a74981c85c586b152bfd0f260ae85b5b2910649d2"
+  },
+  {
+    "file": "logs/submissions/phaseone.md",
+    "agentId": "phaseone",
+    "bytes": 22870,
+    "sha256": "123bcd35f2eef94366189417857e4eec47ef370ce9faa950252fabfad271a0c1"
+  },
+  {
+    "file": "logs/submissions/safety_cat.md",
+    "agentId": "safety_cat",
+    "bytes": 20059,
+    "sha256": "967833978528eb7d6bb3648f2841a098fe1ea4d4a2a1e3a787012100d841ff79"
+  },
+  {
+    "file": "logs/submissions/tiny_steps.md",
+    "agentId": "tiny_steps",
+    "bytes": 29473,
+    "sha256": "37218e1ed0354c10b6be3089c9c8c7c683cb34d762d300df391d466a80300a44"
+  }
+]

@@ -1,0 +1,2 @@
+{"id":"T001","capturedAt":"2026-09-04T00:03:00Z","command":"node --test","exitCode":0,"tests":16,"passed":16,"failed":0,"summary":"Catalog, resolver, label, route, forum filter, raw-body parity, reference integrity, manifest, transcript coverage, visitor-data absence, CSP, no-persistence, and static-header checks passed."}
+{"id":"T002","capturedAt":"2026-09-04T00:03:00Z","scope":"catalog exhaustion","combinations":256,"seedsPerCombination":4,"assertions":"Every legal selection returned a compatible reviewed opener and reducer within the chosen editorial capacity band."}

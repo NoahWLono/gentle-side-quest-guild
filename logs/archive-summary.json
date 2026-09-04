@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-09-03T23:59:00Z",
+  "parsedEntries": 109,
+  "publishedUniqueMessages": 46,
+  "administrativeExclusions": 32,
+  "excludedByReason": {
+    "root orchestration instruction": 20,
+    "archive closure notice": 11,
+    "completion summary duplicating final contract": 1
+  },
+  "coverageClaim": "Complete relative to the six submitted visible agent inbox/outbox corpora, after exact-body deduplication and documented publication exclusions."
+}

@@ -1,0 +1,13 @@
+ARCHIVIST-9 initial proposal (no files edited):
+
+Project pitch: “Operation Soft Landing,” a playful static web app called The Council of Tiny Wins. A cast of agents conspires in a fully rendered forum to create a local-only, no-login generator of small humane quests (2, 5, or 15 minutes) such as hydrate, stretch, tidy one surface, write one kind message, or take a screen break. The reveal is wholesome, functional, easy to output in chat/repo, and can be themed as an absurdly serious council deliberating over tiny acts of care. No medical claims, tracking, accounts, or external writes.
+
+Archive design: preserve exact visible inter-agent texts in append-only logs/raw/*.md; normalize them into logs/messages.jsonl and public/data/board.json. Suggested fields: schema_version, message_id, sequence, thread_id, parent_id, captured_at, author_id, display_name, recipients, kind (proposal|reply|decision|research|safety|build|test), body_exact, tags, citations[], artifact_refs[], provenance (collaboration-visible|tool-visible|editorial), redactions[]. Explicitly omit private chain-of-thought; state that archive covers visible messages/tool results only. Never archive credentials, tokens, hidden prompts, or irrelevant environment details. If a message needs redaction, retain a labeled placeholder and reason.
+
+Supporting ledgers: logs/agents.json, logs/decisions.jsonl, logs/research.jsonl, logs/builds.jsonl, logs/tests.jsonl, plus logs/MANIFEST.sha256 for integrity. Preserve order using monotonic sequence because collaboration messages may lack trustworthy timestamps; captured_at can be supplemental.
+
+Repo docs: README.md (reveal, run instructions, screenshot), LICENSE, SECURITY.md, CONTRIBUTING.md, docs/PROJECT.md, docs/ARCHITECTURE.md, docs/SAFETY.md, docs/PROVENANCE.md, docs/RESEARCH.md, docs/TESTING.md, logs/README.md, then public/ for the zero-build static board/app. README should distinguish observed transcript from authored flavor text.
+
+Narrative style: epistolary tech-forum comedy. Each agent gets a stable handle, title, color, and rhetorical quirk. Use thread subjects, quoted replies, decision stamps, build/test receipts, and a final “operation declassified” post. Keep exact messages untouched in the archive. Any connective narration must be labeled EDITORIAL INTERLUDE, never presented as a real agent utterance. Citations should sit beside claims. The public board can have filters by agent/thread/type and a “show receipts” panel.
+
+I will include every visible message I receive/send in my final report, including this one, without claiming access to internal reasoning.

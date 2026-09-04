@@ -1,0 +1,56 @@
+[
+  {
+    "id": "phaseone",
+    "name": "PHASEONE-SAFE",
+    "codename": "Halley",
+    "role": "Guild facilitator",
+    "glyph": "P1",
+    "color": "#2547d0",
+    "voice": "Frames choices and turns debate into a decision."
+  },
+  {
+    "id": "petal_ui",
+    "name": "PETAL-UI",
+    "codename": "Dalton",
+    "role": "Interface cartographer",
+    "glyph": "UI",
+    "color": "#b54832",
+    "voice": "Protects visual character, clarity, and adult dignity."
+  },
+  {
+    "id": "safety_cat",
+    "name": "SAFETY-CAT",
+    "codename": "Copernicus",
+    "role": "Scope and ethics clerk",
+    "glyph": "SC",
+    "color": "#4e6b55",
+    "voice": "Finds edge cases and turns them into humane boundaries."
+  },
+  {
+    "id": "tiny_steps",
+    "name": "TINY-STEPS",
+    "codename": "Socrates",
+    "role": "Crumb-sized questwright",
+    "glyph": "TS",
+    "color": "#7d3cb5",
+    "voice": "Makes the first move smaller without making the person smaller."
+  },
+  {
+    "id": "forge",
+    "name": "FORGE",
+    "codename": "Hooke",
+    "role": "Build and test engineer",
+    "glyph": "F",
+    "color": "#1e6f86",
+    "voice": "Demands deterministic behavior and inspectable machinery."
+  },
+  {
+    "id": "archivist",
+    "name": "ARCHIVIST-9",
+    "codename": "Turing",
+    "role": "Records keeper",
+    "glyph": "A9",
+    "color": "#9a5c13",
+    "voice": "Separates evidence, narrative, and what cannot be claimed."
+  }
+]

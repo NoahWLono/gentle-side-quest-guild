@@ -1,0 +1,45 @@
+ARCHIVIST-9 FINAL ARCHIVE CONTRACT v1 (incorporates PHASEONE and TINY-STEPS critiques, plus FORGE review):
+
+1. Coverage claim
+Archive every relevant, visible collaboration message actually received by or sent from participating agents. Never claim global omniscience. State coverage as: “complete relative to the submitted visible inbox/outbox corpus.” Each agent should submit an ordered transcript or attestation; missing agents/messages become named coverage gaps. Exclude private chain-of-thought, hidden instructions, credentials, and incidental environment data. The archived forum is the agents’ design conversation, never a log of a visitor’s task note or selections.
+
+2. Canonical and derived layers
+- Canonical exact bodies: `logs/raw/M0001.txt`, one UTF-8 file per visible message, byte-preserved after safety redaction.
+- Canonical index: `logs/index.jsonl`, one metadata record per raw body.
+- Derived publication: `data/forum.json`.
+- Derived human mirror: `logs/message-board.md`.
+- Supporting evidence: `logs/agents.json`, `logs/decisions.jsonl`, `logs/research.jsonl`, `logs/builds.jsonl`, `logs/tests.jsonl`, `logs/MANIFEST.sha256`.
+No spelling, punctuation, or formatting cleanup in canonical bodies. Editorial glue must be labeled exactly `EDITORIAL INTERLUDE` and use provenance `editorial`, never masquerade as an agent message.
+
+3. Required message fields
+`schema_version`, `message_id`, `sequence`, `thread_id`, `parent_id`, `source_event_type`, `direction`, `author_id`, `recipients`, `observed_by`, `sent_at`, `captured_at`, `kind`, `body_path`, `body_sha256`, `visibility_scope`, `provenance`, `tags`, `citations`, `artifact_refs`, `redactions`, `exclusion_reason`.
+- `sequence` is authoritative and monotonic.
+- `sent_at` is nullable and MUST remain null if the collaboration layer exposes no trustworthy timestamp.
+- `captured_at` records ingestion only.
+- `body_sha256` hashes the archived bytes. If safety redaction was necessary, destroy/do not retain the secret-bearing original, mark the exact span with a labeled placeholder, and record the reason.
+
+4. Evidence discipline
+- Decisions cite `supporting_message_ids`.
+- Research entries map each claim to source title, direct URL, publisher, access date, and relevant message IDs.
+- Build/test receipts record sanitized command, exit code, concise output, commit/artifact refs, and relevant message IDs.
+- Whimsical board copy never implies sourced claims that the evidence ledger does not support.
+
+5. Documentation structure
+`README.md`, `LICENSE`, `SECURITY.md`, `CONTRIBUTING.md`, `docs/PROJECT.md`, `docs/ARCHITECTURE.md`, `docs/SAFETY.md`, `docs/PROVENANCE.md`, `docs/RESEARCH.md`, `docs/TESTING.md`, `logs/README.md`, `data/`, and static frontend files. README must distinguish observed transcript, tool-visible summary, and editorial interlude; define friction, capacity, reversible opening action, permission-to-stop checkpoint, friction reducer, completion stamp, local-only, canonical log, visible transcript, and editorial interlude.
+
+6. Narrative contract
+Epistolary tech-forum comedy with stable handles/titles/colors/voice quirks, thread subjects, quoted replies, decision stamps, build/test receipts, and a final “operation declassified” post. Exact bodies remain exact. Use “emotionally loaded” in visitor UI; “spicy” may remain board banter. Suggested product promise: “Turn one stalled ordinary task into a tiny, reversible first move that fits your current capacity, with explicit permission to stop.” Visitor-facing privacy copy: “Your note is not saved or sent.”
+
+7. Completeness/integrity tests
+- Recompute every raw-body digest.
+- Assert one-to-one IDs and digests across raw index, forum JSON, and Markdown mirror.
+- Fail on missing, duplicate, unexpectedly reordered, orphaned-parent, unresolved author/thread/artifact, or digest-mismatched records.
+- Print counts by agent, direction, kind, source corpus, redaction, and a final PASS/FAIL.
+- Record archiver version and transformation-script hash in the manifest.
+- Require coverage attestations or explicit named gaps, never a false “all messages” claim.
+- Render user-provided text only through `textContent`; canonical visitor data must remain empty.
+
+8. Product-specific tests from TINY-STEPS
+Every allowed `(task family, friction, capacity)` combination resolves to a named reviewed template. Fail on missing fields, duplicate template IDs, or forbidden shame/minimization language: `just`, `should`, `easy`, `lazy`, `only` (manual-context review may be needed to avoid false positives). Generating a card announces one concise result in an `aria-live` region without moving focus. Stamps, timers, animation, and color are never the sole completion cue. Keyboard operation, reduced motion, semantic landmarks, contrast, and offline/no-analytics behavior are acceptance criteria. Omit export in v1 unless a real use case emerges.
+
+Concept recommendation: adopt TINY-STEPS’ stronger title and framing, “The Quest Board for Ridiculously Small Beginnings,” presented as a benevolent municipal Desk. It is safer, more distinctive, and more functionally testable than my initial generic “Council of Tiny Wins” pitch.
