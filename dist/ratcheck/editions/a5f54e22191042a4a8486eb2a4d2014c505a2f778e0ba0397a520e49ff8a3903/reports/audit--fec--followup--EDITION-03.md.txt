@@ -1,0 +1,47 @@
+# Supplemental employee filing audit, edition 3
+
+On December 11, 2026, RatCheck checked all 45,139,731 lines of ActBlue’s original midyear 2025 report. The filing contains all **407 distinct receipts** sought. Ten also appear in the frozen Anthropic table. All 407 match the baseline date and signed amount and name the committee credited by the baseline. ActBlue filed the receipts. The ultimate campaign's receipt of the money remains unresolved by this filing. [Whole-filing audit with row dispositions](edition-03.ndjson) · [Original FEC report 1909062](https://docquery.fec.gov/dcdev/posted/1909062.fec)
+
+## Employer attribution
+
+The upstream matched-employee table attributes 397 of these receipts to Nvidia and ten to Anthropic. All 407 baseline employer strings reproduce the original filed strings. For 399 receipts, the filing uses a company name recognized by the existing strict comparator. Eight Nvidia-coded receipts require qualification.
+
+| Replay rows | What the receipt says | Audit disposition |
+| --- | --- | --- |
+| 3030 | The employer field explicitly identifies a contractor. | Contractor or other employer. Direct Nvidia employment is unverified. |
+| 2706 | The employer field contains a job title and the occupation field contains Nvidia. | Possible field swap. |
+| 2716–2720, 2723 | The employer field contains a spelling variant outside the comparator’s accepted set. | Manual review. |
+
+Six spelling variants, the possible field swap and the contractor designation remain visible in the source-line comparisons. The report supplies self-reported employment details. These lines have not been used to change historical baseline amounts or infer the donor’s political views. [Filed-line checks from the standalone FEC document](spot-checks-03.json) · [Original audit comparator](../reconcile.py)
+
+## Coverage
+
+| Measure | Through supplement 2 | Added here | Through supplement 3 |
+| --- | ---: | ---: | ---: |
+| Whole original filings read and hashed | 1,033 | 1 | 1,034 of 1,138 |
+| Frozen employee rows located on Schedule A or Form 6 | 1,262 | 10 | 1,272 of 1,317 |
+| Frozen rows matching date, amount and filing committee | 1,233 | 0 | 1,233 |
+| Matched employee replay rows located on Schedule A or Form 6 | 2,514 | 407 | 2,921 of 4,548 |
+| Replay rows matching date, amount and filing committee | 2,442 | 0 | 2,442 |
+
+The unchanged strict-match counts reflect the difference between ActBlue’s filing committee ID and the committee named on an earmark. Ten frozen rows and their counterparts in the replay table refer to the same ten receipts. Of the 123 initially oversized documents, 104 still await whole-file review. Thirty frozen rows point to those documents and 15 have no resolved electronic pointer. The intentional selection of a high-volume conduit report limits generalization about employee-attribution accuracy. This edition evaluates one filing version and makes no determination about later amendments, refunds, transfers or final delivery. [Previous edition](EDITION-02.md)
+
+## Source verification
+
+Among the ten outstanding oversized filings with frozen pointers, 1909062 had the most unresolved replay rows. The FEC daily ZIP dated July 31, 2025 contains the complete numbered filing. A bounded HTTP reader obtained its central directory, local header and selected member. It requested 1,032,953,133 archive bytes including 1,032,804,671 compressed member bytes and streamed 10,276,289,703 uncompressed filing bytes. The body passed the archive CRC-32 check, `3b0a72d1`. Its complete SHA-256 is `1d406ec9a830ca91c7ed5ad8a0da20f3e1007a7368614d6309506a86c9b246af`. [Official daily archive](https://www.fec.gov/files/bulk-downloads/electronic/20250731.zip) · [FEC bulk data directory](https://www.fec.gov/data/browse-data/?tab=bulk-data)
+
+Each disposition includes its physical line number, zero-based inclusive byte offsets and SHA-256 over the exact line bytes, including the line ending when present. A second retrieval checked the standalone FEC file using these offsets for all ten frozen rows, ten evenly spaced located replay rows and the eight replay rows flagged for employer review. The samples overlap. The 27 table-level checks cover 26 distinct filed lines. All returned the stored line checksum, transaction identifier and whole-report length. A fresh field comparison from the standalone file reproduced all 27 dispositions. [Independent comparisons](spot-checks-03.json) · [Reader and sampling code](daily_zip.py)
+
+## Reproduce
+
+The whole-file command caps archive response bodies at 1,100 MiB. The line-only command uses the published offsets and requests about six KB of original filing content. Each command expects a new output path.
+
+```sh
+python -m audit.fec.followup.daily_zip --out /tmp/ratcheck-edition-03.ndjson
+python -m audit.fec.followup.daily_zip --check-lines audit/fec/followup/edition-03.ndjson --out /tmp/ratcheck-spot-03.json
+cmp /tmp/ratcheck-spot-03.json audit/fec/followup/spot-checks-03.json
+python -m audit.fec.followup.run --db /tmp/ratcheck-edition-03.sqlite --budget-mib 0
+python -m unittest discover -s tests -p 'test_fec*.py'
+```
+
+Compare the whole-filing payload and digest with the published record. Retrieval timestamps reflect the new run. The raw filing is never written to disk. Changes to primary bytes require a new edition and a documented comparison.

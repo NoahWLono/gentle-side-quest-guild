@@ -2,6 +2,8 @@
 
 ## 2026-12-11
 
+The sixth edition adds eight Senate witness submissions, three annual Schedule I recipient disclosures and a whole-file audit of 407 distinct ActBlue receipts. Every archived PNG in the four earlier figure exceptions now reproduces byte for byte. The dedicated-fork collector can migrate verified public data before its first release. [Witness evidence](research/communications/README.md) · [Schedule I audit](audit/institutional_followup/README.md) · [FEC supplement](audit/fec/followup/EDITION-03.md) · [Figure replay](audit/figure_validation/README.md)
+
 The fifth edition retains two consecutive live collection runs. Four amendment-level rolls on H.R. 4346 add 1,060 recorded member choices. Legislative versions, amendments and chamber questions now link to their original documents. The calendar coverage view distinguishes records observed during a reporting period from dated activity identified afterward. House disclosure review preserves prior lines when a replacement PDF is unreadable. [Legislative audit](research/congress-legislation/README.md) · [Period definitions](docs/evidence.md)
 
 The fourth edition adds four fully audited FEC filings and 312 range checks, plus seven LD-203 headers and four separately verified contribution lines. The graph now distinguishes activities on quarterly LD-2 reports from prospective or current issues on LD-1 registrations. The SEC audit documents where RatCheck searched for Anthropic’s Form D identity. The public December research proposal has a verified pre-observation timestamp. [FEC supplement](audit/fec/followup/EDITION-02.md) · [LD-203 filings](research/ld203/README.md) · [SEC search](audit/sec-issuer/README.md) · [Protocol publication](research/protocols/RC-2027-01/README.md)

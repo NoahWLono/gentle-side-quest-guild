@@ -1,0 +1,80 @@
+{
+  "type": "local-live-restart-drill",
+  "published_input_edition": "2026-12-11.4",
+  "published_output_edition": "2026-12-11.5",
+  "runs": [
+    {
+      "collector_revision": "77c7040e4e60ece5f30df5199c024e54232b7984",
+      "run_day": "2026-12-11",
+      "effective_cadence": [
+        "daily"
+      ],
+      "input": {
+        "archive_sha256": "890ca82e82eab766916b18938cc49851d39623aad52b467894223ac97b2ebf47",
+        "ledger_manifest_sha256": "54613fd3c5cd8fa2a4c845eddf95ecbd6a75beec71941b1aea202ffc09bde974",
+        "active_records": 2185,
+        "historical_revisions": 2185,
+        "source_checks": 481
+      },
+      "output": {
+        "archive_sha256": "249b17d1d58a7f9812e6b951ec6378841669d24b92416d56fb0f04fc7ade8df2",
+        "ledger_manifest_sha256": "02e418206f3f989731d9cf09c83eca9c58e5c8ab77c58cb92c0352a798505d81",
+        "active_records": 2211,
+        "historical_revisions": 3047,
+        "source_checks": 524
+      },
+      "new_revisions": 862,
+      "change_counts": {
+        "citation_changed": 8,
+        "first_seen": 26,
+        "reobserved": 828
+      },
+      "comparison_implementation": "78d0db17ddb681bb3acdb9cc23b09522f6eae816",
+      "adapter_process_failures": [],
+      "source_status_counts": {
+        "blocked": 3,
+        "ok": 135,
+        "partial": 7
+      }
+    },
+    {
+      "collector_revision": "8767118856f858c682d93aa2646de284feeac530",
+      "run_day": "2026-12-11",
+      "effective_cadence": [
+        "daily"
+      ],
+      "input": {
+        "archive_sha256": "249b17d1d58a7f9812e6b951ec6378841669d24b92416d56fb0f04fc7ade8df2",
+        "ledger_manifest_sha256": "02e418206f3f989731d9cf09c83eca9c58e5c8ab77c58cb92c0352a798505d81",
+        "active_records": 2211,
+        "historical_revisions": 3047,
+        "source_checks": 524
+      },
+      "output": {
+        "archive_sha256": "adfd729fd1cba00de2d825d32b19e4ee7111351a40de02faa3aad9a8304cac49",
+        "ledger_manifest_sha256": "7d56664028c0e8a0796ff62ecececbcdd2d252e04a2b9502a8150c010ec165d2",
+        "active_records": 2215,
+        "historical_revisions": 3909,
+        "source_checks": 635
+      },
+      "new_revisions": 862,
+      "change_counts": {
+        "first_seen": 4,
+        "record_changed": 18,
+        "reobserved": 818
+      },
+      "comparison_implementation": "78d0db17ddb681bb3acdb9cc23b09522f6eae816",
+      "adapter_process_failures": [],
+      "source_status_counts": {
+        "blocked": 3,
+        "ok": 161,
+        "partial": 7
+      }
+    }
+  ],
+  "scope": "Two live CLI collections on the cloud computer. Each used a clean source cache and restored the preceding ZIP. The middle checkpoint was a local staging artifact; the published output retains all of its revisions and checks. Retries and individual source failures are represented in health.ndjson.",
+  "replay": {
+    "published_snapshot_sha256": "adfd729fd1cba00de2d825d32b19e4ee7111351a40de02faa3aad9a8304cac49",
+    "matches_second_live_output": true
+  }
+}

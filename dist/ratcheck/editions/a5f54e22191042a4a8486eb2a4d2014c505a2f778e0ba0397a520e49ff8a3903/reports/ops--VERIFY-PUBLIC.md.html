@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; base-uri 'none'">
+<title>Verify a public dataset release · RatCheck</title><link rel="stylesheet" href="../style.css">
+<body><header><div class="wrap topline"><a class="wordmark" href="../index.html">RatCheck</a></div></header>
+<main class="wrap report"><a class="back" href="../index.html#research">← Research library</a>
+<article><h1>Verify a public RatCheck edition</h1>
+<p>Run from a trusted checkout of the RatCheck source with Python 3.11 or later. Choose an empty or new output directory. To check the currently advertised GitHub Pages edition anonymously, use this command.</p>
+<pre>
+python -m ops.verify_public \
+  https://noahwlono.github.io/gentle-side-quest-guild/ratcheck/current.json \
+  --out /tmp/ratcheck-public-verification
+</pre>
+<p>For a particular edition, supply its full Pages URL ending in <code>/editions/&lt;catalog-sha256&gt;/</code>. Alternatively pass a saved pointer with <code>--pointer-file current.json</code>. With an independently archived hash, add <code>--expected-catalog-sha256 &lt;digest&gt;</code> to pin a pointer before any edition artifacts are accepted.</p>
+<p>The verifier checks the catalog digest, downloads and hashes all eight listed artifacts, checks the release checksum list, requests each report URL and verifies the ZIP&#x27;s internal member checksums and ledger manifest. It also compares the extracted ledger with the separately served ledger files. Successful runs retain the catalog, artifacts and a machine-readable <code>verification.json</code> with the report URLs and hashes. Report URLs without content hashes receive an HTTP availability check only. A hash copied from the same publisher establishes consistency with that edition. Independent archives provide an external reference for detecting a changed publication.</p>
+<p>Only the configured RatCheck GitHub Pages site and validated relative artifact paths are read. The downloaded source bundle remains opaque. This verifier supports the current release format. It fails if a new format introduces unfamiliar download paths or omits a required file.</p></article><a href="ops--VERIFY-PUBLIC.md.txt">Download original text</a></main></body></html>

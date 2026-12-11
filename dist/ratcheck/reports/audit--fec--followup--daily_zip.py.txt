@@ -1,0 +1,252 @@
+"""Verify a selected whole FEC filing from an official daily ZIP, in bounded memory."""
+import argparse
+from collections import defaultdict
+from decimal import Decimal
+import hashlib
+import io
+import json
+from pathlib import Path
+import re
+import urllib.request
+import zipfile
+
+from ratcheck.ledger import canonical
+from . import run
+
+# This selection is fixed before inspecting transaction dispositions. It maximizes
+# initially unresolved replay pointers among the ten remaining frozen-row filings.
+FILING = "1909062"
+DAY = "20250731"
+BUDGET = 1100 * run.MIB
+MAX_SOURCE_BYTES = 11_000_000_000
+MAX_DIRECTORY = 8 * run.MIB
+
+
+class ArchiveRanges(io.RawIOBase):
+    """Seekable bounded HTTP reader. ZIP metadata and the chosen member alone are read."""
+
+    def __init__(self, day, budget):
+        self.url = f"https://www.fec.gov/files/bulk-downloads/electronic/{day}.zip"
+        self.pos = 0
+        self.used = 0
+        self.budget = budget
+        self.stream = None
+        self.stream_end = 0
+        request = urllib.request.Request(self.url, method="HEAD", headers={"Accept-Encoding": "identity"})
+        with urllib.request.urlopen(request, timeout=30) as res:
+            self.size = int(res.headers["Content-Length"])
+            self.etag = res.headers["ETag"]
+            self.endpoint = res.url
+        if self.size <= 0 or not re.fullmatch(r'"[^"\s]{1,200}"', self.etag):
+            raise ValueError("Missing archive size or strong ETag")
+
+    def tell(self):
+        return self.pos
+
+    def seekable(self):
+        return True
+
+    def seek(self, offset, whence=io.SEEK_SET):
+        pos = (0, self.pos, self.size)[whence] + offset
+        if not 0 <= pos <= self.size:
+            raise OSError("Seek outside archive")
+        if self.stream and self.pos != pos:
+            self.stream.close()
+            self.stream = None
+        self.pos = pos
+        return pos
+
+    def fetch(self, size):
+        if self.used + size > self.budget or size <= 0 or self.pos + size > self.size:
+            raise ValueError("Invalid or over-budget archive range")
+        expected = f"bytes {self.pos}-{self.pos+size-1}/{self.size}"
+        req = urllib.request.Request(self.endpoint, headers={
+            "If-Match": self.etag, "Range": f"bytes={self.pos}-{self.pos+size-1}", "Accept-Encoding": "identity"})
+        response = urllib.request.urlopen(req, timeout=90)
+        if (response.status != 206 or response.headers.get("ETag") != self.etag
+                or response.headers.get("Content-Range") != expected
+                or int(response.headers.get("Content-Length", -1)) != size
+                or response.headers.get("Content-Encoding", "identity") != "identity"):
+            response.close()
+            raise ValueError("Changed, encoded or incomplete archive range")
+        self.used += size
+        return response
+
+    def begin_member(self, size):
+        # ZipExtFile has consumed and validated the local file header. The stream
+        # begins exactly at the compressed body and ends before the next member.
+        self.stream = self.fetch(size)
+        self.stream_end = self.pos + size
+
+    def read(self, n=-1):
+        n = self.size-self.pos if n < 0 else min(n, self.size-self.pos)
+        if not n:
+            return b""
+        if self.stream is None:
+            if n > MAX_DIRECTORY:
+                raise ValueError("Unexpectedly large ZIP metadata")
+            with self.fetch(n) as response:
+                raw = response.read(n + 1)
+        else:
+            if self.pos+n > self.stream_end:
+                raise ValueError("Read crosses selected member")
+            raw = self.stream.read(n)
+        if len(raw) != n:
+            raise ValueError("Short archive response")
+        self.pos += n
+        return raw
+
+    def close(self):
+        if self.stream:
+            self.stream.close()
+        super().close()
+
+
+def add_line_evidence(hit, line, first_byte, original):
+    fields = [v.strip().strip('"') for v in line.decode("latin1").rstrip("\r\n").split("\x1c")]
+    hit.update(first_byte=first_byte, last_byte=first_byte + len(line) - 1,
+               line_sha256=hashlib.sha256(line).hexdigest(), schedule=fields[0])
+    if not fields[0].startswith("SA") or len(fields) <= 43:
+        return
+    named = set(re.findall(r"\((C\d{8})\)", fields[22] + " " + fields[43]))
+    if re.fullmatch(r"C\d{8}", fields[25]):
+        named.add(fields[25])
+    hit.update(
+        filing_committee_id=fields[1],
+        attributed_committee_id=original.get("donor_filing_committee_id", original.get("committee_id")),
+        committee_ids_named_on_line=sorted(named),
+        same_date=fields[19] == original["date"].replace("-", ""),
+        same_signed_amount=Decimal(fields[20]) == Decimal(original.get("usd", original.get("dollars"))),
+    )
+
+
+def compare_member(stream, wanted):
+    digest = hashlib.sha256()
+    offset = lines = 0
+    pending = b""
+    found = defaultdict(list)
+    originals = {(table, number): original for group in wanted.values() for table, number, original in group}
+    while True:
+        raw = stream.read(4 * run.MIB)
+        digest.update(raw)
+        block = pending + raw
+        if not block:
+            break
+        used, new_lines, hits = run.scan(block, 0, lines, wanted, not raw)
+        if offset+used > MAX_SOURCE_BYTES:
+            raise ValueError("Filing expanded beyond the source budget")
+        if hits:
+            at_line = defaultdict(list)
+            for hit in hits:
+                at_line[hit["physical_line"]].append(hit)
+            start = 0
+            for number, line in enumerate(block[:used].split(b"\n"), lines+1):
+                end = start+len(line)
+                if end < used:
+                    end += 1
+                for hit in at_line.get(number, ()):
+                    key = (hit["table"], hit["baseline_row"])
+                    add_line_evidence(hit, block[start:end], offset + start, originals[key])
+                    found[key].append(hit)
+                start = end
+        offset += used
+        lines = new_lines
+        pending = block[used:]
+        if not raw:
+            break
+    dispositions = []
+    for tx, entries in sorted(wanted.items()):
+        for table, n, _ in entries:
+            hits = found[(table, n)]
+            if len(hits) == 1:
+                dispositions.append(hits[0])
+            else:
+                dispositions.append(dict(table=table, baseline_row=n, transaction_id=tx, occurrences=hits,
+                                         status="duplicate_id" if hits else "id_not_found"))
+    return offset, lines, digest.hexdigest(), dispositions
+
+
+def collect():
+    wanted = run.targets()[FILING]
+    with ArchiveRanges(DAY, BUDGET) as remote, zipfile.ZipFile(remote) as archive:
+        name = FILING+".fec"
+        matches = [info for info in archive.infolist() if info.filename == name]
+        if len(matches) != 1:
+            raise ValueError("Expected one exact numbered filing in central directory")
+        info = matches[0]
+        if (info.compress_type != zipfile.ZIP_DEFLATED or info.flag_bits & 1
+                or not 0 < info.file_size <= MAX_SOURCE_BYTES):
+            raise ValueError("Unexpected ZIP member type or expanded size")
+        with archive.open(info) as member:
+            compressed_start = remote.tell()
+            remote.begin_member(info.compress_size)
+            size, count, digest, dispositions = compare_member(member, wanted)
+        if size != info.file_size or remote.tell() != compressed_start+info.compress_size:
+            raise ValueError("Incomplete compressed or expanded member")
+        payload = dict(category="fec_audit_complete", sha256_scope="entire original filing", source_bytes=size,
+                       physical_lines=count, dispositions=dispositions, archive_url=remote.url,
+                       archive_etag=remote.etag, archive_bytes=remote.size, archive_member=name,
+                       member_compressed_first_byte=compressed_start, member_compressed_bytes=info.compress_size,
+                       member_crc32=f"{info.CRC:08x}", archive_requested_bytes=remote.used)
+    when = run.stamp()
+    record = dict(id="whole_report", kind="disclosure", filing_id=FILING, retrieved_at=when,
+                  source_url=f"https://docquery.fec.gov/dcdev/posted/{FILING}.fec",
+                  document_sha256=digest, verification="reported", payload=payload)
+    return dict(source=run.SOURCE+"_"+FILING, checked_at=when, status="ok",
+                detail="Whole filing decompressed from FEC daily ZIP, CRC checked, hashed and compared to frozen pointers.",
+                checkpoint=canonical(dict(complete=True, offset=size, lines=count, size=size)), records=[record])
+
+
+def verify_lines(record, wanted=None):
+    """Check every frozen hit, flagged employer attribution and up to ten spaced replay rows."""
+    filing = record["filing_id"]
+    if wanted is None:
+        wanted = run.targets()[filing]
+    rows = record["payload"]["dispositions"]
+    frozen = sorted((r for r in rows if r["table"]=="frozen_employee_gifts" and "physical_line" in r),
+                    key=lambda r: r["baseline_row"])
+    replay = sorted((r for r in rows if r["table"]=="employee_lines" and "physical_line" in r),
+                    key=lambda r: r["baseline_row"])
+    if len(replay) > 10:
+        sample = {i*(len(replay)-1)//9 for i in range(10)}
+        replay = [r for i, r in enumerate(replay) if i in sample or r.get("attribution")!="company_employer_field"]
+    checks = []
+    etag = None
+    for row in frozen+replay:
+        raw, size, etag, url = run.get_range(filing, row["first_byte"], row["last_byte"], etag)
+        if size != record["payload"]["source_bytes"] or hashlib.sha256(raw).hexdigest() != row["line_sha256"]:
+            raise ValueError("Original FEC report differs from the daily ZIP evidence")
+        fields = [v.strip().strip('"') for v in raw.decode("latin1").rstrip("\r\n").split("\x1c")]
+        if len(fields) < 3 or fields[2] != row["transaction_id"]:
+            raise ValueError("Expected transaction identifier on the independently retrieved line")
+        table, number = row["table"], row["baseline_row"]
+        original = next(r for t, n, r in wanted[fields[2]] if (t,n) == (table,number))
+        check = run.verify_row(table, original, fields, set())
+        check.update(table=table, baseline_row=number, transaction_id=fields[2], physical_line=row["physical_line"])
+        add_line_evidence(check, raw, row["first_byte"], original)
+        if check != row:
+            raise ValueError("Original filing fields differ from the reviewed disposition")
+        checks.append({k:row[k] for k in ("table", "baseline_row", "physical_line", "transaction_id",
+                                            "first_byte", "last_byte", "line_sha256")})
+    if not checks:
+        raise ValueError("No lines available for independent comparison")
+    return dict(filing_id=filing, source_url=url, source_bytes=size, etag=etag, line_checks=checks)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--out", type=Path, required=True)
+    parser.add_argument("--check-lines", type=Path, help="Read a saved batch and check sampled lines at docquery")
+    args = parser.parse_args()
+    if args.check_lines:
+        record = json.loads(args.check_lines.read_bytes())["records"][0]
+        result = verify_lines(record)
+    else:
+        result = collect()
+    # A failed retrieval never replaces an earlier reviewed result.
+    with args.out.open("x") as stream:
+        stream.write(canonical(result)+"\n")
+
+
+if __name__ == "__main__":
+    main()

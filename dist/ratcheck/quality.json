@@ -1,15 +1,15 @@
 {
   "by_verification": {
-    "reported": 2189,
+    "reported": 2201,
     "unresolved": 26
   },
   "collection_sources_latest_status": {
     "blocked": 3,
-    "ok": 161,
-    "partial": 7
+    "ok": 162,
+    "partial": 9
   },
   "counts": {
-    "current_records": 2215,
+    "current_records": 2227,
     "financial_records": 728,
     "unknown_amount": 0,
     "unknown_disclosure_date": 608,
@@ -110,6 +110,7 @@
     "fec_large_filing_audit_1829586": 3,
     "fec_large_filing_audit_1856467": 3,
     "fec_large_filing_audit_1902829": 3,
+    "fec_large_filing_audit_1909062": 1,
     "fec_large_filing_audit_1940481": 5,
     "fec_large_filing_audit_1941858": 3,
     "fec_large_filing_audit_1965001": 3,
@@ -120,6 +121,7 @@
     "fec_large_filing_audit_2038132": 228,
     "fec_large_filing_audit_2038450": 75,
     "house-stock-disclosures": 5,
+    "irs-ev-usa-schedule-i": 3,
     "irs-good-ventures": 104,
     "lda-anthropic": 80,
     "lda-ld203": 11,
@@ -150,17 +152,18 @@
     "sec-nvidia-0001045810-25-000023": 1,
     "sec-nvidia-0001045810-25-000095": 1,
     "sec-nvidia-0001045810-26-000021": 1,
-    "sec-nvidia-0001045810-26-000036": 1
+    "sec-nvidia-0001045810-26-000036": 1,
+    "senate-judiciary-written-testimony": 8
   },
-  "history_records": 3909,
+  "history_records": 3921,
   "interpretation": "Smallest SHA-256 draws per stratum under a public month seed. Byte matches, field comparisons and pending reviews have separate statuses. Coverage refers only to ingested records and checked sources.",
-  "manifest_sha256": "7d56664028c0e8a0796ff62ecececbcdd2d252e04a2b9502a8150c010ec165d2",
+  "manifest_sha256": "92f25a2b4bb0d67dfb05481b2e53584b90a93d0f4b453b7228761142a1f4d869",
   "method": "ratcheck-audit-v1",
   "period": "2026-12",
   "period_reports": {
     "as_of": "2026-12-11",
     "first_check_day": "2026-12-11",
-    "manifest_sha256": "7d56664028c0e8a0796ff62ecececbcdd2d252e04a2b9502a8150c010ec165d2",
+    "manifest_sha256": "92f25a2b4bb0d67dfb05481b2e53584b90a93d0f4b453b7228761142a1f4d869",
     "periods": [
       {
         "cadence": "weekly",
@@ -2252,7 +2255,7 @@
   },
   "review_alerts": 0,
   "sample_results": {
-    "receipt_review_pending": 61
+    "receipt_review_pending": 63
   },
   "source_health": {
     "bluesky": {
@@ -3011,6 +3014,12 @@
       "latest_ok": "2026-12-11T03:19:07.364822Z",
       "status": "ok"
     },
+    "fec_large_filing_audit_1909062": {
+      "checked_at": "2026-12-11T04:11:40.536952Z",
+      "detail": "Whole filing decompressed from FEC daily ZIP, CRC checked, hashed and compared to frozen pointers.",
+      "latest_ok": "2026-12-11T04:11:40.536952Z",
+      "status": "ok"
+    },
     "fec_large_filing_audit_1940481": {
       "checked_at": "2026-12-11T03:19:57.614951Z",
       "detail": "All source bytes hashed; row-level audit dispositions available.",
@@ -3068,6 +3077,12 @@
     "house-stock-disclosures": {
       "checked_at": "2026-12-11T03:56:33.000000Z",
       "detail": "Partial direct NVDA security search. Opaque scans, unresolved filings, amendments and unsampled PDFs require separate review. 43/3972 indexed reports checked.",
+      "latest_ok": null,
+      "status": "partial"
+    },
+    "irs-ev-usa-schedule-i": {
+      "checked_at": "2026-12-11T04:11:36.054501Z",
+      "detail": "Checked three selected domestic organization lines from a 48-row Schedule I against the IRS XML and filer PDF.",
       "latest_ok": null,
       "status": "partial"
     },
@@ -3280,6 +3295,12 @@
       "detail": "Found 15 10-K, 10-K/A and DEF 14A filings since 2020-01-01 for CIK 1045810. Source https://data.sec.gov/submissions/CIK0001045810.json",
       "latest_ok": "2026-12-11T03:10:24.429390Z",
       "status": "ok"
+    },
+    "senate-judiciary-written-testimony": {
+      "checked_at": "2026-12-11T04:10:53.000000Z",
+      "detail": "1 in-scope first-page hearing links. 8 submissions attempted and 8 parsed. Includes one historical watchlist hearing. Written evidence only. First-page title and attachment coverage is partial.",
+      "latest_ok": null,
+      "status": "partial"
     }
   },
   "strata": [
@@ -3287,7 +3308,7 @@
       "category": "fec_audit_complete",
       "ecosystems": [],
       "kind": "disclosure",
-      "population": 18,
+      "population": 19,
       "sample": [
         {
           "audit": {
@@ -3638,6 +3659,43 @@
           "retrieved_at": "2026-12-11T03:09:20.613863Z",
           "source": "registry-ev-identities",
           "source_url": "https://ev.org/",
+          "verification": "reported"
+        }
+      ],
+      "verification": "reported"
+    },
+    {
+      "category": "form_990_schedule_i_recipient_report",
+      "ecosystems": [
+        "ea"
+      ],
+      "kind": "disclosure",
+      "population": 3,
+      "sample": [
+        {
+          "audit": {
+            "status": "receipt_review_pending"
+          },
+          "document_sha256": "1f19c5bf9c102d8b1621557e7b506c17e7b22a4722a3434f7f0af58b56daee01",
+          "draw": "b1bf302575273ea09f2a65264596e1dda982a7660e671fc68f5b8c84de9d4e14",
+          "filing_id": "202601359349300640",
+          "id": "202601359349300640-schedule-i-ii-16",
+          "retrieved_at": "2026-12-11T04:11:36.054501Z",
+          "source": "irs-ev-usa-schedule-i",
+          "source_url": "https://ev.org/wp-content/uploads/2026/06/Effective-Ventures-Foundation-2024-Public-Disclosure-Copy-Website-version.pdf#page=44",
+          "verification": "reported"
+        },
+        {
+          "audit": {
+            "status": "receipt_review_pending"
+          },
+          "document_sha256": "1f19c5bf9c102d8b1621557e7b506c17e7b22a4722a3434f7f0af58b56daee01",
+          "draw": "d0ab4ed50b7cfc387ab8b243c3376b552c02ce40a2cd4b24854e81af30ee5c1f",
+          "filing_id": "202601359349300640",
+          "id": "202601359349300640-schedule-i-ii-14",
+          "retrieved_at": "2026-12-11T04:11:36.054501Z",
+          "source": "irs-ev-usa-schedule-i",
+          "source_url": "https://ev.org/wp-content/uploads/2026/06/Effective-Ventures-Foundation-2024-Public-Disclosure-Copy-Website-version.pdf#page=43",
           "verification": "reported"
         }
       ],
@@ -4342,7 +4400,7 @@
       "category": "",
       "ecosystems": [],
       "kind": "statement",
-      "population": 16,
+      "population": 24,
       "sample": [
         {
           "audit": {

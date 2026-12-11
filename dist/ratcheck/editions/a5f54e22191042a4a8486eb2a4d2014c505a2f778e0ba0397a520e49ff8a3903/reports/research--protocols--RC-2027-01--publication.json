@@ -1,0 +1,30 @@
+{
+  "protocol": "RC-2027-01",
+  "status": "public_proposal",
+  "research_source_commit": "aec53184497e48425d4fc0194c2af66dfd156c42",
+  "deploy_commit": "51206f29554762b29bcbe8451b5723d07c1228bf",
+  "deployment_url": "https://api.github.com/repos/NoahWLono/gentle-side-quest-guild/deployments/8461480976",
+  "deployment_status_url": "https://api.github.com/repos/NoahWLono/gentle-side-quest-guild/deployments/8461480976/statuses/24528480453",
+  "public_at_or_before": "2026-12-11T03:36:27Z",
+  "environment_url": "https://noahwlono.github.io/gentle-side-quest-guild/",
+  "files": [
+    {
+      "source_path": "HYPOTHESES.md",
+      "deployed_url": "https://noahwlono.github.io/gentle-side-quest-guild/ratcheck/editions/676d445b31aa136fdcba30cda2e44194fcfef0f283d8e9fce7b12aa4bd65603f/reports/HYPOTHESES.md.txt",
+      "commit_url": "https://raw.githubusercontent.com/NoahWLono/gentle-side-quest-guild/51206f29554762b29bcbe8451b5723d07c1228bf/dist/ratcheck/editions/676d445b31aa136fdcba30cda2e44194fcfef0f283d8e9fce7b12aa4bd65603f/reports/HYPOTHESES.md.txt",
+      "sha256": "13284e0d5901985591bcf896db8aee43b1dff8e51675e051fbc85c81e5d14bc5"
+    },
+    {
+      "source_path": "research/PANEL.md",
+      "deployed_url": "https://noahwlono.github.io/gentle-side-quest-guild/ratcheck/editions/676d445b31aa136fdcba30cda2e44194fcfef0f283d8e9fce7b12aa4bd65603f/reports/research--PANEL.md.txt",
+      "commit_url": "https://raw.githubusercontent.com/NoahWLono/gentle-side-quest-guild/51206f29554762b29bcbe8451b5723d07c1228bf/dist/ratcheck/editions/676d445b31aa136fdcba30cda2e44194fcfef0f283d8e9fce7b12aa4bd65603f/reports/research--PANEL.md.txt",
+      "sha256": "86ef9799f973582f3735a05e1ac50a33fc1abfc13bbcea6310b642d53d2ba22f"
+    },
+    {
+      "source_path": "audit/social/classification.md",
+      "deployed_url": "https://noahwlono.github.io/gentle-side-quest-guild/ratcheck/editions/676d445b31aa136fdcba30cda2e44194fcfef0f283d8e9fce7b12aa4bd65603f/reports/audit--social--classification.md.txt",
+      "commit_url": "https://raw.githubusercontent.com/NoahWLono/gentle-side-quest-guild/51206f29554762b29bcbe8451b5723d07c1228bf/dist/ratcheck/editions/676d445b31aa136fdcba30cda2e44194fcfef0f283d8e9fce7b12aa4bd65603f/reports/audit--social--classification.md.txt",
+      "sha256": "e02a9b34a12dcbb4010bfd8ed989650fbd75b4b12776d16f1dbcde3afe1acf41"
+    }
+  ]
+}

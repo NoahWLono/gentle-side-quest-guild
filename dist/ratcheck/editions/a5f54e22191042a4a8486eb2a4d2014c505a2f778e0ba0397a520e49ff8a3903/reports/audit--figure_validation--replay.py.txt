@@ -1,0 +1,208 @@
+#!/usr/bin/env python3
+"""Rebuild AR2, MB1 and MB2 with the pinned sources, record checks and renderer controls."""
+import argparse
+from hashlib import file_digest
+from importlib.metadata import version
+import json
+import os
+from pathlib import Path
+import platform
+import re
+import subprocess
+import sys
+import tarfile
+import tempfile
+
+from PIL import Image, ImageChops, ImageStat
+
+BASE = "21b28d83765dc225e925a9ecd3c5376c863866f4"
+STUDY = "716a06a792b3c0a23964742f62ce17b5a5ab9775"
+ENTRIES = ("AR2-anthropic-roster-in-three-cards", "MB1-chip-export-bills-map", "MB2-energy-and-commerce-bills-path")
+STUDY_INPUTS = ("data/money/member_totals.tsv", "data/money/frozen_employee_gifts.tsv")
+PACKAGE = "https://dl.google.com/linux/chrome/deb/pool/main/g/google-chrome-stable/google-chrome-stable_158.0.8127.88-1_amd64.deb"
+PACKAGE_SHA256 = "a656b2db00a8cb7f13a1d754f6aad91f84014906452c6dfb7f3ead93035da03b"
+
+
+def digest(path):
+    with path.open("rb") as stream:
+        return file_digest(stream, "sha256").hexdigest()
+
+
+def extract(root, commit, paths, output):
+    output.mkdir()
+    with subprocess.Popen(["git", "-C", str(root), "archive", commit, *paths], stdout=subprocess.PIPE) as process:
+        with tarfile.open(fileobj=process.stdout, mode="r|") as archive:
+            archive.extractall(output, filter="data")
+        if process.wait():
+            raise RuntimeError(f"cannot read Git revision {commit}")
+
+
+def run(cmd, cwd, env=None):
+    return subprocess.run([str(x) for x in cmd], cwd=cwd, env=env, capture_output=True, text=True, timeout=180)
+
+
+def checked(script, cwd, *args):
+    p = run([sys.executable, "-I", "-B", cwd / "build" / script, *args], cwd)
+    if p.returncode:
+        raise ValueError(f"{cwd.name}/{script}: {p.stdout[-600:]} {p.stderr[-350:]}")
+    return p.stdout
+
+
+def png_delta(original, rebuilt):
+    with Image.open(original) as a, Image.open(rebuilt) as b:
+        result = {"archived_dimensions": list(a.size), "rebuilt_dimensions": list(b.size)}
+        if a.size != b.size:
+            return result
+        # Compare the visible image, including alpha even if a future encoding uses a palette.
+        delta = ImageChops.difference(a.convert("RGBA"), b.convert("RGBA"))
+        r, g, blue, alpha = delta.split()
+        mask = ImageChops.lighter(ImageChops.lighter(r, g), ImageChops.lighter(blue, alpha))
+        pixels = a.width * a.height
+        result.update(pixels=pixels, changed_pixels=pixels - mask.histogram()[0],
+                      max_channel_difference=mask.getextrema()[1],
+                      mean_absolute_rgb_channel_difference=round(sum(ImageStat.Stat(delta).mean[:3]) / 3, 8))
+    return result
+
+
+def comparison(archived, generated):
+    result = {"archived_sha256": digest(archived), "present": generated.is_file()}
+    if not generated.is_file():
+        return result
+    result["rebuilt_sha256"] = digest(generated)
+    result["byte_identical"] = result["archived_sha256"] == result["rebuilt_sha256"]
+    if archived.suffix == ".png":
+        result.update(png_delta(archived, generated))
+    return result
+
+
+def font_environment(work, mode):
+    path = work / f"font-{mode}.conf"
+    path.write_text(
+        '<?xml version="1.0"?><!DOCTYPE fontconfig SYSTEM "urn:fontconfig:fonts.dtd"><fontconfig>\n'
+        '<include>/etc/fonts/fonts.conf</include>\n'
+        + "".join(f'<match target="{target}"><edit name="rgba" mode="assign"><const>{mode}</const></edit></match>\n'
+                  for target in ("pattern", "font"))
+        + '</fontconfig>\n')
+    return dict(os.environ, FONTCONFIG_FILE=str(path))
+
+
+def fc_rgba(env):
+    p = run(["fc-match", "-v", "Inter"], Path.cwd(), env)
+    p.check_returncode()
+    value = re.search(r"^\s*rgba:\s*(\d+)", p.stdout, re.MULTILINE)
+    return value[1] if value else "unspecified"
+
+
+def render(folder, browser, out, env):
+    ar2 = folder.name.startswith("AR2")
+    script = "reproduce_set.py" if ar2 else "reproduce.py"
+    cmd = [sys.executable, "-I", "-B", folder / "build" / script,
+           "--out" if ar2 else "--outdir", out, "--chrome", browser]
+    result = run(cmd, folder, env)
+    names = sorted(p.name for p in folder.glob("figure*.html")) + sorted(p.name for p in folder.glob("figure*.png"))
+    if ar2:
+        names.append("elements.tsv")
+    report = {"entry_point": "build/" + script, "exit_code": result.returncode,
+              "stdout": result.stdout.strip().splitlines(), "fontconfig_rgba": fc_rgba(env),
+              "outputs": {n: comparison(folder / n, out / n) for n in names}}
+    if not ar2 and (out / "layout.tsv").is_file():
+        report["layout_data_rows"] = len((out / "layout.tsv").read_text().splitlines()) - 1
+        report["layout_sha256"] = digest(out / "layout.tsv")
+    if ar2 and any(not item["present"] for item in report["outputs"].values()):
+        # The entry point suppresses the renderer exception. Record only the class of failure.
+        direct = run([sys.executable, "-I", "-B", folder / "build/build_set.py",
+                      "--outdir", out.with_name(out.name + "-direct"), "--render", "--chrome", browser], folder, env)
+        report["direct_builder_exit_code"] = direct.returncode
+        report["direct_builder_error"] = "ERR_BLOCKED_BY_ADMINISTRATOR" if "ERR_BLOCKED_BY_ADMINISTRATOR" in direct.stderr else "unidentified"
+    return report
+
+
+def verify_sources(folder, work, study, browser):
+    subprocess.run(["sha256sum", "--quiet", "-c", "MANIFEST.sha256"], cwd=folder, check=True)
+    if folder.name.startswith("AR2"):
+        out = work / "ar2-tables"
+        checked("make_record.py", folder, "--outdir", out)
+        rebuilt = {}
+        for path in sorted(out.rglob("*.tsv")):
+            label = path.relative_to(out).as_posix()
+            archived = folder / ("record/AR1_elements.tsv" if label == "elements.tsv" else label)
+            rebuilt[label] = comparison(archived, path)
+        if not rebuilt or not all(r["byte_identical"] for r in rebuilt.values()):
+            raise ValueError("inherited AR1 source table differs")
+        check = checked("check_set.py", folder, "--chrome", browser)
+        return {"manifest_files_verified": len((folder / "MANIFEST.sha256").read_text().splitlines()),
+                "source_tables": rebuilt, "check": [s for s in check.splitlines()
+                if s.startswith(("made again:", "record:", "rendered:", "planted faults:", "check_set:"))]}
+    extra = ["--study", study] if folder.name.startswith("MB2") else []
+    record = checked("check.py", folder, *extra, "--plant")
+    claims = checked("check_claims.py", folder)
+    if folder.name.startswith("MB1"):
+        record = checked("check.py", folder) + record
+        claims += checked("check_claims.py", folder, "--plant")
+    return {"manifest_files_verified": len((folder / "MANIFEST.sha256").read_text().splitlines()),
+            "record_checks": [s for s in record.splitlines() if re.search(r"(^PASS|tests:|faults refused:|check:|of \d+ planted faults)", s)],
+            "claim_checks": [s for s in claims.splitlines() if re.search(r"(^PASS|claims tested:|faults rejected:|of \d+ planted faults|check_claims: PASS)", s)]}
+
+
+def browser_info(binary):
+    proc = run([binary, "--version"], binary.parent)
+    proc.check_returncode()
+    return {"version": proc.stdout.strip(), "selected_executable_sha256": digest(binary)}
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__)
+    ap.add_argument("--repo", type=Path, default=Path(__file__).resolve().parents[2])
+    ap.add_argument("--chrome", type=Path, required=True)
+    ap.add_argument("--compare-chromium", type=Path)
+    ap.add_argument("--chrome-deb", type=Path)
+    ap.add_argument("--out", type=Path, required=True)
+    args = ap.parse_args()
+    if args.out.exists() or args.out.is_symlink():
+        ap.error("--out must name a new file")
+    browsers = {"reference_chrome": args.chrome.resolve()}
+    if args.compare_chromium:
+        browsers["comparison_chromium"] = args.compare_chromium.resolve()
+    result = {"baseline": BASE, "study_revision_for_MB2": STUDY, "python": platform.python_version(),
+              "architecture": platform.machine(), "system": platform.system(),
+              "playwright": version("playwright"), "pillow": version("Pillow"),
+              "browsers": {label: browser_info(path) for label, path in browsers.items()}, "entries": {}}
+    if args.chrome_deb:
+        package_hash = digest(args.chrome_deb)
+        if package_hash != PACKAGE_SHA256:
+            ap.error("--chrome-deb differs from the documented Google stable package")
+        result["reference_chrome_package"] = {"url": PACKAGE, "sha256": package_hash,
+                                             "bytes": args.chrome_deb.stat().st_size}
+    with tempfile.TemporaryDirectory(prefix="figure-replay-") as tmp:
+        work = Path(tmp)
+        # Original build/check_set.py deliberately keeps its planted-fault directories.
+        # Put that child-process scratch space inside this run's temporary directory.
+        os.environ["TMPDIR"] = str(work)
+        src, study = work / "src", work / "study"
+        extract(args.repo, BASE, ["figures/" + n for n in ENTRIES], src)
+        extract(args.repo, STUDY, STUDY_INPUTS, study)
+        result["study_input_sha256"] = {n: digest(study / n) for n in STUDY_INPUTS}
+        envs = {"host": os.environ.copy(), "rgb": font_environment(work, "rgb"), "none": font_environment(work, "none")}
+        for name in ENTRIES:
+            folder = src / "figures" / name
+            report = verify_sources(folder, work, study, browsers["reference_chrome"])
+            report["renders"] = {}
+            for label, browser in browsers.items():
+                modes = ["host"] if name.startswith("AR2") else ["host", "rgb"]
+                if label == "reference_chrome" and not name.startswith("AR2"):
+                    modes.append("none")
+                for mode in modes:
+                    condition = label + "_" + mode
+                    report["renders"][condition] = render(folder, browser, work / f"{name}-{condition}", envs[mode])
+            result["entries"][name] = report
+    result["reference_builds_pass"] = all(
+        report["renders"]["reference_chrome_host" if name.startswith("AR2") else "reference_chrome_rgb"]["exit_code"] == 0
+        for name, report in result["entries"].items())
+    with args.out.open("x", encoding="utf-8") as stream:
+        json.dump(result, stream, indent=2, sort_keys=True)
+        stream.write("\n")
+    return 0 if result["reference_builds_pass"] else 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())

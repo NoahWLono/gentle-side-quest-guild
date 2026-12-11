@@ -1,0 +1,217 @@
+"""Verify selected Form 990 Schedule I rows against IRS XML and the filer's public PDF."""
+
+import argparse
+import csv
+from datetime import date
+import hashlib
+import json
+from pathlib import Path
+import re
+import shutil
+import subprocess
+import sys
+import tempfile
+from urllib.request import Request, urlopen
+from xml.etree import ElementTree
+
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE.parents[1]))
+from ratcheck.irs import read_return
+
+NS = {"s": "http://www.irs.gov/efile"}
+RECIPIENTS = {"833762873", "920356242", "922159750"}
+INDEX_FIELDS = ["EIN", "TAX_PERIOD", "RETURN_TYPE", "OBJECT_ID", "XML_BATCH_ID", "TAXPAYER_NAME"]
+
+
+def sha(path):
+    with path.open("rb") as stream:
+        return hashlib.file_digest(stream, "sha256").hexdigest()
+
+
+def download(url, path):
+    request = Request(url, headers={"User-Agent": "RatCheck open research observatory/1.0"})
+    with urlopen(request, timeout=90) as source, tempfile.NamedTemporaryFile(dir=path.parent, delete=False) as out:
+        scratch = Path(out.name)
+        try:
+            shutil.copyfileobj(source, out)
+            out.flush()
+            scratch.replace(path)
+        finally:
+            scratch.unlink(missing_ok=True)
+
+
+def text(node, key):
+    return node.findtext(key, namespaces=NS)
+
+
+def business(node):
+    return " ".join(part.text for part in node if part.text)
+
+
+def get_form(metadata, cache, fetch):
+    path = cache / (metadata["xml_sha256"] + ".xml")
+    if fetch and not path.exists():
+        _, retrieved_hash, member = read_return(metadata["object_id"], metadata["zip_url"], cache)
+        if (retrieved_hash, member) != (metadata["xml_sha256"], metadata["zip_member"]):
+            raise ValueError("different XML version or member")
+    if sha(path) != metadata["xml_sha256"]:
+        raise ValueError("XML hash mismatch")
+    root = ElementTree.fromstring(path.read_bytes())
+    header = root.find("s:ReturnHeader", NS)
+    forms = root.findall("s:ReturnData/s:IRS990", NS)
+    if len(forms) != 1 or text(header, "s:ReturnTypeCd") != "990":
+        raise ValueError("expected one Form 990")
+    form = forms[0]
+    result = {
+        "name": business(header.find("s:Filer/s:BusinessName", NS)), "ein": text(header, "s:Filer/s:EIN"),
+        "period_start": text(header, "s:TaxPeriodBeginDt"), "period_end": text(header, "s:TaxPeriodEndDt"),
+        "amendment_indicator": text(form, "s:AmendedReturnInd"),
+        "form_990_corporation_indicator": text(form, "s:TypeOfOrganizationCorpInd"),
+        "form_990_501c3_indicator": text(form, "s:Organization501c3Ind"),
+    }
+    return root, result
+
+
+def grant_rows(root):
+    schedules = root.findall("s:ReturnData/s:IRS990ScheduleI", NS)
+    if len(schedules) != 1:
+        raise ValueError("expected one Schedule I")
+    groups = schedules[0].findall("s:RecipientTable", NS)
+    result = []
+    for line, group in enumerate(groups, 1):
+        ein = text(group, "s:RecipientEIN")
+        if ein not in RECIPIENTS:
+            continue
+        result.append({
+            "schedule_i_domestic_org_row": line, "recipient_name": business(group.find("s:RecipientBusinessName", NS)),
+            "recipient_ein": ein, "recipient_irc_section_as_filed": text(group, "s:IRCSectionDesc"),
+            "cash_usd": text(group, "s:CashGrantAmt"), "noncash_usd": text(group, "s:NonCashAssistanceAmt"),
+            "purpose_as_filed": text(group, "s:PurposeOfGrantTxt"),
+        })
+    if {r["recipient_ein"] for r in result} != RECIPIENTS:
+        raise ValueError("selected recipient absent from return")
+    return len(groups), result
+
+
+def check_pdf(path, rows, filer):
+    pages = subprocess.check_output(["pdftotext", "-layout", str(path), "-"], text=True).split("\f")
+    header = " ".join(pages[0].split()).upper()
+    for token in (filer["name"], filer["ein"][:2] + "-" + filer["ein"][2:], "X CORPORATION", "X 501(C)(3)"):
+        if token not in header:
+            raise ValueError("PDF filer identity does not match IRS XML")
+    for key in ("period_start", "period_end"):
+        day = date.fromisoformat(filer[key])
+        if f"{day:%b} {day.day}, {day.year}".upper() not in header:
+            raise ValueError("PDF fiscal period differs from XML")
+    # Compare the same named Schedule I record's cells in the filer's document.
+    pattern = re.compile(r"(?P<ein>\d{2}-\d{7})\s+(?:(?P<irc>501\(C\)\(3\))\s+)?"
+                         r"(?P<cash>[\d,]+)\.\s+(?P<noncash>[\d,]+)\.\s+(?P<purpose>[A-Z].*?)\s*$")
+    for row in rows:
+        matches = []
+        for page_no, page in enumerate(pages, 1):
+            lines = page.splitlines()
+            for i, line in enumerate(lines):
+                if line.strip() != row["recipient_name"]:
+                    continue
+                for j in range(i + 1, min(len(lines), i + 4)):
+                    parsed = pattern.search(lines[j])
+                    if parsed:
+                        col = parsed.start("purpose")
+                        purpose = " ".join(t[col:].strip() for t in lines[i:j + 1] if t[col:].strip())
+                        matches.append((page_no, parsed["ein"].replace("-", ""), parsed["irc"],
+                                        parsed["cash"].replace(",", ""), parsed["noncash"].replace(",", ""), purpose))
+                        break
+        fields = ["recipient_ein", "recipient_irc_section_as_filed", "cash_usd", "noncash_usd", "purpose_as_filed"]
+        if len(matches) != 1 or list(matches[0][1:]) != [row[k] for k in fields]:
+            raise ValueError("filer PDF and IRS Schedule I disagree")
+        row["filer_pdf_physical_page"] = matches[0][0]
+
+
+def inspect(receipt, cache, fetch):
+    original, filer = get_form(receipt["sources"]["grantor_return"], cache, fetch)
+    _, identity = get_form(receipt["sources"]["dc_recipient_return"], cache, fetch)
+    index_rows = {r["OBJECT_ID"]: r for r in receipt["sources"]["irs_index"]["entries"]}
+    for key, header in (("grantor_return", filer), ("dc_recipient_return", identity)):
+        source = receipt["sources"][key]
+        indexed = index_rows[source["object_id"]]
+        if (indexed["EIN"] != header["ein"] or indexed["TAXPAYER_NAME"].casefold() != header["name"].casefold()
+                or indexed["TAX_PERIOD"] != header["period_end"][:7].replace("-", "") or indexed["RETURN_TYPE"] != "990"
+                or not source["zip_url"].endswith("/" + indexed["XML_BATCH_ID"] + ".zip")
+                or Path(source["zip_member"]).name != source["object_id"] + "_public.xml"):
+            raise ValueError("IRS index identity differs from return header or archive locator")
+    number, rows = grant_rows(original)
+    match = [r for r in rows if r["recipient_ein"] == identity["ein"]]
+    if len(match) != 1 or match[0]["recipient_name"].casefold() != identity["name"].casefold():
+        raise ValueError("recipient's own return does not corroborate the Schedule I identity")
+    pdf = receipt["sources"]["filer_public_pdf"]
+    path = cache / "evf-form990.pdf"
+    if fetch and not path.exists():
+        download(pdf["url"], path)
+    if sha(path) != pdf["sha256"]:
+        raise ValueError("different version of filer PDF")
+    check_pdf(path, rows, filer)
+    return {"grantor": filer, "schedule_i_domestic_org_rows": number, "grants": rows, "dc_recipient": identity}
+
+
+def ledger_batch(receipt):
+    observed, sources = receipt["observed"], receipt["sources"]
+    payer = observed["grantor"]
+    form, pdf = sources["grantor_return"], sources["filer_public_pdf"]
+    records = []
+    for row in observed["grants"]:
+        line = row["schedule_i_domestic_org_row"]
+        records.append({
+            "kind": "disclosure", "id": f"{form['object_id']}-schedule-i-ii-{line}",
+            "filing_id": form["object_id"], "retrieved_at": receipt["verified_at"],
+            "source_url": f"{pdf['url']}#page={row['filer_pdf_physical_page']}",
+            "document_sha256": pdf["sha256"], "verification": "reported",
+            "payload": {
+                "category": "form_990_schedule_i_recipient_report", "ecosystems": ["ea"], "member_ids": [],
+                "payer": payer["name"], "payer_id": "irs-ein:" + payer["ein"],
+                "recipient": row["recipient_name"], "recipient_id": "irs-ein:" + row["recipient_ein"],
+                "recipient_irc_section_as_filed": row["recipient_irc_section_as_filed"],
+                "cash_grant_cents": int(row["cash_usd"]) * 100,
+                "noncash_assistance_cents": int(row["noncash_usd"]) * 100, "currency": "USD",
+                "purpose": row["purpose_as_filed"], "fiscal_period_start": payer["period_start"],
+                "fiscal_period_end": payer["period_end"], "transaction_date": None, "disclosure_date": None,
+                "amended_return_indicator": payer["amendment_indicator"],
+                "filing_family": f"irs:{payer['ein']}:990:{payer['period_end']}",
+                "schedule_i_part_ii_row": line, "irs_zip_url": form["zip_url"],
+                "irs_zip_member": form["zip_member"], "irs_xml_sha256": form["xml_sha256"],
+                "scope": "Fiscal-year amount reported for a domestic organization in Schedule I Part II.",
+                "additivity": "non_additive_recipient_period_disclosure",
+                "restrictions": None, "upstream_funding_source": None,
+            },
+        })
+    return {"source": "irs-ev-usa-schedule-i", "checked_at": receipt["verified_at"], "status": "partial",
+            "detail": "Checked three selected domestic organization lines from a 48-row Schedule I against the IRS XML and filer PDF.",
+            "records": records, "checkpoint": None}
+
+
+def check_index(metadata, cache, fetch):
+    path = cache / "index_2026.csv"
+    if fetch and not path.exists():
+        download(metadata["url"], path)
+    objects = {row["OBJECT_ID"] for row in metadata["entries"]}
+    with path.open(newline="", encoding="utf-8-sig") as stream:
+        found = [{k: row[k] for k in INDEX_FIELDS} for row in csv.DictReader(stream) if row["OBJECT_ID"] in objects]
+    if sorted(found, key=lambda r: r["OBJECT_ID"]) != metadata["entries"]:
+        raise ValueError("IRS index rows changed")
+    return "matched" if sha(path) == metadata["source_sha256"] else "changed; both selected index entries matched"
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("cache", type=Path, help="private working directory for source returns")
+    parser.add_argument("--fetch-missing", action="store_true")
+    parser.add_argument("--check-index", action="store_true", help="also verify the two records in the annual index")
+    args = parser.parse_args()
+    args.cache.mkdir(parents=True, exist_ok=True)
+    receipt = json.loads((HERE / "receipt.json").read_bytes())
+    if inspect(receipt, args.cache, args.fetch_missing) != receipt["observed"]:
+        raise SystemExit("Selected filing facts differ from the receipt")
+    if ledger_batch(receipt) != json.loads((HERE / "batch.json").read_bytes()):
+        raise SystemExit("Ledger batch differs from the checked return fields")
+    if args.check_index:
+        print("Full annual index hash " + check_index(receipt["sources"]["irs_index"], args.cache, args.fetch_missing))
+    print("Verified two filer identities and three Schedule I rows against both representations of the grantor return.")

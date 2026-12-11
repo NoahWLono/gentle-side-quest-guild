@@ -1,0 +1,39 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; base-uri 'none'">
+<title>Supplement 2 and conduit filing checks · RatCheck</title><link rel="stylesheet" href="../style.css">
+<body><header><div class="wrap topline"><a class="wordmark" href="../index.html">RatCheck</a></div></header>
+<main class="wrap report"><a class="back" href="../index.html#research">← Research library</a>
+<article><h1>Supplemental employee filing audit, edition 2</h1>
+<p>RatCheck completed four additional FEC electronic filings on December 11, 2026, locating <strong>seven frozen Anthropic employee rows and 67 matched replay rows</strong>. This edition prioritizes original frozen pointers and closes both partial scans from edition 1. The two employee tables overlap and have separate denominators. No new campaign transactions are added to the financial ledger. <a href="audit--fec--followup--edition-02.ndjson">Edition 2 evidence batches</a> · <a href="audit--fec--followup--README.md.html">Earlier edition and methods</a></p>
+<div class="tablewrap"><table>
+<tr><th>Measure</th><th>Through supplement 1</th><th>Added here</th><th>Through supplement 2</th></tr>
+<tr><td>Whole original filings read and hashed</td><td>1,029</td><td>4</td><td>1,033 of 1,138</td></tr>
+<tr><td>Frozen rows located on Schedule A or Form 6</td><td>1,255</td><td>7</td><td>1,262 of 1,317</td></tr>
+<tr><td>Frozen rows matching date, amount and filing committee</td><td>1,231</td><td>2</td><td>1,233</td></tr>
+<tr><td>Matched replay rows located on Schedule A or Form 6</td><td>2,447</td><td>67</td><td>2,514 of 4,548</td></tr>
+<tr><td>Replay rows matching date, amount and filing committee</td><td>2,427</td><td>15</td><td>2,442</td></tr>
+</table></div>
+<p><strong>Two frozen lines were direct matches.</strong> Rows 883 and 884 identify the same dated amounts, filing committee, employer string and transaction IDs as the original Schedule A. Their physical lines are 380607 and 123940 in report 2026660. <a href="https://docquery.fec.gov/dcdev/posted/2026660.fec">Original FEC filing</a></p>
+<p><strong>Five frozen rows concern conduit activity.</strong> For row 49, WinRed&#x27;s receipt names the committee that the baseline credited. For rows 1283, 1286, 1316 and 1317, ActBlue&#x27;s receipts name the corresponding committees. All five match the baseline transaction date and signed amount. The filing committee is the conduit in each case, so these rows stay in the review column of the three-field comparison. Rows 1283 and 1286 retain the upstream conduit-conflict designation. Identifying a committee on the conduit receipt does not establish final delivery or resolve that conflict. The separate field comparison retains only committee IDs, booleans, source references and verification metadata. <a href="audit--fec--followup--conduits-02.json">Five source-line checks</a> · <a href="https://docquery.fec.gov/dcdev/posted/2038450.fec">WinRed filing</a> · <a href="https://docquery.fec.gov/dcdev/posted/2038132.fec">ActBlue filing</a></p>
+<div class="tablewrap"><table>
+<tr><th>FEC filing</th><th>Whole source bytes</th><th>Frozen rows located</th><th>Replay rows located</th></tr>
+<tr><td>1751875</td><td>15,325,384</td><td>0</td><td>2</td></tr>
+<tr><td>2026660</td><td>96,878,152</td><td>2</td><td>13</td></tr>
+<tr><td>2038450</td><td>613,827,579</td><td>1</td><td>7</td></tr>
+<tr><td>2038132</td><td>1,902,701,172</td><td>4</td><td>45</td></tr>
+</table></div>
+<p>The four complete documents total <strong>2,628,732,287 bytes</strong>, including previously checked portions of 1751875 and 2026660. Independent whole-body hashlib reads for both resumed filings reproduced their full digests. The edition includes 312 new range-check batches. The final <code>whole_report</code> observation for each filing contains its full digest and per-row dispositions. Large documents remained outside Git. The original first audit, the first supplemental evidence file, and the historical personal-receipt sample retain their original contents.</p>
+<p>Of the 123 initially oversized reports, 105 remain uncompleted. Forty frozen employee rows reference those files and 15 lack a resolved electronic pointer. Gross conduit receipts and final campaign cash flows still require separate reconciliation. These selected records do not estimate an overall employee attribution error rate.</p>
+<h2>Reproduce</h2>
+<p>The offline entry point imports both reviewed editions at their original observation times. Weekly collection starts from the resulting checkpoints. An offline release restore without <code>--apply-reviewed</code> retains the evidence set at the release&#x27;s original cutoff.</p>
+<pre>
+python -m audit.fec.followup.run --db /tmp/ratcheck-supplement.sqlite --budget-mib 0
+python -m ratcheck.ledger --db /tmp/ratcheck-supplement.sqlite release /tmp/ratcheck-supplement-release
+python -m unittest discover -s tests -p test_fec_large_audit.py
+</pre>
+<p>To independently repeat the five conduit field comparisons against FEC, use the command below. The tool checks the strong ETag and previously published SHA-256 for each source byte range before reading the selected line. It writes no private source fields.</p>
+<pre>
+python -m audit.fec.followup.conduits --out /tmp/ratcheck-conduits-02.json
+cmp /tmp/ratcheck-conduits-02.json audit/fec/followup/conduits-02.json
+</pre></article><a href="audit--fec--followup--EDITION-02.md.txt">Download original text</a></main></body></html>

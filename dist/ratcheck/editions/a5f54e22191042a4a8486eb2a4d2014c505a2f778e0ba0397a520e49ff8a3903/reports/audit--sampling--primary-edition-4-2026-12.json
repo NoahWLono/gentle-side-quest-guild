@@ -1,0 +1,366 @@
+{
+  "per_stratum": 2,
+  "period": "2026-12",
+  "rechecked": [
+    {
+      "audit": {
+        "detail": "Domain field review pending.",
+        "observed_sha256": "19b28c74c8fac9cc882ee0f45f1dc3b7cf4ca038544a82d5ba80a3979f9fb9a6",
+        "source_checked_at": "2026-12-11T03:57:48.805052+00:00",
+        "status": "receipt_bytes_match"
+      },
+      "document_sha256": "19b28c74c8fac9cc882ee0f45f1dc3b7cf4ca038544a82d5ba80a3979f9fb9a6",
+      "draw": "77244eb008e144d379fc04c82ea293d242e4dc5999c8cfb05293de849f0bd8ca",
+      "id": "d841bc2b-41f5-4922-8f52-c81beb1bdfc8",
+      "source": "lda-ld203",
+      "source_url": "https://lda.gov/api/v1/contributions/d841bc2b-41f5-4922-8f52-c81beb1bdfc8/"
+    },
+    {
+      "audit": {
+        "detail": "Domain field review pending.",
+        "observed_sha256": "688e9ad4668c88f3463cd2d196f31601a5da5eecdfba0bf7d4802a376a16f944",
+        "source_checked_at": "2026-12-11T03:57:53.023316+00:00",
+        "status": "receipt_bytes_match"
+      },
+      "document_sha256": "688e9ad4668c88f3463cd2d196f31601a5da5eecdfba0bf7d4802a376a16f944",
+      "draw": "8fb51c21d2fd19b1947207aca138e0fdb6f1af110a737382d14b990c5b4f2841",
+      "id": "9d59897f-3b63-4925-a25a-04c00cca62b8",
+      "source": "lda-ld203",
+      "source_url": "https://lda.gov/api/v1/contributions/9d59897f-3b63-4925-a25a-04c00cca62b8/"
+    },
+    {
+      "audit": {
+        "detail": "Domain field review pending.",
+        "observed_sha256": "da9f6b3314dee753af40610754f3358a3607001165ee0057b3d2a083dda83e42",
+        "source_checked_at": "2026-12-11T03:57:57.288248+00:00",
+        "status": "receipt_bytes_match"
+      },
+      "document_sha256": "da9f6b3314dee753af40610754f3358a3607001165ee0057b3d2a083dda83e42",
+      "draw": "2bb59dbc118bf92dd95bbd3618027d653efdc289fb3be487c9788108b0b467a5",
+      "id": "947097dc-834c-4c7b-8387-116febca7d2a/item/3",
+      "source": "lda-ld203",
+      "source_url": "https://lda.gov/api/v1/contributions/947097dc-834c-4c7b-8387-116febca7d2a/"
+    },
+    {
+      "audit": {
+        "detail": "Domain field review pending.",
+        "observed_sha256": "688e9ad4668c88f3463cd2d196f31601a5da5eecdfba0bf7d4802a376a16f944",
+        "source_checked_at": "2026-12-11T03:57:53.023316+00:00",
+        "status": "receipt_bytes_match"
+      },
+      "document_sha256": "688e9ad4668c88f3463cd2d196f31601a5da5eecdfba0bf7d4802a376a16f944",
+      "draw": "b02786758504e4a0ce4e1fc868c619cd7c4a2f524c6ccb9e689c77e71a7528c4",
+      "id": "9d59897f-3b63-4925-a25a-04c00cca62b8/item/4",
+      "source": "lda-ld203",
+      "source_url": "https://lda.gov/api/v1/contributions/9d59897f-3b63-4925-a25a-04c00cca62b8/"
+    },
+    {
+      "audit": {
+        "detail": "Domain field review pending.",
+        "observed_sha256": "36948019a37c41a8092c91b4343f7abab73831dbb0646941cab22ad40e4a447a",
+        "source_checked_at": "2026-12-11T03:58:01.412522+00:00",
+        "status": "receipt_bytes_match"
+      },
+      "document_sha256": "36948019a37c41a8092c91b4343f7abab73831dbb0646941cab22ad40e4a447a",
+      "draw": "31bf98d2b03d84dc38b5b3ef42db449bef663e730e3d0eaf8dbc00e69670b186",
+      "id": "e75b2cf0-9ad9-460e-b7b0-4d9d4a00fa06",
+      "source": "lda-ld203",
+      "source_url": "https://lda.gov/api/v1/contributions/e75b2cf0-9ad9-460e-b7b0-4d9d4a00fa06/"
+    },
+    {
+      "audit": {
+        "detail": "Domain field review pending.",
+        "observed_sha256": "d453387d13d772c5accf2060aa1fe8cc93bd0b83d445d39e4fe2bb7061970d77",
+        "source_checked_at": "2026-12-11T03:58:05.602402+00:00",
+        "status": "receipt_bytes_match"
+      },
+      "document_sha256": "d453387d13d772c5accf2060aa1fe8cc93bd0b83d445d39e4fe2bb7061970d77",
+      "draw": "53717e9413b902dee81a22e97c6ba462df94fcee190a7e1546e2eb78cda10e68",
+      "id": "45d9304f-0ec6-475a-92f5-39f55825460f",
+      "source": "lda-ld203",
+      "source_url": "https://lda.gov/api/v1/contributions/45d9304f-0ec6-475a-92f5-39f55825460f/"
+    },
+    {
+      "audit": {
+        "detail": "Domain field review pending.",
+        "observed_sha256": "36948019a37c41a8092c91b4343f7abab73831dbb0646941cab22ad40e4a447a",
+        "source_checked_at": "2026-12-11T03:58:01.412522+00:00",
+        "status": "receipt_bytes_match"
+      },
+      "document_sha256": "36948019a37c41a8092c91b4343f7abab73831dbb0646941cab22ad40e4a447a",
+      "draw": "733f145772de104fd64269696ff175f1f108c4cc56deef803985b9f3628c446d",
+      "id": "e75b2cf0-9ad9-460e-b7b0-4d9d4a00fa06/item/1",
+      "source": "lda-ld203",
+      "source_url": "https://lda.gov/api/v1/contributions/e75b2cf0-9ad9-460e-b7b0-4d9d4a00fa06/"
+    },
+    {
+      "audit": {
+        "detail": "Domain field review pending.",
+        "observed_sha256": "9b2502d711c62e18439f5a32737d01d4e31c1467434e4c5c2ee8bc95fe88193d",
+        "scope": "Exact LDA result-page bytes. Page membership and ordering can change.",
+        "source_checked_at": "2026-12-11T03:58:14.141763+00:00",
+        "status": "receipt_bytes_match"
+      },
+      "document_sha256": "9b2502d711c62e18439f5a32737d01d4e31c1467434e4c5c2ee8bc95fe88193d",
+      "draw": "0536cf0b6fc9d782114ad4021bcdef0fd82d9c7610d435be0366a56573573282",
+      "id": "3dba673f-65d4-48b5-abdd-b2ab11c0fd82",
+      "source": "lda-anthropic",
+      "source_url": "https://lda.gov/api/v1/filings/?client_name=Anthropic&page=2&page_size=100"
+    },
+    {
+      "audit": {
+        "detail": "Domain field review pending.",
+        "observed_sha256": "516a1bb1763e4ff714b7fa25040c5fd730229478d650ace07feeba23338d622c",
+        "scope": "Exact LDA result-page bytes. Page membership and ordering can change.",
+        "source_checked_at": "2026-12-11T03:58:18.606643+00:00",
+        "status": "receipt_bytes_match"
+      },
+      "document_sha256": "516a1bb1763e4ff714b7fa25040c5fd730229478d650ace07feeba23338d622c",
+      "draw": "09dc2aff7dd690332f3581ef947ee90d5c5b9f0d27aa33215290f050de7692c6",
+      "id": "d27fb382-5dd0-4b1c-9039-3a3b2c7ab9f7",
+      "source": "lda-anthropic",
+      "source_url": "https://lda.gov/api/v1/filings/?client_name=Anthropic&page=4&page_size=100"
+    },
+    {
+      "audit": {
+        "detail": "Domain field review pending.",
+        "observed_sha256": "403cc255696465d95746204d90767ebefc729f0a0528393d74c7fa2a86beba16",
+        "source_checked_at": "2026-12-11T03:58:18.835984+00:00",
+        "status": "receipt_bytes_match"
+      },
+      "document_sha256": "403cc255696465d95746204d90767ebefc729f0a0528393d74c7fa2a86beba16",
+      "draw": "6c2b7c092bafec66f50867e2a9f714877585b0fbc8ee0febea4f194579987037",
+      "id": "00b99182-92df-40e2-a195-e5e7e9a8c341",
+      "source": "lda-ld203",
+      "source_url": "https://lda.gov/api/v1/contributions/00b99182-92df-40e2-a195-e5e7e9a8c341/"
+    },
+    {
+      "audit": {
+        "detail": "Domain field review pending.",
+        "observed_sha256": "a2c02aab67a88bc820018a85b9203fb1e465267f1129f30234be980d6bf75c9d",
+        "source_checked_at": "2026-12-11T03:58:23.055502+00:00",
+        "status": "receipt_bytes_match"
+      },
+      "document_sha256": "a2c02aab67a88bc820018a85b9203fb1e465267f1129f30234be980d6bf75c9d",
+      "draw": "fbab60309f4d9c4215922289a62b09d3783c8a2eface502354b2d6985ddac19d",
+      "id": "e03f7e6a-d9ed-432b-b23e-199d5115901a",
+      "source": "lda-ld203",
+      "source_url": "https://lda.gov/api/v1/contributions/e03f7e6a-d9ed-432b-b23e-199d5115901a/"
+    },
+    {
+      "audit": {
+        "detail": "Domain field review pending.",
+        "observed_sha256": "403cc255696465d95746204d90767ebefc729f0a0528393d74c7fa2a86beba16",
+        "source_checked_at": "2026-12-11T03:58:18.835984+00:00",
+        "status": "receipt_bytes_match"
+      },
+      "document_sha256": "403cc255696465d95746204d90767ebefc729f0a0528393d74c7fa2a86beba16",
+      "draw": "bc2b79bfc81c04789fc6c8d60458cd513564ea75ecc434f5b3cfaf6ae3b564a1",
+      "id": "00b99182-92df-40e2-a195-e5e7e9a8c341/item/1",
+      "source": "lda-ld203",
+      "source_url": "https://lda.gov/api/v1/contributions/00b99182-92df-40e2-a195-e5e7e9a8c341/"
+    },
+    {
+      "audit": {
+        "detail": "Domain field review pending.",
+        "observed_sha256": "85fc842d6629fb6d935c0b907b098a07b26fd079b15c84178bfaaf75500f82e9",
+        "scope": "Exact LDA result-page bytes. Page membership and ordering can change.",
+        "source_checked_at": "2026-12-11T03:58:31.777159+00:00",
+        "status": "receipt_bytes_match"
+      },
+      "document_sha256": "85fc842d6629fb6d935c0b907b098a07b26fd079b15c84178bfaaf75500f82e9",
+      "draw": "051b2e597dd7ecb6bf6713f742abadd9b4b8d5a9da7ff31556eeca7fd428c32b",
+      "id": "3957d54f-b6e4-4c6a-b308-219cb9e9f072",
+      "source": "lda-nvidia",
+      "source_url": "https://lda.gov/api/v1/filings/?client_name=NVIDIA&page=3&page_size=100"
+    },
+    {
+      "audit": {
+        "detail": "Domain field review pending.",
+        "observed_sha256": "b29e792e231c0c783abff6866b1e74e1e06198e5c5d5ffb9b0a0c8523279d913",
+        "scope": "Exact LDA result-page bytes. Page membership and ordering can change.",
+        "source_checked_at": "2026-12-11T03:58:36.166320+00:00",
+        "status": "receipt_bytes_match"
+      },
+      "document_sha256": "b29e792e231c0c783abff6866b1e74e1e06198e5c5d5ffb9b0a0c8523279d913",
+      "draw": "08064c0b3efdd05206e2141da3c2dd461536f91a7a1e5cf605dd961a2cd1b869",
+      "id": "20e47892-626f-4bce-b948-79c4e194c561",
+      "source": "lda-nvidia",
+      "source_url": "https://lda.gov/api/v1/filings/?client_name=NVIDIA&page=2&page_size=100"
+    },
+    {
+      "audit": {
+        "field_checks": {
+          "amount_cents": true,
+          "candidate_id_as_filed": true,
+          "filer": true,
+          "non_memo": true,
+          "purpose": true,
+          "recipient": true,
+          "recipient_committee_id": true,
+          "schedule": true,
+          "transaction_date": true,
+          "transaction_id": true
+        },
+        "observed_sha256": "35667b3e198d5247f732025b46d3a21a798029eaf03b0594efeb16ec5b1955fd",
+        "scope": "F3X Schedule B as filed. Recipient identity, amendments, refunds and downstream spending require separate review.",
+        "source_checked_at": "2026-12-11T03:58:36.420950+00:00",
+        "status": "sampled_fields_match"
+      },
+      "document_sha256": "35667b3e198d5247f732025b46d3a21a798029eaf03b0594efeb16ec5b1955fd",
+      "draw": "0063009612472b778ca3bfe5e6ca46c784e0a93052c21cbc30804b8c2c5dbb9b",
+      "id": "fec:C00946111:2055736:23423375",
+      "source": "fec",
+      "source_url": "https://docquery.fec.gov/dcdev/posted/2055736.fec"
+    },
+    {
+      "audit": {
+        "field_checks": {
+          "amount_cents": true,
+          "candidate_id_as_filed": true,
+          "filer": true,
+          "non_memo": true,
+          "purpose": true,
+          "recipient": true,
+          "recipient_committee_id": true,
+          "schedule": true,
+          "transaction_date": true,
+          "transaction_id": true
+        },
+        "observed_sha256": "921ff5554c70fc55d51944eb3da0532ab91368f02c0333f569e1807a7659c8da",
+        "scope": "F3X Schedule B as filed. Recipient identity, amendments, refunds and downstream spending require separate review.",
+        "source_checked_at": "2026-12-11T03:58:37.522735+00:00",
+        "status": "sampled_fields_match"
+      },
+      "document_sha256": "921ff5554c70fc55d51944eb3da0532ab91368f02c0333f569e1807a7659c8da",
+      "draw": "02d8ef38e0152b7b6976c59895a9d3dfa8f48af94aeffc66f4f3149e6613e342",
+      "id": "fec:C00946111:2013792:23134192",
+      "source": "fec",
+      "source_url": "https://docquery.fec.gov/dcdev/posted/2013792.fec"
+    },
+    {
+      "audit": {
+        "field_checks": {
+          "amount_cents": true,
+          "candidate_id_as_filed": true,
+          "filer": true,
+          "non_memo": true,
+          "purpose": true,
+          "recipient": true,
+          "recipient_committee_id": true,
+          "schedule": true,
+          "transaction_date": true,
+          "transaction_id": true
+        },
+        "observed_sha256": "35667b3e198d5247f732025b46d3a21a798029eaf03b0594efeb16ec5b1955fd",
+        "scope": "F3X Schedule B as filed. Recipient identity, amendments, refunds and downstream spending require separate review.",
+        "source_checked_at": "2026-12-11T03:58:36.420950+00:00",
+        "status": "sampled_fields_match"
+      },
+      "document_sha256": "35667b3e198d5247f732025b46d3a21a798029eaf03b0594efeb16ec5b1955fd",
+      "draw": "162421c85373c9e23b9672bceba6a7500e4ef428d3c662ffbd03721d7818dd8e",
+      "id": "fec:C00946111:2055736:23423367",
+      "source": "fec",
+      "source_url": "https://docquery.fec.gov/dcdev/posted/2055736.fec"
+    },
+    {
+      "audit": {
+        "field_checks": {
+          "amount_cents": true,
+          "candidate_id_as_filed": true,
+          "filer": true,
+          "non_memo": true,
+          "purpose": true,
+          "recipient": true,
+          "recipient_committee_id": true,
+          "schedule": true,
+          "transaction_date": true,
+          "transaction_id": true
+        },
+        "observed_sha256": "35667b3e198d5247f732025b46d3a21a798029eaf03b0594efeb16ec5b1955fd",
+        "scope": "F3X Schedule B as filed. Recipient identity, amendments, refunds and downstream spending require separate review.",
+        "source_checked_at": "2026-12-11T03:58:36.420950+00:00",
+        "status": "sampled_fields_match"
+      },
+      "document_sha256": "35667b3e198d5247f732025b46d3a21a798029eaf03b0594efeb16ec5b1955fd",
+      "draw": "32d4c7eedbd094ab7c36131bdc94c69c7dc714e6c7f0b4bd3baf9141f8808a93",
+      "id": "fec:C00946111:2055736:23423368",
+      "source": "fec",
+      "source_url": "https://docquery.fec.gov/dcdev/posted/2055736.fec"
+    },
+    {
+      "audit": {
+        "detail": "Domain field review pending.",
+        "observed_sha256": "2dc0e521c17080149e656124940d808b2f9b433dc07906f2704af6023c9fa046",
+        "source_checked_at": "2026-12-11T03:58:37.610454+00:00",
+        "status": "receipt_bytes_match"
+      },
+      "document_sha256": "2dc0e521c17080149e656124940d808b2f9b433dc07906f2704af6023c9fa046",
+      "draw": "04cf402b0b432b4e23227e73782d0b8ede0c1a73e4c841c67c1a51fc14b233a3",
+      "id": "119hr7757",
+      "source": "congress-f6c482b5512b381e",
+      "source_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7757.xml"
+    },
+    {
+      "audit": {
+        "detail": "Domain field review pending.",
+        "observed_sha256": "4333ae08b8575e3cc0116658802b0a81cee2b45a15f2a12bfbfe006722be00a8",
+        "source_checked_at": "2026-12-11T03:58:38.617892+00:00",
+        "status": "receipt_bytes_match"
+      },
+      "document_sha256": "4333ae08b8575e3cc0116658802b0a81cee2b45a15f2a12bfbfe006722be00a8",
+      "draw": "44311fab3fa99c53f0c1bc198de0a8f3826451df5ccd285c935fcb6f2870dfb9",
+      "id": "116hr6216",
+      "source": "congress-c788e70bd08db05a",
+      "source_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/116/hr/BILLSTATUS-116hr6216.xml"
+    },
+    {
+      "audit": {
+        "detail": "Domain field review pending.",
+        "observed_sha256": "9e86e5b543004ad7653c67c684f47ac4cdac1e9095f9534a61e375824f839152",
+        "source_checked_at": "2026-12-11T03:58:39.854583+00:00",
+        "status": "receipt_bytes_match"
+      },
+      "document_sha256": "9e86e5b543004ad7653c67c684f47ac4cdac1e9095f9534a61e375824f839152",
+      "draw": "0062d5e49567c7af5ea86f3f5a3843f61f62548aee9e3c15b823f89c604fe272",
+      "id": "M001196",
+      "source": "congress-99edd01243b6fb8c",
+      "source_url": "https://clerk.house.gov/xml/lists/MemberData.xml"
+    },
+    {
+      "audit": {
+        "detail": "Domain field review pending.",
+        "observed_sha256": "1072a3210abc56abfa6cdba2c8643a79ffa3b09633185d48ad579e334e4a92d4",
+        "source_checked_at": "2026-12-11T03:58:40.735990+00:00",
+        "status": "receipt_bytes_match"
+      },
+      "document_sha256": "1072a3210abc56abfa6cdba2c8643a79ffa3b09633185d48ad579e334e4a92d4",
+      "draw": "00b2100afd08004d9245427e29ce9a91c846a45530d5c8a2cff3eaeca1b77220",
+      "id": "vote1172-vote_117_2_00271",
+      "source": "congress-b67cd4bc1edbe7ec",
+      "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00271.xml"
+    },
+    {
+      "audit": {
+        "detail": "Domain field review pending.",
+        "observed_sha256": "cba087e23845d09096b0da9ee5914caa1a560beb64284e16064c778f4368eaf5",
+        "source_checked_at": "2026-12-11T03:58:41.622269+00:00",
+        "status": "receipt_bytes_match"
+      },
+      "document_sha256": "cba087e23845d09096b0da9ee5914caa1a560beb64284e16064c778f4368eaf5",
+      "draw": "2795b38afb4cafadac8e8f0788935b5d472ea682f4831cd1f82ff5c9884f5252",
+      "id": "vote1172-vote_117_2_00268",
+      "source": "congress-ebe8971245e18c53",
+      "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00268.xml"
+    }
+  ],
+  "release_manifest_sha256": "54613fd3c5cd8fa2a4c845eddf95ecbd6a75beec71941b1aea202ffc09bde974",
+  "sample_results": {
+    "outside_live_audit_scope": 36,
+    "receipt_bytes_match": 19,
+    "sampled_fields_match": 4
+  },
+  "selection_method": "ratcheck-audit-v1",
+  "snapshot_sha256": "890ca82e82eab766916b18938cc49851d39623aad52b467894223ac97b2ebf47",
+  "snapshot_url": "https://noahwlono.github.io/gentle-side-quest-guild/ratcheck/editions/5772f179f77c8a25095bb0f1aa25cd3488e8b4f46b8eb73ccc203282e79126aa/snapshot.zip"
+}

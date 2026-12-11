@@ -1,0 +1,115 @@
+{
+  "baseline": "21b28d83765dc225e925a9ecd3c5376c863866f4",
+  "discrepancies": [],
+  "exact_fields": [
+    "method",
+    "status",
+    "omitted_covariates",
+    "omitted_terms",
+    "sparsity_note"
+  ],
+  "groups": {
+    "controls/both": {
+      "logistic": 10
+    },
+    "controls/w1": {
+      "logistic": 10
+    },
+    "controls/w2": {
+      "logistic": 10
+    },
+    "joint/both": {
+      "logistic": 1440
+    },
+    "joint/w1": {
+      "logistic": 360
+    },
+    "joint/w2": {
+      "logistic": 1440
+    },
+    "models/both": {
+      "count": 252,
+      "logistic": 252
+    },
+    "models/w1": {
+      "count": 42,
+      "logistic": 42
+    },
+    "models/w2": {
+      "count": 252,
+      "logistic": 252
+    },
+    "robust/both": {
+      "count": 70,
+      "logistic": 70
+    },
+    "robust/w1": {
+      "count": 70,
+      "logistic": 70
+    },
+    "robust/w2": {
+      "count": 70,
+      "logistic": 70
+    }
+  },
+  "methods": {
+    "count": {
+      "Negative binomial NB2, profiled dispersion": 756
+    },
+    "logistic": {
+      "Firth penalized logistic (separated or unstable maximum likelihood) with Wald 95% intervals": 903,
+      "Firth penalized logistic via damped Newton with Wald 95% intervals": 152,
+      "Logistic maximum likelihood": 786,
+      "Logistic maximum likelihood with Wald 95% intervals": 2185
+    }
+  },
+  "numeric_fields": [
+    "log_coefficient",
+    "ratio",
+    "odds_ratio",
+    "ci_low",
+    "ci_high",
+    "wald_p",
+    "dispersion_alpha",
+    "log_likelihood"
+  ],
+  "numpy": "2.3.5",
+  "orders": 20,
+  "original": {
+    "count_fits": 756,
+    "expected_cells_changed": 0,
+    "expected_cells_checked": 15148806,
+    "logistic_fits": 4026,
+    "permutations": 20,
+    "relative_tolerance": "1e-6",
+    "unstable_fits": 0
+  },
+  "original_sha256": "cc35ffa85290b201266bf0675e4fd3d020d13f49dae591f10b2fbe7e94916f06",
+  "python": "3.12.14",
+  "rng": "NumPy PCG64([seed, cohort size, order 1..N])",
+  "seed": 865107,
+  "stability_absolute_tolerance": 0,
+  "stability_relative_tolerance": 1e-06,
+  "table_absolute_tolerance": 2e-09,
+  "table_relative_tolerance": 2e-06,
+  "totals": {
+    "count": {
+      "baseline_fields_compared": 71316,
+      "models": 756,
+      "models_differing_from_table": 0,
+      "models_with_any_unstable_order": 0,
+      "permuted_fields_compared": 1426320,
+      "permuted_fits": 15120,
+      "unstable_model_orders": 0
+    },
+    "logistic": {
+      "baseline_fields_compared": 341636,
+      "models": 4026,
+      "models_differing_from_table": 0,
+      "models_with_any_unstable_order": 0,
+      "permuted_fields_compared": 6832720,
+      "permuted_fits": 80520,
+      "unstable_model_orders": 0
+    }
+  }
+}

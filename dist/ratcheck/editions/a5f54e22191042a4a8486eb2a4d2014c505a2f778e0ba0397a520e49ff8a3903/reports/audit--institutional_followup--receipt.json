@@ -1,0 +1,96 @@
+{
+  "observed": {
+    "dc_recipient": {
+      "amendment_indicator": null,
+      "ein": "920356242",
+      "form_990_501c3_indicator": "X",
+      "form_990_corporation_indicator": "X",
+      "name": "Effective Altruism DC",
+      "period_end": "2025-12-31",
+      "period_start": "2025-01-01"
+    },
+    "grantor": {
+      "amendment_indicator": null,
+      "ein": "471988398",
+      "form_990_501c3_indicator": "X",
+      "form_990_corporation_indicator": "X",
+      "name": "EFFECTIVE VENTURES FOUNDATION USA INC",
+      "period_end": "2025-06-30",
+      "period_start": "2024-07-01"
+    },
+    "grants": [
+      {
+        "cash_usd": "6142",
+        "filer_pdf_physical_page": 43,
+        "noncash_usd": "0",
+        "purpose_as_filed": "EFFECTIVE ALTRUISM COMMUNITY BUILDING",
+        "recipient_ein": "833762873",
+        "recipient_irc_section_as_filed": null,
+        "recipient_name": "EFFECTIVE ALTRUISM AT UCLA",
+        "schedule_i_domestic_org_row": 14
+      },
+      {
+        "cash_usd": "328083",
+        "filer_pdf_physical_page": 43,
+        "noncash_usd": "0",
+        "purpose_as_filed": "GENERAL NONPROFIT SUPPORT",
+        "recipient_ein": "920356242",
+        "recipient_irc_section_as_filed": "501(C)(3)",
+        "recipient_name": "EFFECTIVE ALTRUISM DC",
+        "schedule_i_domestic_org_row": 15
+      },
+      {
+        "cash_usd": "153536",
+        "filer_pdf_physical_page": 44,
+        "noncash_usd": "0",
+        "purpose_as_filed": "EFFECTIVE ALTRUISM COMMUNITY BUILDING",
+        "recipient_ein": "922159750",
+        "recipient_irc_section_as_filed": null,
+        "recipient_name": "EFFECTIVE ALTRUISM NYC INC",
+        "schedule_i_domestic_org_row": 16
+      }
+    ],
+    "schedule_i_domestic_org_rows": 48
+  },
+  "sources": {
+    "dc_recipient_return": {
+      "object_id": "202610499349300206",
+      "xml_sha256": "53c6eaa705e087ae187593b0c831da2a9efefe9873f1d2573f49e39fb5411761",
+      "zip_member": "202610499349300206_public.xml",
+      "zip_url": "https://apps.irs.gov/pub/epostcard/990/xml/2026/2026_TEOS_XML_02A.zip"
+    },
+    "filer_public_pdf": {
+      "sha256": "1f19c5bf9c102d8b1621557e7b506c17e7b22a4722a3434f7f0af58b56daee01",
+      "url": "https://ev.org/wp-content/uploads/2026/06/Effective-Ventures-Foundation-2024-Public-Disclosure-Copy-Website-version.pdf"
+    },
+    "grantor_return": {
+      "object_id": "202601359349300640",
+      "xml_sha256": "ac2430392ff9e096053ac70b23d2a6945fc8365a2890dab28a128bb95c8cf6bf",
+      "zip_member": "202601359349300640_public.xml",
+      "zip_url": "https://apps.irs.gov/pub/epostcard/990/xml/2026/2026_TEOS_XML_05A.zip"
+    },
+    "irs_index": {
+      "entries": [
+        {
+          "EIN": "471988398",
+          "OBJECT_ID": "202601359349300640",
+          "RETURN_TYPE": "990",
+          "TAXPAYER_NAME": "EFFECTIVE VENTURES FOUNDATION USA INC",
+          "TAX_PERIOD": "202506",
+          "XML_BATCH_ID": "2026_TEOS_XML_05A"
+        },
+        {
+          "EIN": "920356242",
+          "OBJECT_ID": "202610499349300206",
+          "RETURN_TYPE": "990",
+          "TAXPAYER_NAME": "Effective Altruism DC",
+          "TAX_PERIOD": "202512",
+          "XML_BATCH_ID": "2026_TEOS_XML_02A"
+        }
+      ],
+      "source_sha256": "230455b11cd96958313f1c2dcf7d4389baef94f69365a7e637fe25d4d55f39d3",
+      "url": "https://apps.irs.gov/pub/epostcard/990/xml/2026/index_2026.csv"
+    }
+  },
+  "verified_at": "2026-12-11T04:11:36.054501+00:00"
+}

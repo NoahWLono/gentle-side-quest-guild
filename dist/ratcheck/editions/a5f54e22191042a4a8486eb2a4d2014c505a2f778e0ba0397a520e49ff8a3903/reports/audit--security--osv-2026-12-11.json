@@ -1,0 +1,377 @@
+{
+  "checked_at": "2026-12-11T03:10:30.496579+00:00",
+  "dependencies": [
+    {
+      "advisories": [],
+      "dependency": "numpy==2.3.5",
+      "paths": [
+        "ops/requirements.txt"
+      ],
+      "query": {
+        "package": {
+          "ecosystem": "PyPI",
+          "name": "numpy"
+        },
+        "version": "2.3.5"
+      }
+    },
+    {
+      "advisories": [
+        "GHSA-22hg-r758-rrw9",
+        "GHSA-24rc-8hj2-v98c",
+        "GHSA-254f-3936-288h",
+        "GHSA-27h8-gf7j-v5hc",
+        "GHSA-332p-7hrc-92wf",
+        "GHSA-3j72-p6qg-6xp7",
+        "GHSA-4558-3h8r-v8xp",
+        "GHSA-45hq-cxwh-f6vc",
+        "GHSA-462x-pgg6-55fp",
+        "GHSA-4rm8-3hmm-39fg",
+        "GHSA-4rr5-89j8-mwwm",
+        "GHSA-4x4j-2g7c-83w6",
+        "GHSA-58r4-6rv3-gfh8",
+        "GHSA-5x8w-8jj5-q52h",
+        "GHSA-5x94-69rx-g8h2",
+        "GHSA-5xm2-6676-qcp9",
+        "GHSA-5xmw-vc9v-4wf2",
+        "GHSA-62p4-gmf7-7g93",
+        "GHSA-654x-cwwv-5j9c",
+        "GHSA-65qm-jvmh-6pqg",
+        "GHSA-6r8x-57c9-28j4",
+        "GHSA-74r2-7ff9-mjj2",
+        "GHSA-78g4-xqwv-q3g8",
+        "GHSA-7mwm-ghpf-9vrm",
+        "GHSA-8g5g-8vmr-9782",
+        "GHSA-8v84-f9pq-wr9x",
+        "GHSA-9hw9-ch79-4vh6",
+        "GHSA-9v9v-9qvf-h2hj",
+        "GHSA-c6hw-5grf-ff96",
+        "GHSA-cp9v-662q-vvx9",
+        "GHSA-f2g6-542v-9j58",
+        "GHSA-fc9g-5qg7-mf45",
+        "GHSA-fj7v-r99m-22gq",
+        "GHSA-g4qv-2jxx-769h",
+        "GHSA-g7cr-3p24-7wf7",
+        "GHSA-g842-9rc4-69pw",
+        "GHSA-gg2r-wvfm-q9rx",
+        "GHSA-j4m9-6w36-pw47",
+        "GHSA-jg86-v3jv-hrpm",
+        "GHSA-jjj6-mw9f-p565",
+        "GHSA-mrfp-p49p-3hf2",
+        "GHSA-p4wg-p73j-c528",
+        "GHSA-p8hx-v2p6-rp84",
+        "GHSA-pchr-8j38-3x4p",
+        "GHSA-pg7v-jwj7-p798",
+        "GHSA-phj9-mv4w-65pm",
+        "GHSA-pwv6-vv43-88gr",
+        "GHSA-q45j-58j2-45rg",
+        "GHSA-r73j-pqj5-w3x7",
+        "GHSA-rfgq-q3w2-pmv2",
+        "GHSA-v9pv-5gc8-w2m6",
+        "GHSA-vjc4-5qp5-m44j",
+        "GHSA-vx6w-vv9f-6gvg",
+        "GHSA-w889-685w-c8fh",
+        "GHSA-whj4-6x5x-4v2j",
+        "GHSA-wjx4-4jcj-g98j",
+        "GHSA-wqgw-9xfh-qf2g",
+        "GHSA-xcvg-w56q-r89m",
+        "GHSA-xgh8-jp6q-p5x8",
+        "GHSA-xj96-63gp-2gmr",
+        "GHSA-xvh5-g6gv-559v",
+        "PYSEC-2026-165",
+        "PYSEC-2026-2250",
+        "PYSEC-2026-2251",
+        "PYSEC-2026-2252",
+        "PYSEC-2026-2253",
+        "PYSEC-2026-2254",
+        "PYSEC-2026-2255",
+        "PYSEC-2026-2256",
+        "PYSEC-2026-2257",
+        "PYSEC-2026-2874",
+        "PYSEC-2026-3451",
+        "PYSEC-2026-3452",
+        "PYSEC-2026-3453",
+        "PYSEC-2026-3454",
+        "PYSEC-2026-3493",
+        "PYSEC-2026-3494",
+        "PYSEC-2026-3495",
+        "PYSEC-2026-3496",
+        "PYSEC-2026-4326",
+        "PYSEC-2026-4327",
+        "PYSEC-2026-4328",
+        "PYSEC-2026-4329",
+        "PYSEC-2026-4330",
+        "PYSEC-2026-4331",
+        "PYSEC-2026-4332",
+        "PYSEC-2026-4333",
+        "PYSEC-2026-4334",
+        "PYSEC-2026-4335",
+        "PYSEC-2026-4336",
+        "PYSEC-2026-4337",
+        "PYSEC-2026-4338",
+        "PYSEC-2026-4339",
+        "PYSEC-2026-4340",
+        "PYSEC-2026-4341",
+        "PYSEC-2026-4342",
+        "PYSEC-2026-4343",
+        "PYSEC-2026-4363"
+      ],
+      "dependency": "pillow==12.1.1",
+      "paths": [
+        "figures/MC1-house-china-select-committee/build/requirements.txt",
+        "figures/ME1-house-energy-and-commerce/build/requirements.txt",
+        "figures/MI1-senate-intelligence/build/requirements.txt",
+        "figures/MR1-senate-armed-services/build/requirements.txt",
+        "figures/MS5-senate-banking/build/requirements.txt"
+      ],
+      "query": {
+        "package": {
+          "ecosystem": "PyPI",
+          "name": "pillow"
+        },
+        "version": "12.1.1"
+      }
+    },
+    {
+      "advisories": [
+        "GHSA-22hg-r758-rrw9",
+        "GHSA-24rc-8hj2-v98c",
+        "GHSA-254f-3936-288h",
+        "GHSA-27h8-gf7j-v5hc",
+        "GHSA-332p-7hrc-92wf",
+        "GHSA-3j72-p6qg-6xp7",
+        "GHSA-4558-3h8r-v8xp",
+        "GHSA-462x-pgg6-55fp",
+        "GHSA-4rm8-3hmm-39fg",
+        "GHSA-4rr5-89j8-mwwm",
+        "GHSA-58r4-6rv3-gfh8",
+        "GHSA-5x8w-8jj5-q52h",
+        "GHSA-5xm2-6676-qcp9",
+        "GHSA-654x-cwwv-5j9c",
+        "GHSA-65qm-jvmh-6pqg",
+        "GHSA-74r2-7ff9-mjj2",
+        "GHSA-78g4-xqwv-q3g8",
+        "GHSA-7mwm-ghpf-9vrm",
+        "GHSA-8g5g-8vmr-9782",
+        "GHSA-9v9v-9qvf-h2hj",
+        "GHSA-c6hw-5grf-ff96",
+        "GHSA-cp9v-662q-vvx9",
+        "GHSA-f2g6-542v-9j58",
+        "GHSA-fc9g-5qg7-mf45",
+        "GHSA-g4qv-2jxx-769h",
+        "GHSA-g7cr-3p24-7wf7",
+        "GHSA-g842-9rc4-69pw",
+        "GHSA-gg2r-wvfm-q9rx",
+        "GHSA-j4m9-6w36-pw47",
+        "GHSA-jg86-v3jv-hrpm",
+        "GHSA-mrfp-p49p-3hf2",
+        "GHSA-p4wg-p73j-c528",
+        "GHSA-p8hx-v2p6-rp84",
+        "GHSA-pchr-8j38-3x4p",
+        "GHSA-q45j-58j2-45rg",
+        "GHSA-rfgq-q3w2-pmv2",
+        "GHSA-v9pv-5gc8-w2m6",
+        "GHSA-vx6w-vv9f-6gvg",
+        "GHSA-w889-685w-c8fh",
+        "GHSA-wqgw-9xfh-qf2g",
+        "GHSA-xcvg-w56q-r89m",
+        "GHSA-xgh8-jp6q-p5x8",
+        "GHSA-xvh5-g6gv-559v",
+        "PYSEC-2026-4326",
+        "PYSEC-2026-4327",
+        "PYSEC-2026-4328",
+        "PYSEC-2026-4329",
+        "PYSEC-2026-4330",
+        "PYSEC-2026-4331",
+        "PYSEC-2026-4332",
+        "PYSEC-2026-4333",
+        "PYSEC-2026-4334",
+        "PYSEC-2026-4335",
+        "PYSEC-2026-4336",
+        "PYSEC-2026-4337",
+        "PYSEC-2026-4338",
+        "PYSEC-2026-4339",
+        "PYSEC-2026-4340",
+        "PYSEC-2026-4341",
+        "PYSEC-2026-4342",
+        "PYSEC-2026-4343",
+        "PYSEC-2026-4363"
+      ],
+      "dependency": "pillow==12.3.0",
+      "paths": [
+        "figures/MA1-all-committees/build/requirements.txt",
+        "figures/MO1-gifts-overview/build/requirements.txt",
+        "figures/MW2-house-intelligence/build/requirements.txt",
+        "figures/MW4-house-intelligence-tiles/build/requirements.txt"
+      ],
+      "query": {
+        "package": {
+          "ecosystem": "PyPI",
+          "name": "pillow"
+        },
+        "version": "12.3.0"
+      }
+    },
+    {
+      "advisories": [],
+      "dependency": "playwright==1.62.0",
+      "paths": [
+        "figures/AR1-anthropic-roster-by-name/build/requirements.txt",
+        "figures/AR2-anthropic-roster-in-three-cards/build/requirements.txt",
+        "figures/BK1-banks-amended-reports/build/requirements.txt",
+        "figures/C1-cotton-three-listed-bills/build/requirements.txt",
+        "figures/C3-chip-security-act-in-its-own-words/build/requirements.txt",
+        "figures/EM1-employers-compared/build/requirements.txt",
+        "figures/MB1-chip-export-bills-map/build/requirements.txt",
+        "figures/MB3-both-directions/build/requirements.txt",
+        "figures/ME2-frontier-act-card/build/requirements.txt",
+        "figures/ME3-frontier-act-who-named-it/build/requirements.txt",
+        "figures/MO1-gifts-overview/build/requirements.txt",
+        "figures/MS1-mccormick-card/build/requirements.txt",
+        "figures/MS2-krishnamoorthi-card/build/requirements.txt",
+        "figures/MS3-khanna-card/build/requirements.txt",
+        "figures/MS4-lieu-card/build/requirements.txt",
+        "figures/MS6-cotton-card/build/requirements.txt",
+        "figures/MW2-house-intelligence/build/requirements.txt",
+        "figures/MW3-house-foreign-affairs/build/requirements.txt",
+        "figures/MW4-house-intelligence-tiles/build/requirements.txt",
+        "figures/OB1-frontier-act-whole-act-card/build/requirements.txt",
+        "figures/SAFE-AI-Act-draft-authors-card/build/requirements.txt",
+        "figures/SD1-same-day-shuffle/build/requirements.txt",
+        "figures/SD3-same-day-largest-days/build/requirements.txt",
+        "figures/SD4-same-day-bars/build/requirements.txt",
+        "figures/SD5-same-day-bars-by-part/build/requirements.txt",
+        "figures/SD6-same-day-employer-bars/build/requirements.txt",
+        "figures/TR1-trace-act-two-sponsors/build/requirements.txt"
+      ],
+      "query": {
+        "package": {
+          "ecosystem": "PyPI",
+          "name": "playwright"
+        },
+        "version": "1.62.0"
+      }
+    },
+    {
+      "advisories": [],
+      "dependency": "pyyaml==6.0.3",
+      "paths": [
+        "ops/security/requirements.txt"
+      ],
+      "query": {
+        "package": {
+          "ecosystem": "PyPI",
+          "name": "pyyaml"
+        },
+        "version": "6.0.3"
+      }
+    },
+    {
+      "advisories": [],
+      "dependency": "actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683",
+      "paths": [
+        ".github/workflows/check.yml",
+        ".github/workflows/observatory.yml",
+        ".github/workflows/security-audit.yml"
+      ],
+      "query": {
+        "commit": "11bd71901bbe5b1630ceea73d27597364c9af683"
+      }
+    },
+    {
+      "advisories": [],
+      "dependency": "actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e",
+      "paths": [
+        ".github/workflows/observatory.yml"
+      ],
+      "query": {
+        "commit": "d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e"
+      }
+    },
+    {
+      "advisories": [],
+      "dependency": "actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093",
+      "paths": [
+        ".github/workflows/observatory.yml"
+      ],
+      "query": {
+        "commit": "d3f86a106a0bac45b974a628896c90dbdf5c8093"
+      }
+    },
+    {
+      "advisories": [],
+      "dependency": "actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02",
+      "paths": [
+        ".github/workflows/observatory.yml",
+        ".github/workflows/security-audit.yml"
+      ],
+      "query": {
+        "commit": "ea165f8d65b6e75b540449e92b4886f43607fa02"
+      }
+    },
+    {
+      "advisories": [],
+      "dependency": "actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa",
+      "paths": [
+        ".github/workflows/observatory.yml"
+      ],
+      "query": {
+        "commit": "56afc609e74202658d3ffba0e8f6dda462b719fa"
+      }
+    }
+  ],
+  "endpoint": "https://api.osv.dev/v1/querybatch",
+  "input_sha256": {
+    ".github/workflows/check.yml": "9eadb8545968b99dbe305cc346981f551d17a97b481b294b0ed727ef487ff9fc",
+    ".github/workflows/observatory.yml": "0f6cfa35eeed7fde843b2b0491a2e238bb7c10bd5f29ff30b9ebf3d800496a69",
+    ".github/workflows/security-audit.yml": "ddab3e5cd70ee530ad326567b0f72afa9fa8c6cd8b8399af0319a2751efdc536",
+    "figures/AR1-anthropic-roster-by-name/build/requirements.txt": "cfa2186c0470feac813f1ac67c71e54a53021ec949026946255874958d245e82",
+    "figures/AR2-anthropic-roster-in-three-cards/build/requirements.txt": "cfa2186c0470feac813f1ac67c71e54a53021ec949026946255874958d245e82",
+    "figures/BK1-banks-amended-reports/build/requirements.txt": "cfa2186c0470feac813f1ac67c71e54a53021ec949026946255874958d245e82",
+    "figures/C1-cotton-three-listed-bills/build/requirements.txt": "cfa2186c0470feac813f1ac67c71e54a53021ec949026946255874958d245e82",
+    "figures/C3-chip-security-act-in-its-own-words/build/requirements.txt": "cfa2186c0470feac813f1ac67c71e54a53021ec949026946255874958d245e82",
+    "figures/EM1-employers-compared/build/requirements.txt": "cfa2186c0470feac813f1ac67c71e54a53021ec949026946255874958d245e82",
+    "figures/MA1-all-committees/build/requirements.txt": "ec3dd693709bb66cfe963bf5d641f59631dd820138510d57d8d30426e37be355",
+    "figures/MB1-chip-export-bills-map/build/requirements.txt": "cfa2186c0470feac813f1ac67c71e54a53021ec949026946255874958d245e82",
+    "figures/MB3-both-directions/build/requirements.txt": "cfa2186c0470feac813f1ac67c71e54a53021ec949026946255874958d245e82",
+    "figures/MC1-house-china-select-committee/build/requirements.txt": "c683d20a2483eda63f8789cf508cb2956d36be706464eec86de6ae8f0a41f841",
+    "figures/ME1-house-energy-and-commerce/build/requirements.txt": "c683d20a2483eda63f8789cf508cb2956d36be706464eec86de6ae8f0a41f841",
+    "figures/ME2-frontier-act-card/build/requirements.txt": "cfa2186c0470feac813f1ac67c71e54a53021ec949026946255874958d245e82",
+    "figures/ME3-frontier-act-who-named-it/build/requirements.txt": "cfa2186c0470feac813f1ac67c71e54a53021ec949026946255874958d245e82",
+    "figures/MI1-senate-intelligence/build/requirements.txt": "8bcc10408300e71ecbe34d62119e644c94602dbe33d96dfaa413da1f70eb77b8",
+    "figures/MO1-gifts-overview/build/requirements.txt": "bea249a6275594b2d0e581be82b21af034f92eaab1b0588206b347a37ddb75d9",
+    "figures/MR1-senate-armed-services/build/requirements.txt": "8bcc10408300e71ecbe34d62119e644c94602dbe33d96dfaa413da1f70eb77b8",
+    "figures/MS1-mccormick-card/build/requirements.txt": "cfa2186c0470feac813f1ac67c71e54a53021ec949026946255874958d245e82",
+    "figures/MS2-krishnamoorthi-card/build/requirements.txt": "cfa2186c0470feac813f1ac67c71e54a53021ec949026946255874958d245e82",
+    "figures/MS3-khanna-card/build/requirements.txt": "cfa2186c0470feac813f1ac67c71e54a53021ec949026946255874958d245e82",
+    "figures/MS4-lieu-card/build/requirements.txt": "cfa2186c0470feac813f1ac67c71e54a53021ec949026946255874958d245e82",
+    "figures/MS5-senate-banking/build/requirements.txt": "afef94cb54188a888fb6b5b25f2997dc269414d0f5523f00b734ed9b0e3020ad",
+    "figures/MS6-cotton-card/build/requirements.txt": "cfa2186c0470feac813f1ac67c71e54a53021ec949026946255874958d245e82",
+    "figures/MW2-house-intelligence/build/requirements.txt": "bea249a6275594b2d0e581be82b21af034f92eaab1b0588206b347a37ddb75d9",
+    "figures/MW3-house-foreign-affairs/build/requirements.txt": "cfa2186c0470feac813f1ac67c71e54a53021ec949026946255874958d245e82",
+    "figures/MW4-house-intelligence-tiles/build/requirements.txt": "bea249a6275594b2d0e581be82b21af034f92eaab1b0588206b347a37ddb75d9",
+    "figures/OB1-frontier-act-whole-act-card/build/requirements.txt": "cfa2186c0470feac813f1ac67c71e54a53021ec949026946255874958d245e82",
+    "figures/SAFE-AI-Act-draft-authors-card/build/requirements.txt": "f35e9238336d5b341dabb9dc8f584652b27aa11fe3c80ba3b7182bd2b2b2c822",
+    "figures/SD1-same-day-shuffle/build/requirements.txt": "cfa2186c0470feac813f1ac67c71e54a53021ec949026946255874958d245e82",
+    "figures/SD3-same-day-largest-days/build/requirements.txt": "cfa2186c0470feac813f1ac67c71e54a53021ec949026946255874958d245e82",
+    "figures/SD4-same-day-bars/build/requirements.txt": "cfa2186c0470feac813f1ac67c71e54a53021ec949026946255874958d245e82",
+    "figures/SD5-same-day-bars-by-part/build/requirements.txt": "cfa2186c0470feac813f1ac67c71e54a53021ec949026946255874958d245e82",
+    "figures/SD6-same-day-employer-bars/build/requirements.txt": "cfa2186c0470feac813f1ac67c71e54a53021ec949026946255874958d245e82",
+    "figures/TR1-trace-act-two-sponsors/build/requirements.txt": "cfa2186c0470feac813f1ac67c71e54a53021ec949026946255874958d245e82",
+    "ops/requirements.txt": "9fa08cfb1be2cb8685872617cba3fafffd654aba7cfd9db04ce945a8ce02af8c",
+    "ops/security/requirements.txt": "5d65cd64e3e3313c41e87170a947e6561c322b3a96ba8bf3d9053d1ea0d5b5a1"
+  },
+  "inventory": {
+    "requirements_files": 35,
+    "workflows": 3
+  },
+  "osv_receipts": [
+    {
+      "request_sha256": "e43588e1c1ae03c1f13fbf3ae5c0189af65d92097dd462ae83044335570edd9e",
+      "response_sha256": "c22fdd40569823c0dde5fa7c76b713974917dd75077afffcfa08069276de9f3c"
+    }
+  ],
+  "osv_status": "complete",
+  "scope": "Declared exact Python versions and top-level GitHub action commits. OS packages, transitive dependencies and action internals are outside this inventory.",
+  "workflow_or_manifest_findings": []
+}

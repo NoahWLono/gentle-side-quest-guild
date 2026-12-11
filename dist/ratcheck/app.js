@@ -246,7 +246,7 @@ function overview() {
     ).length;
     const counts =
       [
-        meta ? meta.toLocaleString() + " financial records" : null,
+        meta ? meta.toLocaleString() + (meta === 1 ? " financial record" : " financial records") : null,
         filings ? filings + " lobbying filings" : null,
       ]
         .filter(Boolean)
@@ -702,6 +702,27 @@ function securityList(records) {
     "securities transactions",
   );
 }
+function recipientPeriodDisclosures(records) {
+  const rows = records.filter((r) => r.payload.category === "form_990_schedule_i_recipient_report");
+  if (!rows.length) return null;
+  return join(
+    node("details"),
+    node("summary", "Form 990 grants by fiscal year and recipient (" + rows.length + ")"),
+    p("Each row gives the amount the filer reported for a recipient over its fiscal year. Payment dates, the number of transfers and the original source of the funds are unknown. Transaction totals exclude these annual amounts.", "note"),
+    panel(rows, (r) => {
+      const d = r.payload;
+      return [
+        d.fiscal_period_start + " to " + d.fiscal_period_end,
+        d.payer,
+        d.recipient,
+        money({amount_cents: d.cash_grant_cents}),
+        money({amount_cents: d.noncash_assistance_cents}),
+        d.purpose,
+        join(node("div", null, "refs"), citation(r.source_url, "Filed schedule →"), link("Row and checksums", recLink(r))),
+      ];
+    }, ["Fiscal period", "Filer", "Recipient as filed", "Cash", "Noncash assistance", "Filed purpose", "Sources"], "Schedule I recipient disclosures"),
+  );
+}
 function securities(params) {
   const scope = params.get("scope") || "";
   heading(
@@ -808,6 +829,8 @@ function evidence(params, isGraph = false) {
   }
   const discoverySection = employerDiscoveries(rows);
   if (discoverySection) main.append(discoverySection);
+  const recipientReports = recipientPeriodDisclosures(rows);
+  if (recipientReports) main.append(recipientReports);
   const finances = rows.filter((r) => r.kind === "financial");
   const categories = [
     ...new Set(finances.map((r) => r.payload.category).filter(Boolean)),
@@ -860,7 +883,8 @@ function institutions(params) {
   );
   main.append(evidenceTabs("institutions", scope));
   const all = data.ledger.filter(
-    (r) => r.source.startsWith("registry-") || r.source.startsWith("sec-"),
+    (r) => r.source.startsWith("registry-") || r.source.startsWith("sec-") ||
+      r.payload.category === "form_990_schedule_i_recipient_report",
   );
   const [eco, fieldEco] = select(
     "Ecosystem",
@@ -884,9 +908,12 @@ function institutions(params) {
             JSON.stringify(r).toLowerCase().includes(query),
         )
         .sort((a, b) => when(b).localeCompare(when(a)));
-    results.replaceChildren(
+    results.replaceChildren();
+    const recipientReports = recipientPeriodDisclosures(rows);
+    if (recipientReports) results.append(recipientReports);
+    results.append(
       panel(
-        rows,
+        rows.filter((r) => r.payload.category !== "form_990_schedule_i_recipient_report"),
         (r) => [
           link(categoryLabel(r.payload.category), recLink(r)),
           r.payload.issuer ||
@@ -1692,9 +1719,9 @@ function allVotes() {
   return merged("vote", "votes");
 }
 function allPosts() {
+  const date = (r) => r.date || r.posted_at || r.published_at || "";
   return [...merged("statement", "statements"), ...data.upstream_posts].sort(
-    (a, b) =>
-      (b.date || b.posted_at || "").localeCompare(a.date || a.posted_at || ""),
+    (a, b) => date(b).localeCompare(date(a)),
   );
 }
 function billList(rows) {
@@ -1938,11 +1965,17 @@ function statementList(rows) {
     rows,
     (s) => [
       s.date || s.posted_at || s.published_at || "Unknown",
-      s.name ||
+      s.speaker_as_listed || s.name ||
         (s.member_ids || [])
           .map((id) => data.members.find((m) => m.bioguide === id)?.name || id)
-          .join(", "),
-      s.title ||
+          .join(", ") ||
+        (s.publisher ? "Publisher: " + s.publisher : "Unattributed"),
+      s.speaker_as_listed ? join(
+        node("div"),
+        node("strong", s.title || s.statement_type),
+        p(s.statement_type),
+        s.text ? p("“" + s.text + "”" + (s.excerpt_pdf_page ? " (PDF p. " + s.excerpt_pdf_page + ")" : "")) : null,
+      ) : s.title ||
         [s.statement_type, s.text].filter(Boolean).join(" · ") ||
         s.type ||
         "See source",
@@ -1950,6 +1983,7 @@ function statementList(rows) {
       join(
         node("div", null, "refs"),
         citation(s.item_url || s.source_url),
+        s.hearing_url ? citation(s.hearing_url, "Committee hearing →") : null,
         s.corpus_url ? citation(s.corpus_url, "Coding table →") : null,
         s.post_url ? citation(s.post_url, "Published post →") : null,
         s.record_source
@@ -1960,7 +1994,7 @@ function statementList(rows) {
           : null,
       ),
     ],
-    ["Date", "Member", "Statement or record type", "Evidence basis", "Sources"],
+    ["Date", "Speaker or publisher", "Statement or record type", "Evidence basis", "Sources"],
     "statement records",
   );
 }

@@ -1,0 +1,155 @@
+{
+  "baseline": "21b28d83765dc225e925a9ecd3c5376c863866f4",
+  "browser_runs": [
+    {
+      "browser": "Chromium 156.0.8078.79 built on Debian GNU/Linux 13 (trixie)",
+      "files": {
+        "figure.html": {
+          "expected_sha256": "3c991aa5cf8d909afc1407544da4afade4b66c8bba8fa9b3175b24f95dd953be",
+          "observed_sha256": "3c991aa5cf8d909afc1407544da4afade4b66c8bba8fa9b3175b24f95dd953be",
+          "same_bytes": true
+        },
+        "figure.png": {
+          "expected_sha256": "4ddda9f102c87d055028e1ff27b8e61a7bf08a79e7f6e620753d89f599048639",
+          "observed_sha256": "4ddda9f102c87d055028e1ff27b8e61a7bf08a79e7f6e620753d89f599048639",
+          "same_bytes": true
+        },
+        "layout.tsv": {
+          "expected_sha256": "e29e25e913b40b268829461ac40903fb18c12c7460a5627449859fa5abf70118",
+          "observed_sha256": "e29e25e913b40b268829461ac40903fb18c12c7460a5627449859fa5abf70118",
+          "same_bytes": true
+        }
+      },
+      "five_output_files_exact_on_effective_transport": true,
+      "geometry": {
+        "line_counts_changed": 0,
+        "max_absolute_geometry_delta_css_px": 0.0,
+        "text_elements": 21
+      },
+      "layout_checks": "build: wrote figure.html (21 texts); browser 156.0.8078.79; 21 texts measured, title 3 lines, feet 4 lines, smallest read at 560 px 8.59 px, 21 runs kept on one line, rows 0.754 of the height, 0 faults; figure.png 3000 by 3000",
+      "managed_chromium_policy_mounted_for_chrome": false,
+      "original_exit": 1,
+      "original_file_navigation_blocked": true,
+      "original_final_line": "reproduce: FAIL (build.py exited 1)",
+      "pixels": {
+        "different_pixels": 0,
+        "expected_mode": "RGB",
+        "expected_size": [
+          3000,
+          3000
+        ],
+        "max_absolute_channel_delta": 0,
+        "mean_absolute_rgb_channel_delta": 0.0,
+        "observed_mode": "RGB",
+        "observed_size": [
+          3000,
+          3000
+        ],
+        "total_pixels": 9000000
+      },
+      "published_browser_expected": "Google Chrome 158.0.8127.88",
+      "source_table_bytes_match": {
+        "authors_lines_main_count.tsv": true,
+        "house_members_dec7.tsv": true
+      },
+      "transport_for_visual_comparison": "identical generated HTML served at loopback"
+    },
+    {
+      "browser": "Google Chrome 158.0.8127.88",
+      "files": {
+        "figure.html": {
+          "expected_sha256": "3c991aa5cf8d909afc1407544da4afade4b66c8bba8fa9b3175b24f95dd953be",
+          "observed_sha256": "3c991aa5cf8d909afc1407544da4afade4b66c8bba8fa9b3175b24f95dd953be",
+          "same_bytes": true
+        },
+        "figure.png": {
+          "expected_sha256": "4ddda9f102c87d055028e1ff27b8e61a7bf08a79e7f6e620753d89f599048639",
+          "observed_sha256": "4ddda9f102c87d055028e1ff27b8e61a7bf08a79e7f6e620753d89f599048639",
+          "same_bytes": true
+        },
+        "layout.tsv": {
+          "expected_sha256": "e29e25e913b40b268829461ac40903fb18c12c7460a5627449859fa5abf70118",
+          "observed_sha256": "e29e25e913b40b268829461ac40903fb18c12c7460a5627449859fa5abf70118",
+          "same_bytes": true
+        }
+      },
+      "five_output_files_exact_on_effective_transport": true,
+      "geometry": {
+        "line_counts_changed": 0,
+        "max_absolute_geometry_delta_css_px": 0.0,
+        "text_elements": 21
+      },
+      "layout_checks": "build: wrote figure.html (21 texts); browser 158.0.8127.88; 21 texts measured, title 3 lines, feet 4 lines, smallest read at 560 px 8.59 px, 21 runs kept on one line, rows 0.754 of the height, 0 faults; figure.png 3000 by 3000",
+      "managed_chromium_policy_mounted_for_chrome": true,
+      "original_exit": 1,
+      "original_file_navigation_blocked": true,
+      "original_final_line": "reproduce: FAIL (build.py exited 1)",
+      "pixels": {
+        "different_pixels": 0,
+        "expected_mode": "RGB",
+        "expected_size": [
+          3000,
+          3000
+        ],
+        "max_absolute_channel_delta": 0,
+        "mean_absolute_rgb_channel_delta": 0.0,
+        "observed_mode": "RGB",
+        "observed_size": [
+          3000,
+          3000
+        ],
+        "total_pixels": 9000000
+      },
+      "published_browser_expected": "Google Chrome 158.0.8127.88",
+      "source_table_bytes_match": {
+        "authors_lines_main_count.tsv": true,
+        "house_members_dec7.tsv": true
+      },
+      "transport_for_visual_comparison": "identical generated HTML served at loopback"
+    }
+  ],
+  "bundled_inter_license": "SIL Open Font License 1.1",
+  "checks": {
+    "check.py": "check: PASS",
+    "check_claims.py": "check_claims: PASS"
+  },
+  "figure": "figures/SAFE-AI-Act-draft-authors-card",
+  "independent_recount": {
+    "authors": {
+      "Beyer": {
+        "bioguide": "B001292",
+        "lines": 11,
+        "members_at_same_amount": 1,
+        "net_usd": "40000.00",
+        "rank_among_matched_members": 30
+      },
+      "Jacobs": {
+        "bioguide": "J000305",
+        "lines": 0,
+        "members_at_same_amount": 282,
+        "net_usd": "0.00",
+        "rank_among_matched_members": 150
+      },
+      "Maloy": {
+        "bioguide": "M001228",
+        "lines": 10,
+        "members_at_same_amount": 4,
+        "net_usd": "35000.00",
+        "rank_among_matched_members": 41
+      }
+    },
+    "house_members_with_positive_employee_gifts": 149,
+    "house_members_with_study_rows": 431,
+    "sets_with_at_least_two_positive": 3649606,
+    "three_member_sets": 13251095
+  },
+  "inputs_sha256": {
+    "data/committees/MA1-all-committees/chamber_changes.tsv": "31bfbbfff26097a5e47fb92a3d1ae7b4944a485b6a6bfce9aed454d603c10948",
+    "data/committees/MA1-all-committees/members.tsv": "1f8e35272704500ca353dcd9a37728b7f9e3f29506e66bbf3bddb54cc60fc8d3",
+    "data/money/frozen_employee_gifts.tsv": "4b8c42a28924a692ee10769dc1851f2083369a5ac38f8b4dc737f970d160a6d7",
+    "data/money/member_totals.tsv": "44c6a4770c0eaaf0cebf20e4fa7d7d0665c7f527652ca1ba3a83e1acfe1e82d7"
+  },
+  "manifest_entries_verified": 27,
+  "playwright": "1.62.0",
+  "repository_license": "CC BY 4.0"
+}

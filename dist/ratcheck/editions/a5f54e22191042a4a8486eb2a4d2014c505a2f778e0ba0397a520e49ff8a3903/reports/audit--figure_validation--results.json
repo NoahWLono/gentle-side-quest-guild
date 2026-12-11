@@ -1,0 +1,645 @@
+{
+  "architecture": "x86_64",
+  "baseline": "21b28d83765dc225e925a9ecd3c5376c863866f4",
+  "browsers": {
+    "comparison_chromium": {
+      "selected_executable_sha256": "2c8d32d29dc6781c35ae196ea83299d507ac88fc339301abe74672feda299779",
+      "version": "Chromium 156.0.8078.79 built on Debian GNU/Linux 13 (trixie)"
+    },
+    "reference_chrome": {
+      "selected_executable_sha256": "4d7a44aee38b1a1aa1f8d52b13b76208c6230098dc9a29b47a65d3f3a9c42998",
+      "version": "Google Chrome 158.0.8127.88"
+    }
+  },
+  "entries": {
+    "AR2-anthropic-roster-in-three-cards": {
+      "check": [
+        "made again: 0 faults",
+        "record: 165 elements, 0 faults",
+        "rendered: 114 texts and 54 marks measured, 0 faults",
+        "planted faults: 21 of 21 refused",
+        "check_set: PASS"
+      ],
+      "manifest_files_verified": 43,
+      "renders": {
+        "comparison_chromium_host": {
+          "direct_builder_error": "ERR_BLOCKED_BY_ADMINISTRATOR",
+          "direct_builder_exit_code": 1,
+          "entry_point": "build/reproduce_set.py",
+          "exit_code": 1,
+          "fontconfig_rgba": "5",
+          "outputs": {
+            "elements.tsv": {
+              "archived_sha256": "a5008926a9cea845357c121fc62538f66b6d8fd1fa4445bcbd9aedca7d483e17",
+              "byte_identical": true,
+              "present": true,
+              "rebuilt_sha256": "a5008926a9cea845357c121fc62538f66b6d8fd1fa4445bcbd9aedca7d483e17"
+            },
+            "figure_1.html": {
+              "archived_sha256": "1516996756e9bc7db807240fb7c1efbdc25b74269e2e693d0bb8cad18ff761c4",
+              "byte_identical": true,
+              "present": true,
+              "rebuilt_sha256": "1516996756e9bc7db807240fb7c1efbdc25b74269e2e693d0bb8cad18ff761c4"
+            },
+            "figure_1.png": {
+              "archived_sha256": "a75246c08348a0b8ad3b8460c362a631c520f6f9cc9c7fb328685d157cf9332f",
+              "present": false
+            },
+            "figure_2.html": {
+              "archived_sha256": "bc15addd1cc7978c6faa7c9536dc09ce421ed5c92b559f43620eb5817ea33a51",
+              "byte_identical": true,
+              "present": true,
+              "rebuilt_sha256": "bc15addd1cc7978c6faa7c9536dc09ce421ed5c92b559f43620eb5817ea33a51"
+            },
+            "figure_2.png": {
+              "archived_sha256": "a68847ee92af6209375e5db65ef35bee1ee8be60c4711d5a05b51ece6cf38781",
+              "present": false
+            },
+            "figure_3.html": {
+              "archived_sha256": "3cc39eb124c23fbdd37e79855ad918515211838c65add8fb1dd754b0a22740ca",
+              "byte_identical": true,
+              "present": true,
+              "rebuilt_sha256": "3cc39eb124c23fbdd37e79855ad918515211838c65add8fb1dd754b0a22740ca"
+            },
+            "figure_3.png": {
+              "archived_sha256": "8f8eb5e7cd5378f21225c5aa2988cd71afd9cffa1147d07a8d7bc9cb45afa0c4",
+              "present": false
+            }
+          },
+          "stdout": [
+            "DIFFERS figure_1.png",
+            "  DIFFERS figure_2.png",
+            "  DIFFERS figure_3.png",
+            "reproduce_set: 4 of 7 files made again byte for byte",
+            "record: 165 elements, 0 faults",
+            "reproduce_set: FAIL"
+          ]
+        },
+        "reference_chrome_host": {
+          "entry_point": "build/reproduce_set.py",
+          "exit_code": 0,
+          "fontconfig_rgba": "5",
+          "outputs": {
+            "elements.tsv": {
+              "archived_sha256": "a5008926a9cea845357c121fc62538f66b6d8fd1fa4445bcbd9aedca7d483e17",
+              "byte_identical": true,
+              "present": true,
+              "rebuilt_sha256": "a5008926a9cea845357c121fc62538f66b6d8fd1fa4445bcbd9aedca7d483e17"
+            },
+            "figure_1.html": {
+              "archived_sha256": "1516996756e9bc7db807240fb7c1efbdc25b74269e2e693d0bb8cad18ff761c4",
+              "byte_identical": true,
+              "present": true,
+              "rebuilt_sha256": "1516996756e9bc7db807240fb7c1efbdc25b74269e2e693d0bb8cad18ff761c4"
+            },
+            "figure_1.png": {
+              "archived_dimensions": [
+                3000,
+                3000
+              ],
+              "archived_sha256": "a75246c08348a0b8ad3b8460c362a631c520f6f9cc9c7fb328685d157cf9332f",
+              "byte_identical": true,
+              "changed_pixels": 0,
+              "max_channel_difference": 0,
+              "mean_absolute_rgb_channel_difference": 0.0,
+              "pixels": 9000000,
+              "present": true,
+              "rebuilt_dimensions": [
+                3000,
+                3000
+              ],
+              "rebuilt_sha256": "a75246c08348a0b8ad3b8460c362a631c520f6f9cc9c7fb328685d157cf9332f"
+            },
+            "figure_2.html": {
+              "archived_sha256": "bc15addd1cc7978c6faa7c9536dc09ce421ed5c92b559f43620eb5817ea33a51",
+              "byte_identical": true,
+              "present": true,
+              "rebuilt_sha256": "bc15addd1cc7978c6faa7c9536dc09ce421ed5c92b559f43620eb5817ea33a51"
+            },
+            "figure_2.png": {
+              "archived_dimensions": [
+                3000,
+                3000
+              ],
+              "archived_sha256": "a68847ee92af6209375e5db65ef35bee1ee8be60c4711d5a05b51ece6cf38781",
+              "byte_identical": true,
+              "changed_pixels": 0,
+              "max_channel_difference": 0,
+              "mean_absolute_rgb_channel_difference": 0.0,
+              "pixels": 9000000,
+              "present": true,
+              "rebuilt_dimensions": [
+                3000,
+                3000
+              ],
+              "rebuilt_sha256": "a68847ee92af6209375e5db65ef35bee1ee8be60c4711d5a05b51ece6cf38781"
+            },
+            "figure_3.html": {
+              "archived_sha256": "3cc39eb124c23fbdd37e79855ad918515211838c65add8fb1dd754b0a22740ca",
+              "byte_identical": true,
+              "present": true,
+              "rebuilt_sha256": "3cc39eb124c23fbdd37e79855ad918515211838c65add8fb1dd754b0a22740ca"
+            },
+            "figure_3.png": {
+              "archived_dimensions": [
+                3000,
+                3000
+              ],
+              "archived_sha256": "8f8eb5e7cd5378f21225c5aa2988cd71afd9cffa1147d07a8d7bc9cb45afa0c4",
+              "byte_identical": true,
+              "changed_pixels": 0,
+              "max_channel_difference": 0,
+              "mean_absolute_rgb_channel_difference": 0.0,
+              "pixels": 9000000,
+              "present": true,
+              "rebuilt_dimensions": [
+                3000,
+                3000
+              ],
+              "rebuilt_sha256": "8f8eb5e7cd5378f21225c5aa2988cd71afd9cffa1147d07a8d7bc9cb45afa0c4"
+            }
+          },
+          "stdout": [
+            "build_set: PASS",
+            "reproduce_set: 7 of 7 files made again byte for byte",
+            "check_set: PASS",
+            "reproduce_set: PASS"
+          ]
+        }
+      },
+      "source_tables": {
+        "elements.tsv": {
+          "archived_sha256": "e1236e98320cbf8161e48078a6a2fbbc52f7357bfda17ebea0ac104e407eee26",
+          "byte_identical": true,
+          "present": true,
+          "rebuilt_sha256": "e1236e98320cbf8161e48078a6a2fbbc52f7357bfda17ebea0ac104e407eee26"
+        },
+        "quotes.tsv": {
+          "archived_sha256": "0ccf367a93468eb0678c036c60cfef991ee42f7c627da8151fe15c8dee1642cd",
+          "byte_identical": true,
+          "present": true,
+          "rebuilt_sha256": "0ccf367a93468eb0678c036c60cfef991ee42f7c627da8151fe15c8dee1642cd"
+        },
+        "record.tsv": {
+          "archived_sha256": "874a3797a344382ec0780e1f742d4f5afa0ccb29a2e7fceca7d9cc3412d9cd74",
+          "byte_identical": true,
+          "present": true,
+          "rebuilt_sha256": "874a3797a344382ec0780e1f742d4f5afa0ccb29a2e7fceca7d9cc3412d9cd74"
+        },
+        "record/hits.tsv": {
+          "archived_sha256": "cf8df39c35b31e169dc4f95cf8f18f86f57c7bd5e8a39b5c6ce5299d8d107882",
+          "byte_identical": true,
+          "present": true,
+          "rebuilt_sha256": "cf8df39c35b31e169dc4f95cf8f18f86f57c7bd5e8a39b5c6ce5299d8d107882"
+        },
+        "record/left_out.tsv": {
+          "archived_sha256": "d2633e0b7cce8f753f43566b9a27e02785c52f10d447a4b890fe3589c53c2a22",
+          "byte_identical": true,
+          "present": true,
+          "rebuilt_sha256": "d2633e0b7cce8f753f43566b9a27e02785c52f10d447a4b890fe3589c53c2a22"
+        },
+        "record/mirror.tsv": {
+          "archived_sha256": "8f2ce0ac207dcab53766640531932f94a9df5ec90787cff424160bc6780f10d6",
+          "byte_identical": true,
+          "present": true,
+          "rebuilt_sha256": "8f2ce0ac207dcab53766640531932f94a9df5ec90787cff424160bc6780f10d6"
+        },
+        "record/near_words.tsv": {
+          "archived_sha256": "3dc32c194decc329708f296082e9cf7e8daf0d93477ef558db00d3cae5886ad6",
+          "byte_identical": true,
+          "present": true,
+          "rebuilt_sha256": "3dc32c194decc329708f296082e9cf7e8daf0d93477ef558db00d3cae5886ad6"
+        },
+        "record/no_position.tsv": {
+          "archived_sha256": "ca8f4efffe09716b814ad497136b23b903138eae12a158c8d2d32b0e55a3eb1f",
+          "byte_identical": true,
+          "present": true,
+          "rebuilt_sha256": "ca8f4efffe09716b814ad497136b23b903138eae12a158c8d2d32b0e55a3eb1f"
+        },
+        "record/nvidia_rows.tsv": {
+          "archived_sha256": "f0380e99ae76688d298d8daa3e4dd925b553601081a8cc0aab47308f15703e85",
+          "byte_identical": true,
+          "present": true,
+          "rebuilt_sha256": "f0380e99ae76688d298d8daa3e4dd925b553601081a8cc0aab47308f15703e85"
+        },
+        "record/rows.tsv": {
+          "archived_sha256": "1290b40f1714bb004f9b4e38b8e856b5c90a08ea5dbdd0460ce16a95c0a84dee",
+          "byte_identical": true,
+          "present": true,
+          "rebuilt_sha256": "1290b40f1714bb004f9b4e38b8e856b5c90a08ea5dbdd0460ce16a95c0a84dee"
+        }
+      }
+    },
+    "MB1-chip-export-bills-map": {
+      "claim_checks": [
+        "check_claims: PASS (72 sentences, 0 faults)",
+        "check_claims --plant: 3 of 3 planted faults refused"
+      ],
+      "manifest_files_verified": 47,
+      "record_checks": [
+        "PASS record.tsv from record/",
+        "PASS strings rest on cells",
+        "PASS the set's rules",
+        "PASS both directions",
+        "PASS the grid of namings",
+        "PASS figures and ranks",
+        "PASS title alone kept apart",
+        "PASS clients counted once by name",
+        "check: PASS (8 tests, 0 faults)",
+        "check --plant: 9 of 9 planted faults refused"
+      ],
+      "renders": {
+        "comparison_chromium_host": {
+          "entry_point": "build/reproduce.py",
+          "exit_code": 1,
+          "fontconfig_rgba": "5",
+          "layout_data_rows": 77,
+          "layout_sha256": "57b234c442b1a36a95725c0cde7c044c0a0834bc601d620f7edd33663a251aac",
+          "outputs": {
+            "figure.html": {
+              "archived_sha256": "4dee4f0d9dd3dfea0a72977895670dd4466e638abb7c16acc95436e6570e47d5",
+              "byte_identical": true,
+              "present": true,
+              "rebuilt_sha256": "4dee4f0d9dd3dfea0a72977895670dd4466e638abb7c16acc95436e6570e47d5"
+            },
+            "figure.png": {
+              "archived_dimensions": [
+                3000,
+                3000
+              ],
+              "archived_sha256": "693159ec2c5941d459b1d13d1d16ee1023760dfdc093b02a9f07843fde3102af",
+              "byte_identical": false,
+              "changed_pixels": 361415,
+              "max_channel_difference": 178,
+              "mean_absolute_rgb_channel_difference": 0.76674007,
+              "pixels": 9000000,
+              "present": true,
+              "rebuilt_dimensions": [
+                3000,
+                3000
+              ],
+              "rebuilt_sha256": "609d3d6f258dafa75d28f34f4339eae63c334d6b729819064035b5ad1d4dd73f"
+            }
+          },
+          "stdout": [
+            "reproduce: figure.html the same: True; figure.png the same: False; record.tsv the same: True",
+            "reproduce: FAIL"
+          ]
+        },
+        "comparison_chromium_rgb": {
+          "entry_point": "build/reproduce.py",
+          "exit_code": 0,
+          "fontconfig_rgba": "1",
+          "layout_data_rows": 77,
+          "layout_sha256": "57b234c442b1a36a95725c0cde7c044c0a0834bc601d620f7edd33663a251aac",
+          "outputs": {
+            "figure.html": {
+              "archived_sha256": "4dee4f0d9dd3dfea0a72977895670dd4466e638abb7c16acc95436e6570e47d5",
+              "byte_identical": true,
+              "present": true,
+              "rebuilt_sha256": "4dee4f0d9dd3dfea0a72977895670dd4466e638abb7c16acc95436e6570e47d5"
+            },
+            "figure.png": {
+              "archived_dimensions": [
+                3000,
+                3000
+              ],
+              "archived_sha256": "693159ec2c5941d459b1d13d1d16ee1023760dfdc093b02a9f07843fde3102af",
+              "byte_identical": true,
+              "changed_pixels": 0,
+              "max_channel_difference": 0,
+              "mean_absolute_rgb_channel_difference": 0.0,
+              "pixels": 9000000,
+              "present": true,
+              "rebuilt_dimensions": [
+                3000,
+                3000
+              ],
+              "rebuilt_sha256": "693159ec2c5941d459b1d13d1d16ee1023760dfdc093b02a9f07843fde3102af"
+            }
+          },
+          "stdout": [
+            "reproduce: figure.html the same: True; figure.png the same: True; record.tsv the same: True",
+            "reproduce: PASS"
+          ]
+        },
+        "reference_chrome_host": {
+          "entry_point": "build/reproduce.py",
+          "exit_code": 1,
+          "fontconfig_rgba": "5",
+          "layout_data_rows": 77,
+          "layout_sha256": "57b234c442b1a36a95725c0cde7c044c0a0834bc601d620f7edd33663a251aac",
+          "outputs": {
+            "figure.html": {
+              "archived_sha256": "4dee4f0d9dd3dfea0a72977895670dd4466e638abb7c16acc95436e6570e47d5",
+              "byte_identical": true,
+              "present": true,
+              "rebuilt_sha256": "4dee4f0d9dd3dfea0a72977895670dd4466e638abb7c16acc95436e6570e47d5"
+            },
+            "figure.png": {
+              "archived_dimensions": [
+                3000,
+                3000
+              ],
+              "archived_sha256": "693159ec2c5941d459b1d13d1d16ee1023760dfdc093b02a9f07843fde3102af",
+              "byte_identical": false,
+              "changed_pixels": 361415,
+              "max_channel_difference": 178,
+              "mean_absolute_rgb_channel_difference": 0.76674007,
+              "pixels": 9000000,
+              "present": true,
+              "rebuilt_dimensions": [
+                3000,
+                3000
+              ],
+              "rebuilt_sha256": "609d3d6f258dafa75d28f34f4339eae63c334d6b729819064035b5ad1d4dd73f"
+            }
+          },
+          "stdout": [
+            "reproduce: figure.html the same: True; figure.png the same: False; record.tsv the same: True",
+            "reproduce: FAIL"
+          ]
+        },
+        "reference_chrome_none": {
+          "entry_point": "build/reproduce.py",
+          "exit_code": 1,
+          "fontconfig_rgba": "5",
+          "layout_data_rows": 77,
+          "layout_sha256": "57b234c442b1a36a95725c0cde7c044c0a0834bc601d620f7edd33663a251aac",
+          "outputs": {
+            "figure.html": {
+              "archived_sha256": "4dee4f0d9dd3dfea0a72977895670dd4466e638abb7c16acc95436e6570e47d5",
+              "byte_identical": true,
+              "present": true,
+              "rebuilt_sha256": "4dee4f0d9dd3dfea0a72977895670dd4466e638abb7c16acc95436e6570e47d5"
+            },
+            "figure.png": {
+              "archived_dimensions": [
+                3000,
+                3000
+              ],
+              "archived_sha256": "693159ec2c5941d459b1d13d1d16ee1023760dfdc093b02a9f07843fde3102af",
+              "byte_identical": false,
+              "changed_pixels": 361415,
+              "max_channel_difference": 178,
+              "mean_absolute_rgb_channel_difference": 0.76674007,
+              "pixels": 9000000,
+              "present": true,
+              "rebuilt_dimensions": [
+                3000,
+                3000
+              ],
+              "rebuilt_sha256": "609d3d6f258dafa75d28f34f4339eae63c334d6b729819064035b5ad1d4dd73f"
+            }
+          },
+          "stdout": [
+            "reproduce: figure.html the same: True; figure.png the same: False; record.tsv the same: True",
+            "reproduce: FAIL"
+          ]
+        },
+        "reference_chrome_rgb": {
+          "entry_point": "build/reproduce.py",
+          "exit_code": 0,
+          "fontconfig_rgba": "1",
+          "layout_data_rows": 77,
+          "layout_sha256": "57b234c442b1a36a95725c0cde7c044c0a0834bc601d620f7edd33663a251aac",
+          "outputs": {
+            "figure.html": {
+              "archived_sha256": "4dee4f0d9dd3dfea0a72977895670dd4466e638abb7c16acc95436e6570e47d5",
+              "byte_identical": true,
+              "present": true,
+              "rebuilt_sha256": "4dee4f0d9dd3dfea0a72977895670dd4466e638abb7c16acc95436e6570e47d5"
+            },
+            "figure.png": {
+              "archived_dimensions": [
+                3000,
+                3000
+              ],
+              "archived_sha256": "693159ec2c5941d459b1d13d1d16ee1023760dfdc093b02a9f07843fde3102af",
+              "byte_identical": true,
+              "changed_pixels": 0,
+              "max_channel_difference": 0,
+              "mean_absolute_rgb_channel_difference": 0.0,
+              "pixels": 9000000,
+              "present": true,
+              "rebuilt_dimensions": [
+                3000,
+                3000
+              ],
+              "rebuilt_sha256": "693159ec2c5941d459b1d13d1d16ee1023760dfdc093b02a9f07843fde3102af"
+            }
+          },
+          "stdout": [
+            "reproduce: figure.html the same: True; figure.png the same: True; record.tsv the same: True",
+            "reproduce: PASS"
+          ]
+        }
+      }
+    },
+    "MB2-energy-and-commerce-bills-path": {
+      "claim_checks": [
+        "claims tested: 90; faults: 0",
+        "planted faults rejected: 20 of 20",
+        "PASS"
+      ],
+      "manifest_files_verified": 33,
+      "record_checks": [
+        "tests: 859; faults: 0",
+        "planted faults refused: 11 of 11",
+        "PASS"
+      ],
+      "renders": {
+        "comparison_chromium_host": {
+          "entry_point": "build/reproduce.py",
+          "exit_code": 1,
+          "fontconfig_rgba": "5",
+          "outputs": {
+            "figure.html": {
+              "archived_sha256": "ddcd2610e1bbb0e96d22476010084728817961d0fad9a47069d80b4d6372cfc6",
+              "byte_identical": true,
+              "present": true,
+              "rebuilt_sha256": "ddcd2610e1bbb0e96d22476010084728817961d0fad9a47069d80b4d6372cfc6"
+            },
+            "figure.png": {
+              "archived_dimensions": [
+                3000,
+                3000
+              ],
+              "archived_sha256": "94e0cef809747d253bed50bc597e78971b73613ae365133a939535d9a95fa667",
+              "byte_identical": false,
+              "changed_pixels": 293445,
+              "max_channel_difference": 122,
+              "mean_absolute_rgb_channel_difference": 0.65009659,
+              "pixels": 9000000,
+              "present": true,
+              "rebuilt_dimensions": [
+                3000,
+                3000
+              ],
+              "rebuilt_sha256": "f7414d3edf0434f7cf08ccf0afe3c6b55de223ccc3b890ec5e527bfbae091541"
+            }
+          },
+          "stdout": [
+            "reproduce: figure.html the same: True; figure.png the same: False",
+            "reproduce: FAIL"
+          ]
+        },
+        "comparison_chromium_rgb": {
+          "entry_point": "build/reproduce.py",
+          "exit_code": 0,
+          "fontconfig_rgba": "1",
+          "outputs": {
+            "figure.html": {
+              "archived_sha256": "ddcd2610e1bbb0e96d22476010084728817961d0fad9a47069d80b4d6372cfc6",
+              "byte_identical": true,
+              "present": true,
+              "rebuilt_sha256": "ddcd2610e1bbb0e96d22476010084728817961d0fad9a47069d80b4d6372cfc6"
+            },
+            "figure.png": {
+              "archived_dimensions": [
+                3000,
+                3000
+              ],
+              "archived_sha256": "94e0cef809747d253bed50bc597e78971b73613ae365133a939535d9a95fa667",
+              "byte_identical": true,
+              "changed_pixels": 0,
+              "max_channel_difference": 0,
+              "mean_absolute_rgb_channel_difference": 0.0,
+              "pixels": 9000000,
+              "present": true,
+              "rebuilt_dimensions": [
+                3000,
+                3000
+              ],
+              "rebuilt_sha256": "94e0cef809747d253bed50bc597e78971b73613ae365133a939535d9a95fa667"
+            }
+          },
+          "stdout": [
+            "reproduce: figure.html the same: True; figure.png the same: True",
+            "reproduce: PASS"
+          ]
+        },
+        "reference_chrome_host": {
+          "entry_point": "build/reproduce.py",
+          "exit_code": 1,
+          "fontconfig_rgba": "5",
+          "outputs": {
+            "figure.html": {
+              "archived_sha256": "ddcd2610e1bbb0e96d22476010084728817961d0fad9a47069d80b4d6372cfc6",
+              "byte_identical": true,
+              "present": true,
+              "rebuilt_sha256": "ddcd2610e1bbb0e96d22476010084728817961d0fad9a47069d80b4d6372cfc6"
+            },
+            "figure.png": {
+              "archived_dimensions": [
+                3000,
+                3000
+              ],
+              "archived_sha256": "94e0cef809747d253bed50bc597e78971b73613ae365133a939535d9a95fa667",
+              "byte_identical": false,
+              "changed_pixels": 293445,
+              "max_channel_difference": 122,
+              "mean_absolute_rgb_channel_difference": 0.65009659,
+              "pixels": 9000000,
+              "present": true,
+              "rebuilt_dimensions": [
+                3000,
+                3000
+              ],
+              "rebuilt_sha256": "f7414d3edf0434f7cf08ccf0afe3c6b55de223ccc3b890ec5e527bfbae091541"
+            }
+          },
+          "stdout": [
+            "reproduce: figure.html the same: True; figure.png the same: False",
+            "reproduce: FAIL"
+          ]
+        },
+        "reference_chrome_none": {
+          "entry_point": "build/reproduce.py",
+          "exit_code": 1,
+          "fontconfig_rgba": "5",
+          "outputs": {
+            "figure.html": {
+              "archived_sha256": "ddcd2610e1bbb0e96d22476010084728817961d0fad9a47069d80b4d6372cfc6",
+              "byte_identical": true,
+              "present": true,
+              "rebuilt_sha256": "ddcd2610e1bbb0e96d22476010084728817961d0fad9a47069d80b4d6372cfc6"
+            },
+            "figure.png": {
+              "archived_dimensions": [
+                3000,
+                3000
+              ],
+              "archived_sha256": "94e0cef809747d253bed50bc597e78971b73613ae365133a939535d9a95fa667",
+              "byte_identical": false,
+              "changed_pixels": 293445,
+              "max_channel_difference": 122,
+              "mean_absolute_rgb_channel_difference": 0.65009659,
+              "pixels": 9000000,
+              "present": true,
+              "rebuilt_dimensions": [
+                3000,
+                3000
+              ],
+              "rebuilt_sha256": "f7414d3edf0434f7cf08ccf0afe3c6b55de223ccc3b890ec5e527bfbae091541"
+            }
+          },
+          "stdout": [
+            "reproduce: figure.html the same: True; figure.png the same: False",
+            "reproduce: FAIL"
+          ]
+        },
+        "reference_chrome_rgb": {
+          "entry_point": "build/reproduce.py",
+          "exit_code": 0,
+          "fontconfig_rgba": "1",
+          "outputs": {
+            "figure.html": {
+              "archived_sha256": "ddcd2610e1bbb0e96d22476010084728817961d0fad9a47069d80b4d6372cfc6",
+              "byte_identical": true,
+              "present": true,
+              "rebuilt_sha256": "ddcd2610e1bbb0e96d22476010084728817961d0fad9a47069d80b4d6372cfc6"
+            },
+            "figure.png": {
+              "archived_dimensions": [
+                3000,
+                3000
+              ],
+              "archived_sha256": "94e0cef809747d253bed50bc597e78971b73613ae365133a939535d9a95fa667",
+              "byte_identical": true,
+              "changed_pixels": 0,
+              "max_channel_difference": 0,
+              "mean_absolute_rgb_channel_difference": 0.0,
+              "pixels": 9000000,
+              "present": true,
+              "rebuilt_dimensions": [
+                3000,
+                3000
+              ],
+              "rebuilt_sha256": "94e0cef809747d253bed50bc597e78971b73613ae365133a939535d9a95fa667"
+            }
+          },
+          "stdout": [
+            "reproduce: figure.html the same: True; figure.png the same: True",
+            "reproduce: PASS"
+          ]
+        }
+      }
+    }
+  },
+  "pillow": "13.0.0",
+  "playwright": "1.62.0",
+  "python": "3.12.14",
+  "reference_builds_pass": true,
+  "reference_chrome_package": {
+    "bytes": 152741120,
+    "sha256": "a656b2db00a8cb7f13a1d754f6aad91f84014906452c6dfb7f3ead93035da03b",
+    "url": "https://dl.google.com/linux/chrome/deb/pool/main/g/google-chrome-stable/google-chrome-stable_158.0.8127.88-1_amd64.deb"
+  },
+  "study_input_sha256": {
+    "data/money/frozen_employee_gifts.tsv": "4b8c42a28924a692ee10769dc1851f2083369a5ac38f8b4dc737f970d160a6d7",
+    "data/money/member_totals.tsv": "44c6a4770c0eaaf0cebf20e4fa7d7d0665c7f527652ca1ba3a83e1acfe1e82d7"
+  },
+  "study_revision_for_MB2": "716a06a792b3c0a23964742f62ce17b5a5ab9775",
+  "system": "Linux"
+}

@@ -1,0 +1,237 @@
+"""Replay the fitter transition on the author's fixed, post-collection inputs and count TSV cells."""
+
+import argparse
+from collections import Counter
+import csv
+from datetime import date
+import hashlib
+import io
+from itertools import zip_longest
+import json
+import os
+from pathlib import Path
+import platform
+import re
+import subprocess
+import sys
+import tarfile
+import tempfile
+
+AUTHOR = "b162c7d10f7f3f256f55c14eba8d12aa1a89ebb4"
+PARENT = "4ada96e7f82274a38ef5b2b6027bf820b32a627c"
+BASELINE = "21b28d83765dc225e925a9ecd3c5376c863866f4"
+ROOT = Path(__file__).resolve().parents[2]
+
+
+def git(*arguments):
+    return subprocess.check_output(["git", *arguments], cwd=ROOT)
+
+
+def extract_author(source):
+    with subprocess.Popen(["git", "archive", AUTHOR], cwd=ROOT, stdout=subprocess.PIPE) as process:
+        with tarfile.open(fileobj=process.stdout, mode="r|") as archive:
+            archive.extractall(source, filter="data")
+        if process.wait():
+            raise RuntimeError("cannot extract author revision")
+
+
+def restore_parent_fitter(source):
+    original = git("show", f"{PARENT}:src/analysis/methods.py")
+    if original != git("show", f"{PARENT}:src/controls/methods.py"):
+        raise ValueError("parent analysis and control fitters are different")
+    for group in ["analysis", "controls"]:
+        (source / "src" / group / "methods.py").write_bytes(original)
+    # The author's joint.py changed both the fit calls and the cohort machinery.
+    # Restore the parent's fit routines, retaining the author's updated cohort selection.
+    old = git("show", PARENT + ":src/analysis/joint.py").decode()
+    joint = source / "src/analysis/joint.py"
+    prior_fit, _ = old.split("def build_joint(folder, window):", 1)
+    _, new_cohorts = joint.read_text().split("def cohort_rows(member_table, window, variant):", 1)
+    joint.write_text(prior_fit + "def cohort_rows(member_table, window, variant):" + new_cohorts)
+
+
+def rebuild(source, output):
+    # Suppress early exit on different numeric cells so all downstream tables are emitted.
+    # The subsequent audit checks every output with the unchanged release comparison rules.
+    script = """
+import sys
+from pathlib import Path
+sys.path.insert(0, sys.argv[1])
+import reproduce
+reproduce.compare_table = lambda *args, **kwargs: ()
+reproduce.same_html = lambda *args: True
+out = Path(sys.argv[2])
+out.mkdir()
+problems = reproduce.reproduce(out, None)
+if problems:
+    raise RuntimeError(problems)
+"""
+    env = os.environ.copy()
+    env.update(OPENBLAS_NUM_THREADS="1", OMP_NUM_THREADS="1", MKL_NUM_THREADS="1")
+    subprocess.run([sys.executable, "-I", "-c", script, str(source), str(output)],
+                   check=True, env=env, cwd=source)
+
+
+def output_table(relative):
+    section = relative.parts[0]
+    if section in {"analysis_w1", "analysis_w2", "analysis_both"}:
+        return Path("analysis", section.replace("_", "-"), relative.name), "analysis"
+    if section == "sensitivity_members":
+        return Path("analysis") / relative, "exact"
+    if section == "cards":
+        return relative, "cards"
+    if section == "analysis_extra":
+        return Path(relative.name), "analysis"
+    if relative.name.startswith("coverage_"):
+        return Path("analysis") / relative, "analysis"
+    if relative.name.startswith("author_posts_"):
+        return relative, "exact"
+    return relative, "analysis"
+
+
+def compare_rows(reference, observed):
+    # All quoted multiline cells and empty fields count, including exact categorical columns.
+    rows = raw_differences = 0
+    with reference.open(encoding="utf-8", newline="") as left, observed.open(encoding="utf-8", newline="") as right:
+        a, b = (csv.reader(stream, delimiter="\t") for stream in (left, right))
+        header = next(a)
+        if next(b) != header:
+            raise ValueError(f"header mismatch in {reference.name}")
+        cols = len(header)
+        for x, y in zip_longest(a, b):
+            if x is None or y is None or len(x) != cols or len(y) != cols:
+                raise ValueError(f"row shape mismatch in {reference.name}")
+            if x != y:
+                raw_differences += sum(i != j for i, j in zip(x, y))
+            rows += 1
+    return rows, cols, raw_differences
+
+
+def archived_dimensions(revision):
+    counts = Counter()
+    with subprocess.Popen(["git", "archive", revision, "expected"], cwd=ROOT, stdout=subprocess.PIPE) as process:
+        with tarfile.open(fileobj=process.stdout, mode="r|") as archive:
+            for member in archive:
+                if member.isfile() and member.name.endswith(".tsv"):
+                    raw = io.BytesIO(archive.extractfile(member).read())
+                    with io.TextIOWrapper(raw, encoding="utf-8", newline="") as stream:
+                        rows = csv.reader(stream, delimiter="\t")
+                        columns = len(next(rows))
+                        for row in rows:
+                            if len(row) != columns:
+                                raise ValueError(f"malformed TSV in {member.name}")
+                            counts["data_cells"] += columns
+                        counts["header_cells_excluded"] += columns
+                        counts["tables"] += 1
+        if process.wait():
+            raise RuntimeError("cannot read historical expected tree")
+    return dict(counts)
+
+
+def historical_inventory():
+    parent_files = set(git("ls-tree", "-r", "--name-only", PARENT, "expected").decode().splitlines())
+    author_files = set(git("ls-tree", "-r", "--name-only", AUTHOR, "expected").decode().splitlines())
+    changed = git("diff", "--name-only", PARENT, AUTHOR, "--", "expected").decode().splitlines()
+    common = parent_files & author_files
+    return {"parent": PARENT, "author": AUTHOR, "baseline": BASELINE,
+            "parent_expected_table_inventory": archived_dimensions(PARENT),
+            "expected_tree_parent": git("rev-parse", PARENT + ":expected").decode().strip(),
+            "expected_tree_author": git("rev-parse", AUTHOR + ":expected").decode().strip(),
+            "expected_tree_baseline": git("rev-parse", BASELINE + ":expected").decode().strip(),
+            "added_expected_tsv_paths_in_author_commit": len([f for f in author_files - parent_files if f.endswith(".tsv")]),
+            "deleted_expected_tsv_paths_in_author_commit": len([f for f in parent_files - author_files if f.endswith(".tsv")]),
+            "modified_expected_tsv_paths_in_author_commit": len([f for f in changed if f.endswith(".tsv") and f in common])}
+
+
+def summarize(source, old_output, new_output, out):
+    # Use the pinned author's released typed comparator for the numerator.
+    sys.path.insert(0, str(source))
+    import reproduce
+    import numpy
+    references = source / "expected"
+    files = {}
+    totals = Counter()
+    for reference in sorted(references.rglob("*.tsv")):
+        rel = reference.relative_to(references)
+        observed, kind = output_table(rel)
+        old_file, new_file = old_output / observed, new_output / observed
+        compare_options = {"kind": kind}
+        if kind == "cards":
+            window = {"window1": "w1", "window2": "w2", "both": "both"}[rel.parts[1]]
+            stamp = date.fromisoformat(reproduce.STUDY["card_build_dates"][window])
+            compare_options.update(built=stamp, expected_date=stamp)
+        rows, cols, raw = compare_rows(reference, old_file)
+        _, _, raw_new = compare_rows(reference, new_file)
+        _, _, raw_pair = compare_rows(new_file, old_file)
+        entry = {"data_rows": rows, "columns": cols, "data_cells": rows * cols}
+        for key, first, second, raw_diff in [
+            ("parent_fitter_vs_expected", reference, old_file, raw),
+            ("author_fitter_vs_expected", reference, new_file, raw_new),
+            ("parent_vs_author_fitter", new_file, old_file, raw_pair),
+        ]:
+            fields = Counter()
+            samples = []
+            if raw_diff:
+                for diff in reproduce.compare_table(first, second, str(rel), **compare_options):
+                    m = re.fullmatch(r".+?: data row (\d+), ([^:]+): expected .+", diff)
+                    if not m:
+                        raise ValueError(f"non-cell difference in {rel}: {diff}")
+                    fields[m[2]] += 1
+                    if len(samples) < 3:
+                        samples.append({"data_row": int(m[1]), "field": m[2]})
+            outside = sum(fields.values())
+            entry[key] = {"text_differences": raw_diff, "outside_rule": outside}
+            if fields:
+                entry[key].update(differences_by_field=dict(sorted(fields.items())), examples=samples)
+            totals[key + "_text_differences"] += raw_diff
+            totals[key + "_outside_rule"] += outside
+        files[rel.as_posix()] = entry
+        totals["data_cells"] += rows * cols
+        totals["header_cells_excluded"] += cols
+    provenance = {name: hashlib.sha256((source / name).read_bytes()).hexdigest() for name in
+                  ("reproduce.py", "src/figures/numeric_compare.py", "src/analysis/joint.py",
+                   "src/analysis/methods.py", "src/controls/methods.py")}
+    result = {"git_revisions": historical_inventory(), "source_sha256_in_parent_fitter_replay": provenance,
+              "runtime": {"python": platform.python_version(), "numpy": numpy.__version__,
+                          "system": platform.system(), "architecture": platform.machine(), "blas_threads": 1},
+              "comparison": "Same b162c7d collection, coverage and cohorts with 4ada96e fit routines, against b162c7d expected TSVs. The pinned releases do not identify the original intermediate comparison pair or ship its validation harness.",
+              "cell_rule": "All expected TSV data cells in row order, including empty cells. Header cells are excluded. The release comparator supplies column-specific equality (relative tolerance 2e-6, absolute 2e-9 for designated estimates).",
+              "expected_table_count": len(files), "totals": dict(totals), "tables": files}
+    claim = json.loads(git("show", AUTHOR + ":data/fit_validation.json"))
+    result["published_claim"] = {key: claim[key] for key in ("expected_cells_checked", "expected_cells_changed")}
+    result["same_input_replay_matches_published_counts"] = (
+        totals["data_cells"] == claim["expected_cells_checked"]
+        and totals["parent_vs_author_fitter_outside_rule"] == claim["expected_cells_changed"]
+    )
+    with out.open("x", encoding="utf-8") as stream:
+        json.dump(result, stream, indent=2, sort_keys=True)
+        stream.write("\n")
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--work", type=Path, help="new directory for retained replay intermediates")
+    parser.add_argument("--out", type=Path, required=True)
+    args = parser.parse_args()
+    if args.out.exists() or args.out.is_symlink():
+        parser.error("--out must be a new file")
+    if args.work is not None:
+        args.work.mkdir(parents=True)
+        run(args.work.resolve(), args.out)
+    else:
+        with tempfile.TemporaryDirectory(prefix="ratcheck-fit-cells-") as tmp:
+            run(Path(tmp), args.out)
+
+
+def run(work, out):
+    source = work / "source"
+    extract_author(source)
+    new_output, old_output = work / "author-output", work / "parent-output"
+    rebuild(source, new_output)
+    restore_parent_fitter(source)
+    rebuild(source, old_output)
+    summarize(source, old_output, new_output, out)
+
+
+if __name__ == "__main__":
+    main()
