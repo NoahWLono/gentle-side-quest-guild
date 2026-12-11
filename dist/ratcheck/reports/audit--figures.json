@@ -1,0 +1,393 @@
+[
+  {
+    "figure": "AR1-anthropic-roster-by-name",
+    "entry_point": "build/reproduce.py",
+    "exit_code": 0,
+    "arguments": [
+      "--out",
+      "NEW_DIRECTORY"
+    ],
+    "check_claims_exit_code": 0
+  },
+  {
+    "figure": "AR2-anthropic-roster-in-three-cards",
+    "entry_point": "build/reproduce_set.py",
+    "exit_code": 1,
+    "arguments": [
+      "--out",
+      "NEW_DIRECTORY",
+      "--chrome",
+      "/usr/bin/chromium"
+    ],
+    "details": "Elements TSV and three HTML files matched. Three PNGs differed; browser-based local file evaluation is restricted."
+  },
+  {
+    "figure": "BK1-banks-amended-reports",
+    "entry_point": "build/reproduce.py",
+    "exit_code": 0,
+    "arguments": [
+      "--out",
+      "NEW_DIRECTORY"
+    ],
+    "check_claims_exit_code": 0
+  },
+  {
+    "figure": "C1-cotton-three-listed-bills",
+    "entry_point": "build/reproduce.py",
+    "exit_code": 0,
+    "arguments": [
+      "--out",
+      "NEW_DIRECTORY"
+    ],
+    "check_claims_exit_code": 0
+  },
+  {
+    "figure": "C3-chip-security-act-in-its-own-words",
+    "entry_point": "build/reproduce.py",
+    "exit_code": 0,
+    "arguments": [
+      "--out",
+      "NEW_DIRECTORY"
+    ],
+    "check_claims_exit_code": 0
+  },
+  {
+    "figure": "EM1-employers-compared",
+    "entry_point": "build/reproduce.py",
+    "exit_code": 0,
+    "arguments": [
+      "--out",
+      "NEW_DIRECTORY"
+    ]
+  },
+  {
+    "figure": "MA1-all-committees",
+    "entry_point": "build/reproduce.py",
+    "exit_code": 0,
+    "arguments": [
+      "--out",
+      "NEW_DIRECTORY"
+    ],
+    "check_claims_exit_code": 0
+  },
+  {
+    "figure": "MB1-chip-export-bills-map",
+    "entry_point": "build/reproduce.py",
+    "exit_code": 1,
+    "arguments": [
+      "--outdir",
+      "NEW_DIRECTORY",
+      "--chrome",
+      "/usr/bin/chromium"
+    ],
+    "check_claims_exit_code": 0,
+    "details": "HTML and record matched. PNG differed."
+  },
+  {
+    "figure": "MB2-energy-and-commerce-bills-path",
+    "entry_point": "build/reproduce.py",
+    "exit_code": 1,
+    "arguments": [
+      "--outdir",
+      "NEW_DIRECTORY",
+      "--chrome",
+      "/usr/bin/chromium"
+    ],
+    "check_claims_exit_code": 0,
+    "details": "HTML matched. PNG differed."
+  },
+  {
+    "figure": "MB3-both-directions",
+    "entry_point": "build/reproduce.py",
+    "exit_code": 0,
+    "arguments": [
+      "--out",
+      "NEW_DIRECTORY"
+    ],
+    "check_claims_exit_code": 0
+  },
+  {
+    "figure": "MB6-committee-concentration",
+    "entry_point": "build/reproduce.py",
+    "exit_code": 0,
+    "arguments": [
+      "--out",
+      "NEW_DIRECTORY"
+    ],
+    "check_claims_exit_code": 0
+  },
+  {
+    "figure": "MC1-house-china-select-committee",
+    "entry_point": "build/reproduce.py",
+    "exit_code": 0,
+    "arguments": [
+      "--out",
+      "NEW_DIRECTORY"
+    ],
+    "check_claims_exit_code": 0
+  },
+  {
+    "figure": "ME1-house-energy-and-commerce",
+    "entry_point": "build/reproduce.py",
+    "exit_code": 0,
+    "arguments": [
+      "--out",
+      "NEW_DIRECTORY"
+    ],
+    "check_claims_exit_code": 0
+  },
+  {
+    "figure": "ME2-frontier-act-card",
+    "entry_point": "build/reproduce.py",
+    "exit_code": 0,
+    "arguments": [
+      "--out",
+      "NEW_DIRECTORY"
+    ],
+    "check_claims_exit_code": 0
+  },
+  {
+    "figure": "ME3-frontier-act-who-named-it",
+    "entry_point": "build/reproduce.py",
+    "exit_code": 0,
+    "arguments": [
+      "--out",
+      "NEW_DIRECTORY"
+    ],
+    "check_claims_exit_code": 0
+  },
+  {
+    "figure": "MI1-senate-intelligence",
+    "entry_point": "build/reproduce.py",
+    "exit_code": 0,
+    "arguments": [
+      "--out",
+      "NEW_DIRECTORY"
+    ]
+  },
+  {
+    "figure": "MO1-gifts-overview",
+    "entry_point": "build/reproduce.py",
+    "exit_code": 0,
+    "arguments": [
+      "--out",
+      "NEW_DIRECTORY"
+    ],
+    "check_claims_exit_code": 0,
+    "check_claims_arguments": [
+      "--dir",
+      "FIGURE_DIRECTORY"
+    ]
+  },
+  {
+    "figure": "MR1-senate-armed-services",
+    "entry_point": "build/reproduce.py",
+    "exit_code": 0,
+    "arguments": [
+      "--out",
+      "NEW_DIRECTORY"
+    ]
+  },
+  {
+    "figure": "MS1-mccormick-card",
+    "entry_point": "build/reproduce.py",
+    "exit_code": 0,
+    "arguments": [
+      "--out",
+      "NEW_DIRECTORY"
+    ],
+    "check_claims_exit_code": 0,
+    "check_claims_arguments": [
+      "--dir",
+      "FIGURE_DIRECTORY"
+    ]
+  },
+  {
+    "figure": "MS2-krishnamoorthi-card",
+    "entry_point": "build/reproduce.py",
+    "exit_code": 0,
+    "arguments": [
+      "--out",
+      "NEW_DIRECTORY"
+    ],
+    "check_claims_exit_code": 0,
+    "check_claims_arguments": [
+      "--dir",
+      "FIGURE_DIRECTORY"
+    ]
+  },
+  {
+    "figure": "MS3-khanna-card",
+    "entry_point": "build/reproduce.py",
+    "exit_code": 0,
+    "arguments": [
+      "--out",
+      "NEW_DIRECTORY"
+    ],
+    "check_claims_exit_code": 0,
+    "check_claims_arguments": [
+      "--dir",
+      "FIGURE_DIRECTORY"
+    ]
+  },
+  {
+    "figure": "MS4-lieu-card",
+    "entry_point": "build/reproduce.py",
+    "exit_code": 0,
+    "arguments": [
+      "--out",
+      "NEW_DIRECTORY"
+    ],
+    "check_claims_exit_code": 0,
+    "check_claims_arguments": [
+      "--dir",
+      "FIGURE_DIRECTORY"
+    ]
+  },
+  {
+    "figure": "MS5-senate-banking",
+    "entry_point": "build/reproduce.py",
+    "exit_code": 0,
+    "arguments": [
+      "--out",
+      "NEW_DIRECTORY"
+    ],
+    "check_claims_exit_code": 0
+  },
+  {
+    "figure": "MS6-cotton-card",
+    "entry_point": "build/reproduce.py",
+    "exit_code": 0,
+    "arguments": [
+      "--out",
+      "NEW_DIRECTORY"
+    ],
+    "check_claims_exit_code": 0,
+    "check_claims_arguments": [
+      "--dir",
+      "FIGURE_DIRECTORY"
+    ]
+  },
+  {
+    "figure": "MW2-house-intelligence",
+    "entry_point": "build/reproduce.py",
+    "exit_code": 0,
+    "arguments": [
+      "--out",
+      "NEW_DIRECTORY"
+    ],
+    "check_claims_exit_code": 0
+  },
+  {
+    "figure": "MW3-house-foreign-affairs",
+    "entry_point": "build/reproduce.py",
+    "exit_code": 0,
+    "arguments": [
+      "--out",
+      "NEW_DIRECTORY"
+    ],
+    "check_claims_exit_code": 0,
+    "check_claims_arguments": [
+      "--dir",
+      "FIGURE_DIRECTORY"
+    ]
+  },
+  {
+    "figure": "MW4-house-intelligence-tiles",
+    "entry_point": "build/reproduce.py",
+    "exit_code": 0,
+    "arguments": [
+      "--out",
+      "NEW_DIRECTORY"
+    ]
+  },
+  {
+    "figure": "OB1-frontier-act-whole-act-card",
+    "entry_point": "build/reproduce.py",
+    "exit_code": 0,
+    "arguments": [
+      "--out",
+      "NEW_DIRECTORY"
+    ],
+    "check_claims_exit_code": 0
+  },
+  {
+    "figure": "PN1-note-on-the-comparison-post-of-dec-3",
+    "entry_point": "build/reproduce.py",
+    "exit_code": 0,
+    "arguments": []
+  },
+  {
+    "figure": "SAFE-AI-Act-draft-authors-card",
+    "entry_point": "build/reproduce.py",
+    "exit_code": 1,
+    "arguments": [
+      "--out",
+      "NEW_DIRECTORY",
+      "--chrome",
+      "/usr/bin/chromium"
+    ],
+    "check_claims_exit_code": 0,
+    "details": "Two source tables matched. Chromium rejected local file navigation during layout measurement."
+  },
+  {
+    "figure": "SD1-same-day-shuffle",
+    "entry_point": "build/reproduce.py",
+    "exit_code": 0,
+    "arguments": [
+      "--out",
+      "NEW_DIRECTORY"
+    ],
+    "check_claims_exit_code": 0
+  },
+  {
+    "figure": "SD3-same-day-largest-days",
+    "entry_point": "build/reproduce.py",
+    "exit_code": 0,
+    "arguments": [
+      "--out",
+      "NEW_DIRECTORY"
+    ],
+    "check_claims_exit_code": 0
+  },
+  {
+    "figure": "SD4-same-day-bars",
+    "entry_point": "build/reproduce.py",
+    "exit_code": 0,
+    "arguments": [
+      "--out",
+      "NEW_DIRECTORY"
+    ],
+    "check_claims_exit_code": 0
+  },
+  {
+    "figure": "SD5-same-day-bars-by-part",
+    "entry_point": "build/reproduce.py",
+    "exit_code": 0,
+    "arguments": [
+      "--out",
+      "NEW_DIRECTORY"
+    ],
+    "check_claims_exit_code": 0
+  },
+  {
+    "figure": "SD6-same-day-employer-bars",
+    "entry_point": "build/reproduce.py",
+    "exit_code": 0,
+    "arguments": [
+      "--out",
+      "NEW_DIRECTORY"
+    ],
+    "check_claims_exit_code": 0
+  },
+  {
+    "figure": "TR1-trace-act-two-sponsors",
+    "entry_point": "build/reproduce.py",
+    "exit_code": 0,
+    "arguments": [
+      "--out",
+      "NEW_DIRECTORY"
+    ],
+    "check_claims_exit_code": 0
+  }
+]

@@ -1,0 +1,286 @@
+"""Recalculate the upstream study from individual frozen inputs without importing upstream code.
+
+Run python audit/recount.py BASELINE_CHECKOUT. JSON on stdout contains aggregate counts only.
+"""
+
+import argparse
+import csv
+import json
+import math
+from collections import Counter, defaultdict
+from decimal import Decimal
+from pathlib import Path
+from statistics import NormalDist
+
+import numpy as np
+
+Z95 = NormalDist().inv_cdf(0.975)
+EMPLOYERS = ("anthropic", "nvidia", "tech_other", "non_tech")
+COMMITTEES = (
+    "House Select Committee on the CCP",
+    "Senate Banking",
+    "House Foreign Affairs",
+    "House Intelligence",
+)
+OUTCOMES = ("any_about", "any_critical_hostile", "critical_given_about")
+CELL_FIELDS = ("exposed_case", "exposed_noncase", "unexposed_case", "unexposed_noncase")
+
+
+def rows(path):
+    with path.open(newline="", encoding="utf-8-sig") as stream:
+        yield from csv.DictReader(
+            stream, delimiter="," if path.suffix == ".csv" else "\t"
+        )
+
+
+def index(path, key):
+    data = {}
+    for row in rows(path):
+        value = row[key]
+        if value in data or not value:
+            raise ValueError(f"missing or duplicate identifier in {path.name}")
+        data[value] = row
+    return data
+
+
+def case_sets(root, roster, batches):
+    about, critical = set(), set()
+    for batch in batches:
+        suffix = f"_{batch}" if batch else ""
+        key = index(root / f"data/coding/key/posts_key{suffix}.tsv", "pid")
+        first, second = [
+            index(root / "data/coding" / batch / reader / "codes.tsv", "pid")
+            for reader in ("a", "b")
+        ]
+        assert key.keys() == first.keys() == second.keys()
+        for pid, row in key.items():
+            person = row["bioguide"]
+            assert person in roster
+            a, b = first[pid], second[pid]
+            if a["about"] == b["about"] == "yes":
+                about.add(person)
+                if {a["stance_hn"], b["stance_hn"]} <= {"hostile", "critical"}:
+                    critical.add(person)
+    return about, critical
+
+
+def cells(population, exposed, cases):
+    a = len(population & exposed & cases)
+    b = len((population & exposed) - cases)
+    c = len((population & cases) - exposed)
+    return [a, b, c, len(population) - a - b - c]
+
+
+def estimates(table):
+    a, b, c, d = [x + (0.5 if 0 in table else 0) for x in table]
+    log_or = math.log(a * d / (b * c))
+    width = Z95 * math.sqrt(sum(1 / x for x in (a, b, c, d)))
+    return [math.exp(log_or), math.exp(log_or - width), math.exp(log_or + width)]
+
+
+def check_cells(actual, reference):
+    assert actual == [int(reference[k]) for k in CELL_FIELDS]
+    assert np.allclose(
+        estimates(actual),
+        [float(reference[k]) for k in ("odds_ratio", "ci_low", "ci_high")],
+        rtol=2e-5,
+    )
+
+
+def fit(x, y):
+    # Newton updates for the log likelihood of a Bernoulli response.
+    beta = np.zeros(x.shape[1])
+    for _ in range(100):
+        prob = 1 / (1 + np.exp(-(x @ beta)))
+        information = x.T @ ((prob * (1 - prob))[:, None] * x)
+        increment = np.linalg.solve(information, x.T @ (y - prob))
+        beta += increment
+        if np.max(np.abs(increment)) < 1e-10:
+            return beta, np.sqrt(np.diag(np.linalg.inv(information)))
+    raise ValueError("unconverged fit")
+
+
+def run(root):
+    roster = index(root / "data/members/members.tsv", "bioguide")
+    seats = index(root / "data/members/posts_roster.csv", "bioguide")
+    frozen = index(root / "data/money/frozen_employee_totals.tsv", "member_key")
+    controls = index(root / "data/controls/controls_by_member.tsv", "bioguide")
+    matched = index(root / "data/money/member_totals.tsv", "bioguide")
+    assert seats.keys() == roster.keys() == controls.keys() == matched.keys()
+    assert len({r["member_key"] for r in roster.values()}) == len(roster) == len(frozen)
+    for pid, row in roster.items():
+        assert (
+            row["member_key"]
+            == controls[pid]["member_key"]
+            == matched[pid]["member_key"]
+        )
+        assert all(row[f] == seats[pid][f] for f in ["state", "chamber", "party"])
+    frozen_group = {
+        pid
+        for pid, r in roster.items()
+        if Decimal(frozen[r["member_key"]]["counted"]) > 0
+    }
+    gift_totals = defaultdict(Decimal)
+    prior_totals = defaultdict(Decimal)
+    timed = Counter()
+    for row in rows(root / "data/money/frozen_employee_gifts.tsv"):
+        assert roster[row["bioguide"]]["member_key"] == row["member_key"]
+        gift_totals[row["member_key"]] += Decimal(row["usd"])
+        if row["date"] >= "2026-10-27":
+            timed["dated_on_or_after_first_window_start"] += 1
+        else:
+            prior_totals[row["bioguide"]] += Decimal(row["usd"])
+    for key, value in frozen.items():
+        assert gift_totals[key] == Decimal(value["counted"])
+    w1 = case_sets(root, roster, [""])
+    w2 = case_sets(root, roster, ["e", "f", "g"])
+    union = [w1[i] | w2[i] for i in range(2)]
+    by_window = {"w1": w1, "w2": w2, "both": union}
+    covered = {
+        r["bioguide"]
+        for r in rows(root / "data/posts/window2/coverage_target.tsv")
+        if r["every_target_account_finished"] == "yes"
+    }
+    volumes = [
+        Counter(
+            r["bioguide"] for r in rows(root / "data/posts" / folder / "posts_all.tsv")
+        )
+        for folder in ("", "window2")
+    ]
+    committees = defaultdict(set)
+    for row in rows(root / "data/members/committee_rosters.tsv"):
+        committees[row["committee"]].add(row["bioguide"])
+    result = {"headline": {}, "adjusted_indicators": {}, "funding_timing": dict(timed)}
+    strict_w1 = {
+        r["bioguide"]
+        for r in rows(root / "data/posts/window1_coverage_snapshot.tsv")
+        if r["every_handle_finished"] == "yes"
+    }
+    before_month = {p for p in roster if prior_totals[p] > 0}
+    result["funding_timing"]["binary_exposures_changed_before_first_month"] = len(
+        before_month ^ frozen_group
+    )
+    result["first_month_sensitivity"] = {}
+    for label, eligible, exposed in [
+        ("contributions_before_window", set(roster), before_month),
+        ("strictly_covered_members", strict_w1, frozen_group),
+    ]:
+        counts = cells(eligible, exposed, w1[1])
+        result["first_month_sensitivity"][label] = {
+            "criticism_cells": counts,
+            "or_ci95": [round(x, 4) for x in estimates(counts)],
+        }
+    control_tables = list(rows(root / "expected/controls/results_controls_or.tsv"))
+    control_fits = list(rows(root / "expected/controls/results_controls_models.tsv"))
+    n_cells = n_terms = 0
+    for window, (about, critical) in by_window.items():
+        pop = set(roster) if window == "w1" else covered
+        comparisons = dict(
+            zip(OUTCOMES, [(pop, about), (pop, critical), (pop & about, critical)])
+        )
+        refs = {
+            r["outcome"]: r
+            for r in rows(root / f"expected/analysis_{window}/results_or.tsv")
+            if r["coding"] == "consensus"
+            and r["variant"] == "full recorded window"
+            and r["stratum"] == "all"
+            and r["exposure"] == "anthropic_employee_any"
+        }
+        result["headline"][window] = {}
+        for outcome, (eligible, cases) in comparisons.items():
+            counts = cells(eligible, frozen_group, cases)
+            check_cells(counts, refs[outcome])
+            result["headline"][window][outcome] = {
+                "cells": counts,
+                "or_ci95": [round(x, 4) for x in estimates(counts)],
+            }
+        for row in control_tables:
+            if row["window"] != window:
+                continue
+            employer = {
+                "anthropic_employee_replay_since_2025_any": "anthropic",
+                "nvidia_employee_since_2025_any": "nvidia",
+            }.get(row["exposure"], row["exposure"])
+            exposed = {
+                p
+                for p in pop
+                if Decimal(controls[p][f"{employer}_dollars_since_2025"]) > 0
+            }
+            eligible, cases = comparisons[row["outcome"]]
+            check_cells(cells(eligible, exposed, cases), row)
+            n_cells += 1
+        people = sorted(pop)
+        names = [
+            "intercept",
+            *[f"{company}_any" for company in EMPLOYERS],
+            "fundraising_log_dollars",
+            "party_D",
+            "party_I",
+            "chamber_senate",
+            "house_china",
+            "senate_banking",
+            "house_foreign_affairs",
+            "house_intelligence",
+            "log_all_posts",
+        ]
+        volume = {"w1": volumes[0], "w2": volumes[1], "both": volumes[0] + volumes[1]}[
+            window
+        ]
+        design = np.array(
+            [
+                [
+                    1,
+                    *[
+                        Decimal(controls[p][f"{c}_dollars_since_2025"]) > 0
+                        for c in EMPLOYERS
+                    ],
+                    math.log1p(float(controls[p]["fundraising_itemised_since_2025"])),
+                    roster[p]["party"] == "D",
+                    roster[p]["party"] == "I",
+                    roster[p]["chamber"] == "Senate",
+                    *[p in committees[c] for c in COMMITTEES],
+                    math.log1p(volume[p]),
+                ]
+                for p in people
+            ],
+            dtype=float,
+        )
+        result["adjusted_indicators"][window] = {}
+        for outcome, cases in zip(OUTCOMES, (about, critical)):
+            beta, se = fit(design, np.array([p in cases for p in people]))
+            estimates_by_term = np.exp(
+                np.array([beta, beta - Z95 * se, beta + Z95 * se]).T
+            )
+            selected = {
+                r["term"]: r
+                for r in control_fits
+                if (r["window"], r["outcome"], r["model"])
+                == (window, outcome, "employee_indicators_adjusted")
+            }
+            assert set(selected) == set(names)
+            for term, values in zip(names, estimates_by_term):
+                assert np.allclose(
+                    values,
+                    [
+                        float(selected[term][f])
+                        for f in ["odds_ratio", "ci_low", "ci_high"]
+                    ],
+                    rtol=2e-5,
+                )
+                n_terms += 1
+            result["adjusted_indicators"][window][outcome] = {
+                term: np.round(vals, 4).tolist()
+                for term, vals in zip(names, estimates_by_term)
+                if term.endswith("_any")
+            }
+    result["compared_control_tables"] = n_cells
+    result["compared_adjusted_model_terms"] = n_terms
+    result["unique_roster_members"] = len(roster)
+    return result
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("baseline", type=Path)
+    args = parser.parse_args()
+    print(json.dumps(run(args.baseline), indent=2, sort_keys=True))

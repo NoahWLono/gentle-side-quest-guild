@@ -1,0 +1,37 @@
+# Institution names, funding disclosures and issuer filings
+
+The December 11, 2026 seed release contains 13 institutional observations from 11 primary organizational or government pages, plus 15 Nvidia issuer filings. Each row carries the original source, retrieval time and SHA-256. The [reviewed registry](../registry/institutions.json) defines which statements the collector can publish. A changed textual anchor creates a review gap. The input documents cannot add organizations, aliases, relationships or instructions.
+
+## Coefficient Giving and Open Philanthropy
+
+Open Philanthropy announced the name **Coefficient Giving** on November 18, 2025. Its institutional history dates GiveWell Labs to 2011–2014 and the Open Philanthropy Project name to 2014. It reports independence from GiveWell under Open Philanthropy Project LLC in 2017 and adoption of the shorter public name Open Philanthropy in late 2019. These are dated project milestones. Match legal entities and the payer on each historical filing separately. [Announcement](https://coefficientgiving.org/research/open-philanthropy-is-now-coefficient-giving/) · [Organizational history](https://coefficientgiving.org/our-history/)
+
+Coefficient Giving describes Good Ventures as its founding partner and says it provides outsourced foundation staff. It lists Coefficient Giving Advisors, Inc., donor-advised funds and the Coefficient Giving Action Fund among the entities that award recommended grants. Coefficient Giving Research and Coefficient Giving LLC employ research and operational staff. RatCheck records the staffing relationship at the level of the organizations named in that statement. Establish the disbursing legal entity independently for every financial edge. [Partnership description](https://coefficientgiving.org/about-us/) · [Governance](https://coefficientgiving.org/governance/)
+
+## Effective Ventures and Centre for Effective Altruism
+
+UK company 07962181 is currently **Effective Ventures Foundation (UK)**. Companies House lists Centre for Effective Altruism from February 23, 2012 to August 25, 2022 and Effective Ventures Foundation from August 25, 2022 to February 27, 2023 as its prior names. Current Centre for Effective Altruism UK (16360152) and Centre for Effective Altruism Community UK (16395613) were incorporated separately in April 2025. The CEA website identifies Centre for Effective Altruism, Inc. as US EIN 33-3737390. Effective Ventures identifies Effective Ventures Foundation USA Inc. as EIN 47-1988398 and the UK charity as registration 1149828. A text match to an old CEA name is insufficient to assign a historical grant to the current US nonprofit. [EV UK company record](https://find-and-update.company-information.service.gov.uk/company/07962181) · [CEA UK](https://find-and-update.company-information.service.gov.uk/company/16360152) · [CEA Community UK](https://find-and-update.company-information.service.gov.uk/company/16395613) · [US CEA](https://www.centreforeffectivealtruism.org/) · [EV](https://ev.org/)
+
+## Historical funding
+
+The UK Charity Commission’s May 22, 2024 inquiry statement reports that Effective Ventures Foundation received **over £3 million** from the FTX Foundation. The charity ringfenced the funds and reached an agreement with the FTX estate. The Commission found no evidence of improper conduct by the trustees. The registry retains the reported threshold and the regulator’s findings together. It leaves the payment dates, exact sum, program and settlement terms unresolved. [Charity Commission inquiry](https://www.gov.uk/government/news/charity-commission-concludes-its-inquiry-into-charity-with-links-to-failed-cryptocurrency-firm-ftx)
+
+MIRI identifies Open Philanthropy among historical contributors who each gave at least $500,000. The seed records the recipient’s attribution as a cumulative threshold. The underlying legal payers, dates and restricted uses require separate evidence. Do not add this aggregate to grants reported on IRS returns. [MIRI transparency disclosures](https://intelligence.org/transparency/)
+
+The [IRS seeds](../research/institutions) supply filing-level paid grant records. For example, Good Ventures Foundation filing 202231329349104238 lists USD 1,875,000 to “CENTRE FOR EFFECTIVE ALTRUISM USA INC” for “GENERAL SUPPORT” during the fiscal year ended June 30, 2021. The IRS batch stores the filing member, line and source checksum. Its period and as-filed recipient survive subsequent name changes. [Filing batch and original IRS archive citation](../research/institutions/irs-2022.json)
+
+## SEC issuer disclosures
+
+The SEC adapter verifies CIK 1045810, the issuer name and ticker in EDGAR's issuer submissions. It reads archived index segments when needed and checks annual reports, amendments and definitive proxy statements filed from January 1, 2020. The first pass covered 15 filings through May 2026. It records at most one literal passage per filing and tracked topic for export controls, lobbying, political expenditures and trade associations. Each observation preserves its accession, form and original filing URL. These passages are discovery evidence for further review. Dollar amounts and legislative positions require separate supporting disclosures. A filing with an empty passage list remains visible for coverage. [SEC issuer index](https://data.sec.gov/submissions/CIK0001045810.json) · [2026 annual report](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm) · [2026 proxy statement](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000036/nvda-20260512.htm)
+
+The SEC issuer-name discovery page returned 37 candidate entries during the December check. It supplied no exact Anthropic PBC match. Investment vehicles containing “Anthropic” require a separate, verified identity. The source health ledger leaves Anthropic Form D coverage unresolved. [SEC issuer-name query](https://www.sec.gov/cgi-bin/browse-edgar?company=anthropic&owner=exclude&action=getcompany&output=atom&count=100)
+
+## Run and verify
+
+```sh
+python -m ratcheck.institution_registry --db var/ledger.sqlite
+python -m ratcheck.institution_registry --section sec --refresh-filings --db var/ledger.sqlite
+python -m ratcheck.institution_registry --section registry --batch-dir var/registry-batches
+```
+
+The monthly run rechecks institutional pages, the issuer-name search and Nvidia's recent and archived index segments. A previously checked SEC accession can be reused. The annual refresh option retrieves it again. Set `SEC_USER_AGENT` to the project's identifying user agent and public contact when available. The collector uses bounded requests and stops contacting a host after authentication or rate-limit responses. Replaying the [seed batches](../research/registry) requires no network.

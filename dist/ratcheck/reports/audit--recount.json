@@ -1,0 +1,302 @@
+{
+  "adjusted_indicators": {
+    "both": {
+      "any_about": {
+        "anthropic_any": [
+          2.0256,
+          1.2104,
+          3.3899
+        ],
+        "non_tech_any": [
+          1.1443,
+          0.4835,
+          2.7079
+        ],
+        "nvidia_any": [
+          0.5915,
+          0.3313,
+          1.0561
+        ],
+        "tech_other_any": [
+          0.7267,
+          0.3447,
+          1.5322
+        ]
+      },
+      "any_critical_hostile": {
+        "anthropic_any": [
+          1.773,
+          1.0263,
+          3.0628
+        ],
+        "non_tech_any": [
+          0.7907,
+          0.3151,
+          1.9838
+        ],
+        "nvidia_any": [
+          0.594,
+          0.3246,
+          1.0869
+        ],
+        "tech_other_any": [
+          0.897,
+          0.3862,
+          2.0835
+        ]
+      }
+    },
+    "w1": {
+      "any_about": {
+        "anthropic_any": [
+          2.2604,
+          1.3373,
+          3.8209
+        ],
+        "non_tech_any": [
+          1.1025,
+          0.4458,
+          2.7265
+        ],
+        "nvidia_any": [
+          0.4983,
+          0.2785,
+          0.8916
+        ],
+        "tech_other_any": [
+          0.7598,
+          0.3444,
+          1.6765
+        ]
+      },
+      "any_critical_hostile": {
+        "anthropic_any": [
+          2.0178,
+          1.1312,
+          3.5992
+        ],
+        "non_tech_any": [
+          0.9207,
+          0.3473,
+          2.4409
+        ],
+        "nvidia_any": [
+          0.3592,
+          0.1854,
+          0.6956
+        ],
+        "tech_other_any": [
+          0.6794,
+          0.2853,
+          1.618
+        ]
+      }
+    },
+    "w2": {
+      "any_about": {
+        "anthropic_any": [
+          1.7182,
+          0.9734,
+          3.0329
+        ],
+        "non_tech_any": [
+          1.3058,
+          0.4736,
+          3.6001
+        ],
+        "nvidia_any": [
+          0.6721,
+          0.3601,
+          1.2545
+        ],
+        "tech_other_any": [
+          0.9005,
+          0.3772,
+          2.1496
+        ]
+      },
+      "any_critical_hostile": {
+        "anthropic_any": [
+          1.3968,
+          0.7362,
+          2.6502
+        ],
+        "non_tech_any": [
+          0.7528,
+          0.2471,
+          2.2936
+        ],
+        "nvidia_any": [
+          0.7476,
+          0.3733,
+          1.4974
+        ],
+        "tech_other_any": [
+          1.5354,
+          0.5045,
+          4.6733
+        ]
+      }
+    }
+  },
+  "compared_adjusted_model_terms": 84,
+  "compared_control_tables": 225,
+  "first_month_sensitivity": {
+    "contributions_before_window": {
+      "criticism_cells": [
+        58,
+        153,
+        41,
+        281
+      ],
+      "or_ci95": [
+        2.5981,
+        1.6637,
+        4.0574
+      ]
+    },
+    "strictly_covered_members": {
+      "criticism_cells": [
+        20,
+        48,
+        16,
+        82
+      ],
+      "or_ci95": [
+        2.1354,
+        1.011,
+        4.5103
+      ]
+    }
+  },
+  "funding_timing": {
+    "binary_exposures_changed_before_first_month": 1,
+    "dated_on_or_after_first_window_start": 8
+  },
+  "headline": {
+    "both": {
+      "any_about": {
+        "cells": [
+          104,
+          106,
+          84,
+          234
+        ],
+        "or_ci95": [
+          2.7332,
+          1.8919,
+          3.9484
+        ]
+      },
+      "any_critical_hostile": {
+        "cells": [
+          74,
+          136,
+          56,
+          262
+        ],
+        "or_ci95": [
+          2.5457,
+          1.6992,
+          3.8139
+        ]
+      },
+      "critical_given_about": {
+        "cells": [
+          74,
+          30,
+          56,
+          28
+        ],
+        "or_ci95": [
+          1.2333,
+          0.6627,
+          2.2952
+        ]
+      }
+    },
+    "w1": {
+      "any_about": {
+        "cells": [
+          83,
+          129,
+          61,
+          260
+        ],
+        "or_ci95": [
+          2.7424,
+          1.8527,
+          4.0594
+        ]
+      },
+      "any_critical_hostile": {
+        "cells": [
+          58,
+          154,
+          41,
+          280
+        ],
+        "or_ci95": [
+          2.5721,
+          1.6472,
+          4.0162
+        ]
+      },
+      "critical_given_about": {
+        "cells": [
+          58,
+          25,
+          41,
+          20
+        ],
+        "or_ci95": [
+          1.1317,
+          0.5558,
+          2.3044
+        ]
+      }
+    },
+    "w2": {
+      "any_about": {
+        "cells": [
+          78,
+          132,
+          54,
+          264
+        ],
+        "or_ci95": [
+          2.8889,
+          1.9268,
+          4.3314
+        ]
+      },
+      "any_critical_hostile": {
+        "cells": [
+          53,
+          157,
+          34,
+          284
+        ],
+        "or_ci95": [
+          2.8198,
+          1.7576,
+          4.5239
+        ]
+      },
+      "critical_given_about": {
+        "cells": [
+          53,
+          25,
+          34,
+          20
+        ],
+        "or_ci95": [
+          1.2471,
+          0.6017,
+          2.5847
+        ]
+      }
+    }
+  },
+  "unique_roster_members": 533
+}

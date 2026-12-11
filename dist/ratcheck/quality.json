@@ -1,0 +1,1333 @@
+{
+  "by_verification": {
+    "reported": 1753
+  },
+  "collection_sources_latest_status": {
+    "blocked": 2,
+    "ok": 65,
+    "partial": 6
+  },
+  "counts": {
+    "current_records": 1753,
+    "financial_records": 728,
+    "unknown_amount": 0,
+    "unknown_disclosure_date": 608,
+    "unknown_purpose": 517,
+    "unknown_transaction_date": 91
+  },
+  "current_records_by_source": {
+    "bluesky": 3,
+    "congress-06cb48fae1479fce": 1,
+    "congress-19ae31feebe7d79c": 1,
+    "congress-1e7e82ecc9850db5": 1,
+    "congress-24193db3aca81fd6": 1,
+    "congress-265aae582cf47933": 1,
+    "congress-2e2b2a8ae93e6329": 1,
+    "congress-35bac06026e8b4cd": 1,
+    "congress-36d69b0e6cd29892": 7,
+    "congress-383b44a38564523c": 264,
+    "congress-4df6a38b05c05261": 1,
+    "congress-4e4eb34a7433cd62": 1,
+    "congress-4ee5f5979a5776cf": 1,
+    "congress-826ff0a0d9d79272": 1,
+    "congress-831f04822d4d9f27": 5,
+    "congress-89206daea807615d": 1,
+    "congress-99edd01243b6fb8c": 438,
+    "congress-a8809badb0952956": 1,
+    "congress-b67cd4bc1edbe7ec": 1,
+    "congress-b7ca308200874fd9": 1,
+    "congress-c788e70bd08db05a": 1,
+    "congress-cf60e9e3d7f8060b": 1,
+    "congress-d6d3c3d935f5c44f": 100,
+    "congress-ddc2b0211dbc6258": 1,
+    "congress-ebe8971245e18c53": 1,
+    "congress-eff5ead9ef6641a3": 1,
+    "congress-f6c482b5512b381e": 1,
+    "congress-ff58982cd9e455b8": 1,
+    "fec": 120,
+    "fec_employee_audit": 517,
+    "house-stock-disclosures": 5,
+    "irs-good-ventures": 104,
+    "lda-anthropic": 80,
+    "lda-nvidia": 60,
+    "registry-cea-identities": 1,
+    "registry-coefficient-good-ventures": 1,
+    "registry-coefficient-history": 1,
+    "registry-coefficient-rename": 1,
+    "registry-coefficient-structure": 2,
+    "registry-companies-house-16360152": 1,
+    "registry-companies-house-16395613": 1,
+    "registry-companies-house-ev": 1,
+    "registry-ev-identities": 2,
+    "registry-ftx-commission": 1,
+    "registry-miri-transparency": 1,
+    "sec-nvidia-0001045810-20-000010": 1,
+    "sec-nvidia-0001045810-20-000055": 1,
+    "sec-nvidia-0001045810-21-000010": 1,
+    "sec-nvidia-0001045810-21-000052": 1,
+    "sec-nvidia-0001045810-22-000036": 1,
+    "sec-nvidia-0001045810-22-000067": 1,
+    "sec-nvidia-0001045810-22-000068": 1,
+    "sec-nvidia-0001045810-23-000017": 1,
+    "sec-nvidia-0001045810-23-000080": 1,
+    "sec-nvidia-0001045810-24-000029": 1,
+    "sec-nvidia-0001045810-24-000104": 1,
+    "sec-nvidia-0001045810-25-000023": 1,
+    "sec-nvidia-0001045810-25-000095": 1,
+    "sec-nvidia-0001045810-26-000021": 1,
+    "sec-nvidia-0001045810-26-000036": 1
+  },
+  "history_records": 1753,
+  "interpretation": "Smallest SHA-256 draws per stratum under a public month seed. Byte matches, field comparisons and pending reviews have separate statuses. Coverage refers only to ingested records and checked sources.",
+  "manifest_sha256": "a497c74928a92e689a92cb296c127dff140a9d071b3f3d6ffb18bb3d72a0c7a7",
+  "method": "ratcheck-audit-v1",
+  "period": "2026-12",
+  "review_alerts": 0,
+  "sample_results": {
+    "receipt_review_pending": 42
+  },
+  "source_health": {
+    "bluesky": {
+      "checked_at": "2026-12-11T03:02:52.729585Z",
+      "detail": "Reached the end of the visible feed for wyden.senate.gov over 29 pages. Found 3 candidates. Other accounts and deleted material are outside this source's current coverage.",
+      "latest_ok": "2026-12-11T03:02:52.729585Z",
+      "status": "ok"
+    },
+    "congress-06cb48fae1479fce": {
+      "checked_at": "2026-12-11T03:01:05.000000Z",
+      "detail": "Fetched and parsed this resource",
+      "latest_ok": "2026-12-11T03:01:05.000000Z",
+      "status": "ok"
+    },
+    "congress-17dca6a5e6b9fb13": {
+      "checked_at": "2026-12-11T03:02:59.000000Z",
+      "detail": "Fetched and parsed this resource",
+      "latest_ok": "2026-12-11T03:02:59.000000Z",
+      "status": "ok"
+    },
+    "congress-19ae31feebe7d79c": {
+      "checked_at": "2026-12-11T03:01:03.000000Z",
+      "detail": "Fetched and parsed this resource",
+      "latest_ok": "2026-12-11T03:01:03.000000Z",
+      "status": "ok"
+    },
+    "congress-1e6980b46e1a6acb": {
+      "checked_at": "2026-12-11T03:02:59.000000Z",
+      "detail": "Fetched and parsed this resource",
+      "latest_ok": "2026-12-11T03:02:59.000000Z",
+      "status": "ok"
+    },
+    "congress-1e7e82ecc9850db5": {
+      "checked_at": "2026-12-11T03:01:02.000000Z",
+      "detail": "Fetched and parsed this resource",
+      "latest_ok": "2026-12-11T03:01:02.000000Z",
+      "status": "ok"
+    },
+    "congress-24193db3aca81fd6": {
+      "checked_at": "2026-12-11T03:01:04.000000Z",
+      "detail": "Fetched and parsed this resource",
+      "latest_ok": "2026-12-11T03:01:04.000000Z",
+      "status": "ok"
+    },
+    "congress-265aae582cf47933": {
+      "checked_at": "2026-12-11T03:01:03.000000Z",
+      "detail": "Fetched and parsed this resource",
+      "latest_ok": "2026-12-11T03:01:03.000000Z",
+      "status": "ok"
+    },
+    "congress-2e2b2a8ae93e6329": {
+      "checked_at": "2026-12-11T03:01:02.000000Z",
+      "detail": "Fetched and parsed this resource",
+      "latest_ok": "2026-12-11T03:01:02.000000Z",
+      "status": "ok"
+    },
+    "congress-2eb4533815ca3cef": {
+      "checked_at": "2026-12-11T03:02:43.000000Z",
+      "detail": "Fetched and parsed this resource",
+      "latest_ok": "2026-12-11T03:02:43.000000Z",
+      "status": "ok"
+    },
+    "congress-2f08551ee86c0fa4": {
+      "checked_at": "2026-12-11T03:02:58.000000Z",
+      "detail": "Fetched and parsed this resource",
+      "latest_ok": "2026-12-11T03:02:58.000000Z",
+      "status": "ok"
+    },
+    "congress-35bac06026e8b4cd": {
+      "checked_at": "2026-12-11T03:01:04.000000Z",
+      "detail": "Fetched and parsed this resource",
+      "latest_ok": "2026-12-11T03:01:04.000000Z",
+      "status": "ok"
+    },
+    "congress-36d69b0e6cd29892": {
+      "checked_at": "2026-12-11T03:01:05.000000Z",
+      "detail": "Fetched and parsed this resource",
+      "latest_ok": "2026-12-11T03:01:05.000000Z",
+      "status": "ok"
+    },
+    "congress-383b44a38564523c": {
+      "checked_at": "2026-12-11T03:01:00.000000Z",
+      "detail": "Fetched and parsed this resource",
+      "latest_ok": "2026-12-11T03:01:00.000000Z",
+      "status": "ok"
+    },
+    "congress-4df6a38b05c05261": {
+      "checked_at": "2026-12-11T03:01:03.000000Z",
+      "detail": "Fetched and parsed this resource",
+      "latest_ok": "2026-12-11T03:01:03.000000Z",
+      "status": "ok"
+    },
+    "congress-4e4eb34a7433cd62": {
+      "checked_at": "2026-12-11T03:03:00.000000Z",
+      "detail": "Fetched and parsed this resource",
+      "latest_ok": "2026-12-11T03:03:00.000000Z",
+      "status": "ok"
+    },
+    "congress-4ee5f5979a5776cf": {
+      "checked_at": "2026-12-11T03:01:03.000000Z",
+      "detail": "Fetched and parsed this resource",
+      "latest_ok": "2026-12-11T03:01:03.000000Z",
+      "status": "ok"
+    },
+    "congress-826ff0a0d9d79272": {
+      "checked_at": "2026-12-11T03:02:59.000000Z",
+      "detail": "Fetched and parsed this resource",
+      "latest_ok": "2026-12-11T03:02:59.000000Z",
+      "status": "ok"
+    },
+    "congress-83009b26cacdd0af": {
+      "checked_at": "2026-12-11T03:02:59.000000Z",
+      "detail": "Fetched and parsed this resource",
+      "latest_ok": "2026-12-11T03:02:59.000000Z",
+      "status": "ok"
+    },
+    "congress-831f04822d4d9f27": {
+      "checked_at": "2026-12-11T03:01:05.000000Z",
+      "detail": "Fetched and parsed this resource",
+      "latest_ok": "2026-12-11T03:01:05.000000Z",
+      "status": "ok"
+    },
+    "congress-89206daea807615d": {
+      "checked_at": "2026-12-11T03:01:04.000000Z",
+      "detail": "Fetched and parsed this resource",
+      "latest_ok": "2026-12-11T03:01:04.000000Z",
+      "status": "ok"
+    },
+    "congress-99edd01243b6fb8c": {
+      "checked_at": "2026-12-11T03:01:01.000000Z",
+      "detail": "Fetched and parsed this resource",
+      "latest_ok": "2026-12-11T03:01:01.000000Z",
+      "status": "ok"
+    },
+    "congress-9bed974c2569d471": {
+      "checked_at": "2026-12-11T03:02:44.000000Z",
+      "detail": "Fetched and parsed this resource",
+      "latest_ok": "2026-12-11T03:02:44.000000Z",
+      "status": "ok"
+    },
+    "congress-a8809badb0952956": {
+      "checked_at": "2026-12-11T03:01:03.000000Z",
+      "detail": "Fetched and parsed this resource",
+      "latest_ok": "2026-12-11T03:01:03.000000Z",
+      "status": "ok"
+    },
+    "congress-b67cd4bc1edbe7ec": {
+      "checked_at": "2026-12-11T03:01:04.000000Z",
+      "detail": "Fetched and parsed this resource",
+      "latest_ok": "2026-12-11T03:01:04.000000Z",
+      "status": "ok"
+    },
+    "congress-b7ca308200874fd9": {
+      "checked_at": "2026-12-11T03:01:02.000000Z",
+      "detail": "Fetched and parsed this resource",
+      "latest_ok": "2026-12-11T03:01:02.000000Z",
+      "status": "ok"
+    },
+    "congress-c788e70bd08db05a": {
+      "checked_at": "2026-12-11T03:01:02.000000Z",
+      "detail": "Fetched and parsed this resource",
+      "latest_ok": "2026-12-11T03:01:02.000000Z",
+      "status": "ok"
+    },
+    "congress-cf60e9e3d7f8060b": {
+      "checked_at": "2026-12-11T03:01:01.000000Z",
+      "detail": "Fetched and parsed this resource",
+      "latest_ok": "2026-12-11T03:01:01.000000Z",
+      "status": "ok"
+    },
+    "congress-d6d3c3d935f5c44f": {
+      "checked_at": "2026-12-11T03:01:02.000000Z",
+      "detail": "Fetched and parsed this resource",
+      "latest_ok": "2026-12-11T03:01:02.000000Z",
+      "status": "ok"
+    },
+    "congress-ddc2b0211dbc6258": {
+      "checked_at": "2026-12-11T03:01:02.000000Z",
+      "detail": "Fetched and parsed this resource",
+      "latest_ok": "2026-12-11T03:01:02.000000Z",
+      "status": "ok"
+    },
+    "congress-ebe8971245e18c53": {
+      "checked_at": "2026-12-11T03:01:04.000000Z",
+      "detail": "Fetched and parsed this resource",
+      "latest_ok": "2026-12-11T03:01:04.000000Z",
+      "status": "ok"
+    },
+    "congress-eff5ead9ef6641a3": {
+      "checked_at": "2026-12-11T03:01:02.000000Z",
+      "detail": "Fetched and parsed this resource",
+      "latest_ok": "2026-12-11T03:01:02.000000Z",
+      "status": "ok"
+    },
+    "congress-f2cd8ee2f913e119": {
+      "checked_at": "2026-12-11T03:02:43.000000Z",
+      "detail": "Fetched and parsed this resource",
+      "latest_ok": "2026-12-11T03:02:43.000000Z",
+      "status": "ok"
+    },
+    "congress-f459d1b45d553992": {
+      "checked_at": "2026-12-11T03:01:02.000000Z",
+      "detail": "Fetched and parsed this resource",
+      "latest_ok": "2026-12-11T03:01:02.000000Z",
+      "status": "ok"
+    },
+    "congress-f6c482b5512b381e": {
+      "checked_at": "2026-12-11T03:01:02.000000Z",
+      "detail": "Fetched and parsed this resource",
+      "latest_ok": "2026-12-11T03:01:02.000000Z",
+      "status": "ok"
+    },
+    "congress-fca8a1cf10d3a1ee": {
+      "checked_at": "2026-12-11T03:02:43.000000Z",
+      "detail": "Fetched and parsed this resource",
+      "latest_ok": "2026-12-11T03:02:43.000000Z",
+      "status": "ok"
+    },
+    "congress-ff58982cd9e455b8": {
+      "checked_at": "2026-12-11T03:03:00.000000Z",
+      "detail": "Fetched and parsed this resource",
+      "latest_ok": "2026-12-11T03:03:00.000000Z",
+      "status": "ok"
+    },
+    "fec": {
+      "checked_at": "2026-12-11T03:03:06.000000Z",
+      "detail": "Checked 8 F3X reports for AnthroPAC Schedule B line 23. Recipient-reported refunds and employee contributions have separate coverage.",
+      "latest_ok": "2026-12-11T03:03:06.000000Z",
+      "status": "ok"
+    },
+    "fec_employee_audit": {
+      "checked_at": "2026-12-11T03:06:10.000000Z",
+      "detail": "Historical audit sample from frozen upstream employee_lines.tsv. Positive direct, non-memo individual receipts in named candidates’ authorized committees. Amounts are partial gross filing subtotals, with separate refunds, newer amendments, and unitemized receipts outside coverage.",
+      "latest_ok": null,
+      "status": "partial"
+    },
+    "house-stock-disclosures": {
+      "checked_at": "2026-12-11T03:06:28.000000Z",
+      "detail": "Partial direct NVDA security search. Opaque scans, unresolved filings, amendments and unsampled PDFs require separate review. 43/3972 indexed reports checked.",
+      "latest_ok": null,
+      "status": "partial"
+    },
+    "irs-good-ventures": {
+      "checked_at": "2026-12-11T03:13:35.350405Z",
+      "detail": "IRS index 2026: read 1 Good Ventures 990-PF returns. Exact recipient allowlist only. Reconcile amendments across filing years before aggregation.",
+      "latest_ok": null,
+      "status": "partial"
+    },
+    "lda-anthropic": {
+      "checked_at": "2026-12-11T03:12:55.759045Z",
+      "detail": "4 LD API pages scanned for Anthropic. Exact as-filed direct or expressly represented client names, 2020 onward. Income and expenses as filed. Registration, amendments and overlapping spending are non-additive.",
+      "latest_ok": null,
+      "status": "partial"
+    },
+    "lda-nvidia": {
+      "checked_at": "2026-12-11T03:13:12.816920Z",
+      "detail": "3 LD API pages scanned for NVIDIA. Exact as-filed direct or expressly represented client names, 2020 onward. Income and expenses as filed. Registration, amendments and overlapping spending are non-additive.",
+      "latest_ok": null,
+      "status": "partial"
+    },
+    "openfec_employee_anthropic": {
+      "checked_at": "2026-12-11T03:13:29.069534Z",
+      "detail": "OpenFEC discovery failed (HTTP 429). Last successful cursor retained.",
+      "latest_ok": null,
+      "status": "blocked"
+    },
+    "openfec_employee_nvidia": {
+      "checked_at": "2026-12-11T03:13:29.074347Z",
+      "detail": "Deferred after OpenFEC service block. Existing cursors retained.",
+      "latest_ok": null,
+      "status": "blocked"
+    },
+    "registry-cea-identities": {
+      "checked_at": "2026-12-11T03:09:20.884344Z",
+      "detail": "Checked 1 of 1 registry-selected institutional facts. Source https://www.centreforeffectivealtruism.org/",
+      "latest_ok": "2026-12-11T03:09:20.884344Z",
+      "status": "ok"
+    },
+    "registry-coefficient-good-ventures": {
+      "checked_at": "2026-12-11T03:10:06.209963Z",
+      "detail": "Checked 1 of 1 registry-selected institutional facts. Source https://coefficientgiving.org/about-us/",
+      "latest_ok": "2026-12-11T03:10:06.209963Z",
+      "status": "ok"
+    },
+    "registry-coefficient-history": {
+      "checked_at": "2026-12-11T03:09:16.932421Z",
+      "detail": "Checked 1 of 1 registry-selected institutional facts. Source https://coefficientgiving.org/our-history/",
+      "latest_ok": "2026-12-11T03:09:16.932421Z",
+      "status": "ok"
+    },
+    "registry-coefficient-rename": {
+      "checked_at": "2026-12-11T03:09:16.741898Z",
+      "detail": "Checked 1 of 1 registry-selected institutional facts. Source https://coefficientgiving.org/research/open-philanthropy-is-now-coefficient-giving/",
+      "latest_ok": "2026-12-11T03:09:16.741898Z",
+      "status": "ok"
+    },
+    "registry-coefficient-structure": {
+      "checked_at": "2026-12-11T03:09:17.169454Z",
+      "detail": "Checked 2 of 2 registry-selected institutional facts. Source https://coefficientgiving.org/governance/",
+      "latest_ok": "2026-12-11T03:09:17.169454Z",
+      "status": "ok"
+    },
+    "registry-companies-house-16360152": {
+      "checked_at": "2026-12-11T03:09:19.121467Z",
+      "detail": "Checked 1 of 1 registry-selected institutional facts. Source https://find-and-update.company-information.service.gov.uk/company/16360152",
+      "latest_ok": "2026-12-11T03:09:19.121467Z",
+      "status": "ok"
+    },
+    "registry-companies-house-16395613": {
+      "checked_at": "2026-12-11T03:09:19.552650Z",
+      "detail": "Checked 1 of 1 registry-selected institutional facts. Source https://find-and-update.company-information.service.gov.uk/company/16395613",
+      "latest_ok": "2026-12-11T03:09:19.552650Z",
+      "status": "ok"
+    },
+    "registry-companies-house-ev": {
+      "checked_at": "2026-12-11T03:09:18.343145Z",
+      "detail": "Checked 1 of 1 registry-selected institutional facts. Source https://find-and-update.company-information.service.gov.uk/company/07962181",
+      "latest_ok": "2026-12-11T03:09:18.343145Z",
+      "status": "ok"
+    },
+    "registry-ev-identities": {
+      "checked_at": "2026-12-11T03:09:20.616099Z",
+      "detail": "Checked 2 of 2 registry-selected institutional facts. Source https://ev.org/",
+      "latest_ok": "2026-12-11T03:09:20.616099Z",
+      "status": "ok"
+    },
+    "registry-ftx-commission": {
+      "checked_at": "2026-12-11T03:09:21.147695Z",
+      "detail": "Checked 1 of 1 registry-selected institutional facts. Source https://www.gov.uk/government/news/charity-commission-concludes-its-inquiry-into-charity-with-links-to-failed-cryptocurrency-firm-ftx",
+      "latest_ok": "2026-12-11T03:09:21.147695Z",
+      "status": "ok"
+    },
+    "registry-miri-transparency": {
+      "checked_at": "2026-12-11T03:09:21.396159Z",
+      "detail": "Checked 1 of 1 registry-selected institutional facts. Source https://intelligence.org/transparency/",
+      "latest_ok": "2026-12-11T03:09:21.396159Z",
+      "status": "ok"
+    },
+    "sec-anthropic-identity": {
+      "checked_at": "2026-12-11T03:09:32.493878Z",
+      "detail": "SEC issuer-name discovery checked 37 names. No exact Anthropic PBC legal name identified on this issuer search page. Form D coverage unresolved. Source https://www.sec.gov/cgi-bin/browse-edgar?company=anthropic&owner=exclude&action=getcompany&output=atom&count=100",
+      "latest_ok": null,
+      "status": "partial"
+    },
+    "sec-nvidia-0001045810-20-000010": {
+      "checked_at": "2026-12-11T03:09:23.527206Z",
+      "detail": "SEC filing checked for policy or political expenditure language. Source https://www.sec.gov/Archives/edgar/data/1045810/000104581020000010/nvda-2020x10k.htm",
+      "latest_ok": "2026-12-11T03:09:23.527206Z",
+      "status": "ok"
+    },
+    "sec-nvidia-0001045810-20-000055": {
+      "checked_at": "2026-12-11T03:09:24.044545Z",
+      "detail": "SEC filing checked for policy or political expenditure language. Source https://www.sec.gov/Archives/edgar/data/1045810/000104581020000055/nvda2020definitiveproxysta.htm",
+      "latest_ok": "2026-12-11T03:09:24.044545Z",
+      "status": "ok"
+    },
+    "sec-nvidia-0001045810-21-000010": {
+      "checked_at": "2026-12-11T03:09:24.470056Z",
+      "detail": "SEC filing checked for policy or political expenditure language. Source https://www.sec.gov/Archives/edgar/data/1045810/000104581021000010/nvda-20210131.htm",
+      "latest_ok": "2026-12-11T03:09:24.470056Z",
+      "status": "ok"
+    },
+    "sec-nvidia-0001045810-21-000052": {
+      "checked_at": "2026-12-11T03:09:24.738103Z",
+      "detail": "SEC filing checked for policy or political expenditure language. Source https://www.sec.gov/Archives/edgar/data/1045810/000104581021000052/nvda2021definitiveproxysta.htm",
+      "latest_ok": "2026-12-11T03:09:24.738103Z",
+      "status": "ok"
+    },
+    "sec-nvidia-0001045810-22-000036": {
+      "checked_at": "2026-12-11T03:09:25.308148Z",
+      "detail": "SEC filing checked for policy or political expenditure language. Source https://www.sec.gov/Archives/edgar/data/1045810/000104581022000036/nvda-20220130.htm",
+      "latest_ok": "2026-12-11T03:09:25.308148Z",
+      "status": "ok"
+    },
+    "sec-nvidia-0001045810-22-000067": {
+      "checked_at": "2026-12-11T03:09:25.625994Z",
+      "detail": "SEC filing checked for policy or political expenditure language. Source https://www.sec.gov/Archives/edgar/data/1045810/000104581022000067/nvda2022definitiveproxysta.htm",
+      "latest_ok": "2026-12-11T03:09:25.625994Z",
+      "status": "ok"
+    },
+    "sec-nvidia-0001045810-22-000068": {
+      "checked_at": "2026-12-11T03:09:25.722266Z",
+      "detail": "SEC filing checked for policy or political expenditure language. Source https://www.sec.gov/Archives/edgar/data/1045810/000104581022000068/noticeof2022annualmeeting.htm",
+      "latest_ok": "2026-12-11T03:09:25.722266Z",
+      "status": "ok"
+    },
+    "sec-nvidia-0001045810-23-000017": {
+      "checked_at": "2026-12-11T03:09:26.383218Z",
+      "detail": "SEC filing checked for policy or political expenditure language. Source https://www.sec.gov/Archives/edgar/data/1045810/000104581023000017/nvda-20230129.htm",
+      "latest_ok": "2026-12-11T03:09:26.383218Z",
+      "status": "ok"
+    },
+    "sec-nvidia-0001045810-23-000080": {
+      "checked_at": "2026-12-11T03:09:26.872668Z",
+      "detail": "SEC filing checked for policy or political expenditure language. Source https://www.sec.gov/Archives/edgar/data/1045810/000104581023000080/nvda-20230508.htm",
+      "latest_ok": "2026-12-11T03:09:26.872668Z",
+      "status": "ok"
+    },
+    "sec-nvidia-0001045810-24-000029": {
+      "checked_at": "2026-12-11T03:09:27.204624Z",
+      "detail": "SEC filing checked for policy or political expenditure language. Source https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm",
+      "latest_ok": "2026-12-11T03:09:27.204624Z",
+      "status": "ok"
+    },
+    "sec-nvidia-0001045810-24-000104": {
+      "checked_at": "2026-12-11T03:09:27.507323Z",
+      "detail": "SEC filing checked for policy or political expenditure language. Source https://www.sec.gov/Archives/edgar/data/1045810/000104581024000104/nvda-20240514.htm",
+      "latest_ok": "2026-12-11T03:09:27.507323Z",
+      "status": "ok"
+    },
+    "sec-nvidia-0001045810-25-000023": {
+      "checked_at": "2026-12-11T03:09:28.078495Z",
+      "detail": "SEC filing checked for policy or political expenditure language. Source https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm",
+      "latest_ok": "2026-12-11T03:09:28.078495Z",
+      "status": "ok"
+    },
+    "sec-nvidia-0001045810-25-000095": {
+      "checked_at": "2026-12-11T03:09:28.399065Z",
+      "detail": "SEC filing checked for policy or political expenditure language. Source https://www.sec.gov/Archives/edgar/data/1045810/000104581025000095/nvda-20250512.htm",
+      "latest_ok": "2026-12-11T03:09:28.399065Z",
+      "status": "ok"
+    },
+    "sec-nvidia-0001045810-26-000021": {
+      "checked_at": "2026-12-11T03:09:28.786161Z",
+      "detail": "SEC filing checked for policy or political expenditure language. Source https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+      "latest_ok": "2026-12-11T03:09:28.786161Z",
+      "status": "ok"
+    },
+    "sec-nvidia-0001045810-26-000036": {
+      "checked_at": "2026-12-11T03:09:29.054818Z",
+      "detail": "SEC filing checked for policy or political expenditure language. Source https://www.sec.gov/Archives/edgar/data/1045810/000104581026000036/nvda-20260512.htm",
+      "latest_ok": "2026-12-11T03:09:29.054818Z",
+      "status": "ok"
+    },
+    "sec-nvidia-index": {
+      "checked_at": "2026-12-11T03:10:24.429390Z",
+      "detail": "Found 15 10-K, 10-K/A and DEF 14A filings since 2020-01-01 for CIK 1045810. Source https://data.sec.gov/submissions/CIK0001045810.json",
+      "latest_ok": "2026-12-11T03:10:24.429390Z",
+      "status": "ok"
+    }
+  },
+  "strata": [
+    {
+      "category": "lobbying_filing",
+      "ecosystems": [
+        "anthropic"
+      ],
+      "kind": "disclosure",
+      "population": 80,
+      "sample": [
+        {
+          "audit": {
+            "status": "receipt_review_pending"
+          },
+          "document_sha256": "9b2502d711c62e18439f5a32737d01d4e31c1467434e4c5c2ee8bc95fe88193d",
+          "draw": "0536cf0b6fc9d782114ad4021bcdef0fd82d9c7610d435be0366a56573573282",
+          "filing_id": "3dba673f-65d4-48b5-abdd-b2ab11c0fd82",
+          "id": "3dba673f-65d4-48b5-abdd-b2ab11c0fd82",
+          "retrieved_at": "2026-12-11T03:12:44.582006Z",
+          "source": "lda-anthropic",
+          "source_url": "https://lda.gov/api/v1/filings/?client_name=Anthropic&page=2&page_size=100",
+          "verification": "reported"
+        },
+        {
+          "audit": {
+            "status": "receipt_review_pending"
+          },
+          "document_sha256": "516a1bb1763e4ff714b7fa25040c5fd730229478d650ace07feeba23338d622c",
+          "draw": "09dc2aff7dd690332f3581ef947ee90d5c5b9f0d27aa33215290f050de7692c6",
+          "filing_id": "d27fb382-5dd0-4b1c-9039-3a3b2c7ab9f7",
+          "id": "d27fb382-5dd0-4b1c-9039-3a3b2c7ab9f7",
+          "retrieved_at": "2026-12-11T03:12:55.758135Z",
+          "source": "lda-anthropic",
+          "source_url": "https://lda.gov/api/v1/filings/?client_name=Anthropic&page=4&page_size=100",
+          "verification": "reported"
+        }
+      ],
+      "verification": "reported"
+    },
+    {
+      "category": "charity_registration",
+      "ecosystems": [
+        "ea"
+      ],
+      "kind": "disclosure",
+      "population": 1,
+      "sample": [
+        {
+          "audit": {
+            "status": "receipt_review_pending"
+          },
+          "document_sha256": "0f5186dd686d75d4aabf97c729d3a9d4f0092009c9aa88a34bb779c810987765",
+          "draw": "eca9abd6d3c5fbe748669ee58e29744f3a0374c06160fcc243541316d5fb4013",
+          "filing_id": null,
+          "id": "ev-uk-registration",
+          "retrieved_at": "2026-12-11T03:09:20.613863Z",
+          "source": "registry-ev-identities",
+          "source_url": "https://ev.org/",
+          "verification": "reported"
+        }
+      ],
+      "verification": "reported"
+    },
+    {
+      "category": "foundation_return",
+      "ecosystems": [
+        "ea"
+      ],
+      "kind": "disclosure",
+      "population": 6,
+      "sample": [
+        {
+          "audit": {
+            "status": "receipt_review_pending"
+          },
+          "document_sha256": "59e3f50b90315655ea928fe9074de3efba9dc402da3d385d34feaec10e040df8",
+          "draw": "091de4570f763e43c7ae9f7bf3613221d858463346aa411e97a6a34220787f28",
+          "filing_id": "202641359349102829",
+          "id": "202641359349102829",
+          "retrieved_at": "2026-12-11T03:13:35.350405Z",
+          "source": "irs-good-ventures",
+          "source_url": "https://apps.irs.gov/pub/epostcard/990/xml/2026/2026_TEOS_XML_05B.zip",
+          "verification": "reported"
+        },
+        {
+          "audit": {
+            "status": "receipt_review_pending"
+          },
+          "document_sha256": "c4d1bd9a574dc718cd1f121fe79b52fa1921ca8532dec56b274708df6d4d1277",
+          "draw": "155da244a2ca572a0a7af37c8894df5beb425c3933ac1ffbf1e58dda892cb25d",
+          "filing_id": "202231329349104238",
+          "id": "202231329349104238",
+          "retrieved_at": "2026-12-11T03:13:06.515460Z",
+          "source": "irs-good-ventures",
+          "source_url": "https://apps.irs.gov/pub/epostcard/990/xml/2022/2022_TEOS_XML_01A.zip",
+          "verification": "reported"
+        }
+      ],
+      "verification": "reported"
+    },
+    {
+      "category": "institutional_history",
+      "ecosystems": [
+        "ea"
+      ],
+      "kind": "disclosure",
+      "population": 1,
+      "sample": [
+        {
+          "audit": {
+            "status": "receipt_review_pending"
+          },
+          "document_sha256": "f4545ca20a415f0853d2f5521dc74a20844bb147d0130a719ee27319252b5ee5",
+          "draw": "77518bf9c3563cc1156defb24d316e4b25d4074eb1398753999867bdda2c38c1",
+          "filing_id": null,
+          "id": "project-history",
+          "retrieved_at": "2026-12-11T03:09:16.928678Z",
+          "source": "registry-coefficient-history",
+          "source_url": "https://coefficientgiving.org/our-history/",
+          "verification": "reported"
+        }
+      ],
+      "verification": "reported"
+    },
+    {
+      "category": "institutional_structure",
+      "ecosystems": [
+        "ea"
+      ],
+      "kind": "disclosure",
+      "population": 2,
+      "sample": [
+        {
+          "audit": {
+            "status": "receipt_review_pending"
+          },
+          "document_sha256": "dde20190e60d0720f5dd4294c5e0f1a3776deb4505f37e3e926227211a6be584",
+          "draw": "0fb32f343b6e14f8d295c0891a438b3cd5dd67965fdb27262e3fa9a520b97ae5",
+          "filing_id": null,
+          "id": "grant-awarders",
+          "retrieved_at": "2026-12-11T03:09:17.166395Z",
+          "source": "registry-coefficient-structure",
+          "source_url": "https://coefficientgiving.org/governance/",
+          "verification": "reported"
+        },
+        {
+          "audit": {
+            "status": "receipt_review_pending"
+          },
+          "document_sha256": "dde20190e60d0720f5dd4294c5e0f1a3776deb4505f37e3e926227211a6be584",
+          "draw": "de04d29759e2cdcd95423c7d9b9190eeac7075472c27daff65fc0398a7d88137",
+          "filing_id": null,
+          "id": "employers",
+          "retrieved_at": "2026-12-11T03:09:17.166395Z",
+          "source": "registry-coefficient-structure",
+          "source_url": "https://coefficientgiving.org/governance/",
+          "verification": "reported"
+        }
+      ],
+      "verification": "reported"
+    },
+    {
+      "category": "legal_identity",
+      "ecosystems": [
+        "ea"
+      ],
+      "kind": "disclosure",
+      "population": 5,
+      "sample": [
+        {
+          "audit": {
+            "status": "receipt_review_pending"
+          },
+          "document_sha256": "0f5186dd686d75d4aabf97c729d3a9d4f0092009c9aa88a34bb779c810987765",
+          "draw": "75c7fa4d25c9fae29c0994e536a37a395063daef84f21438d38dc62739274803",
+          "filing_id": null,
+          "id": "irs-ein:471988398",
+          "retrieved_at": "2026-12-11T03:09:20.613863Z",
+          "source": "registry-ev-identities",
+          "source_url": "https://ev.org/",
+          "verification": "reported"
+        },
+        {
+          "audit": {
+            "status": "receipt_review_pending"
+          },
+          "document_sha256": "e32c0cec90ef2cef368562e1d40d851b89d1c90960aa56e8605d23c672c5f73d",
+          "draw": "80a8ff940a1d06aae437dee3b6bc8b61f4635aae6fbc5eb801e5e14160f3d103",
+          "filing_id": null,
+          "id": "uk-company:16395613",
+          "retrieved_at": "2026-12-11T03:09:19.548764Z",
+          "source": "registry-companies-house-16395613",
+          "source_url": "https://find-and-update.company-information.service.gov.uk/company/16395613",
+          "verification": "reported"
+        }
+      ],
+      "verification": "reported"
+    },
+    {
+      "category": "public_name_change",
+      "ecosystems": [
+        "ea"
+      ],
+      "kind": "disclosure",
+      "population": 1,
+      "sample": [
+        {
+          "audit": {
+            "status": "receipt_review_pending"
+          },
+          "document_sha256": "dd04b70e1af3277350d76e1b47191449d240df31bfac3525b286ed79c3d2d093",
+          "draw": "d25ade11beedd10ba0b3af2bc5fd35c5dd2dfe1f2bf3c4645f58a6b37d52abd7",
+          "filing_id": null,
+          "id": "rename-2025",
+          "retrieved_at": "2026-12-11T03:09:16.735956Z",
+          "source": "registry-coefficient-rename",
+          "source_url": "https://coefficientgiving.org/research/open-philanthropy-is-now-coefficient-giving/",
+          "verification": "reported"
+        }
+      ],
+      "verification": "reported"
+    },
+    {
+      "category": "tax_return_index_search",
+      "ecosystems": [
+        "ea"
+      ],
+      "kind": "disclosure",
+      "population": 7,
+      "sample": [
+        {
+          "audit": {
+            "status": "receipt_review_pending"
+          },
+          "document_sha256": "230455b11cd96958313f1c2dcf7d4389baef94f69365a7e637fe25d4d55f39d3",
+          "draw": "04a305c4976da061764126c9d5ed5bd3a7846958c7c7df0be14c2a4d2cd3935d",
+          "filing_id": "index-2026",
+          "id": "index-2026",
+          "retrieved_at": "2026-12-11T03:13:35.350405Z",
+          "source": "irs-good-ventures",
+          "source_url": "https://apps.irs.gov/pub/epostcard/990/xml/2026/index_2026.csv",
+          "verification": "reported"
+        },
+        {
+          "audit": {
+            "status": "receipt_review_pending"
+          },
+          "document_sha256": "c00051a33f65d408ea7f6d5fa008c7f82f9bc6223751f4a6e29d59f5e17f826d",
+          "draw": "06b5bbe67c63fc23192bfc0f7978e6fe62149e6d1f36faba71b9e878f830cd93",
+          "filing_id": "index-2024",
+          "id": "index-2024",
+          "retrieved_at": "2026-12-11T03:13:24.105824Z",
+          "source": "irs-good-ventures",
+          "source_url": "https://apps.irs.gov/pub/epostcard/990/xml/2024/index_2024.csv",
+          "verification": "reported"
+        }
+      ],
+      "verification": "reported"
+    },
+    {
+      "category": "disclosed security transaction",
+      "ecosystems": [
+        "nvidia"
+      ],
+      "kind": "disclosure",
+      "population": 5,
+      "sample": [
+        {
+          "audit": {
+            "status": "receipt_review_pending"
+          },
+          "document_sha256": "696e2e9a7ff089c39677e161c8b45b82fd2244e8b31dc75e3735917f71edeab3",
+          "draw": "0709a9e522f0fd82e88e7498baaf2945549c82ad6324a7fa9bfacc285457485f",
+          "filing_id": "20024612",
+          "id": "house-ptr-20024612-p5-l46",
+          "retrieved_at": "2026-12-11T03:06:27.000000Z",
+          "source": "house-stock-disclosures",
+          "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2024/20024612.pdf",
+          "verification": "reported"
+        },
+        {
+          "audit": {
+            "status": "receipt_review_pending"
+          },
+          "document_sha256": "d5adb463b7dcdc870897228d7a61450e6c6073c90dc00acfa150124ea5064b2c",
+          "draw": "101d960e70e9b0f916c703eee9645dcdfd6e7e73365741bbcac3d8a5eebd04eb",
+          "filing_id": "20025368",
+          "id": "house-ptr-20025368-p1-l24",
+          "retrieved_at": "2026-12-11T03:06:24.000000Z",
+          "source": "house-stock-disclosures",
+          "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2024/20025368.pdf",
+          "verification": "reported"
+        }
+      ],
+      "verification": "reported"
+    },
+    {
+      "category": "lobbying_filing",
+      "ecosystems": [
+        "nvidia"
+      ],
+      "kind": "disclosure",
+      "population": 60,
+      "sample": [
+        {
+          "audit": {
+            "status": "receipt_review_pending"
+          },
+          "document_sha256": "85fc842d6629fb6d935c0b907b098a07b26fd079b15c84178bfaaf75500f82e9",
+          "draw": "051b2e597dd7ecb6bf6713f742abadd9b4b8d5a9da7ff31556eeca7fd428c32b",
+          "filing_id": "3957d54f-b6e4-4c6a-b308-219cb9e9f072",
+          "id": "3957d54f-b6e4-4c6a-b308-219cb9e9f072",
+          "retrieved_at": "2026-12-11T03:13:12.813687Z",
+          "source": "lda-nvidia",
+          "source_url": "https://lda.gov/api/v1/filings/?client_name=NVIDIA&page=3&page_size=100",
+          "verification": "reported"
+        },
+        {
+          "audit": {
+            "status": "receipt_review_pending"
+          },
+          "document_sha256": "b29e792e231c0c783abff6866b1e74e1e06198e5c5d5ffb9b0a0c8523279d913",
+          "draw": "08064c0b3efdd05206e2141da3c2dd461536f91a7a1e5cf605dd961a2cd1b869",
+          "filing_id": "20e47892-626f-4bce-b948-79c4e194c561",
+          "id": "20e47892-626f-4bce-b948-79c4e194c561",
+          "retrieved_at": "2026-12-11T03:13:06.578621Z",
+          "source": "lda-nvidia",
+          "source_url": "https://lda.gov/api/v1/filings/?client_name=NVIDIA&page=2&page_size=100",
+          "verification": "reported"
+        }
+      ],
+      "verification": "reported"
+    },
+    {
+      "category": "scoped_issuer_filing",
+      "ecosystems": [
+        "nvidia"
+      ],
+      "kind": "disclosure",
+      "population": 15,
+      "sample": [
+        {
+          "audit": {
+            "status": "receipt_review_pending"
+          },
+          "document_sha256": "c7a0711ef7735fa65d9a0b33f259a93cd5bc47fb17520af1da4ff9ea19329a0b",
+          "draw": "1aee387564e8f29abd5694ee0a5bb850b1761c6dc6cbfe10f16d2901746d271e",
+          "filing_id": "0001045810-22-000036",
+          "id": "0001045810-22-000036",
+          "retrieved_at": "2026-12-11T03:09:25.176417Z",
+          "source": "sec-nvidia-0001045810-22-000036",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581022000036/nvda-20220130.htm",
+          "verification": "reported"
+        },
+        {
+          "audit": {
+            "status": "receipt_review_pending"
+          },
+          "document_sha256": "9ea42a4b5dd724d58cfc52ad95f9e6f983c787f351263a71758ad71355e832af",
+          "draw": "52dd9032cb9874684c4347bbdccecf0dd402104c33ab8d6dd171776f2ccaf81d",
+          "filing_id": "0001045810-24-000104",
+          "id": "0001045810-24-000104",
+          "retrieved_at": "2026-12-11T03:09:27.426308Z",
+          "source": "sec-nvidia-0001045810-24-000104",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000104/nvda-20240514.htm",
+          "verification": "reported"
+        }
+      ],
+      "verification": "reported"
+    },
+    {
+      "category": "pac_contribution",
+      "ecosystems": [
+        "anthropic"
+      ],
+      "kind": "financial",
+      "population": 113,
+      "sample": [
+        {
+          "audit": {
+            "status": "receipt_review_pending"
+          },
+          "document_sha256": "35667b3e198d5247f732025b46d3a21a798029eaf03b0594efeb16ec5b1955fd",
+          "draw": "0063009612472b778ca3bfe5e6ca46c784e0a93052c21cbc30804b8c2c5dbb9b",
+          "filing_id": "2055736",
+          "id": "fec:C00946111:2055736:23423375",
+          "retrieved_at": "2026-12-11T03:03:06.000000Z",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2055736.fec",
+          "verification": "reported"
+        },
+        {
+          "audit": {
+            "status": "receipt_review_pending"
+          },
+          "document_sha256": "921ff5554c70fc55d51944eb3da0532ab91368f02c0333f569e1807a7659c8da",
+          "draw": "02d8ef38e0152b7b6976c59895a9d3dfa8f48af94aeffc66f4f3149e6613e342",
+          "filing_id": "2013792",
+          "id": "fec:C00946111:2013792:23134192",
+          "retrieved_at": "2026-12-11T03:03:06.000000Z",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2013792.fec",
+          "verification": "reported"
+        }
+      ],
+      "verification": "reported"
+    },
+    {
+      "category": "pac_disbursement_reversal",
+      "ecosystems": [
+        "anthropic"
+      ],
+      "kind": "financial",
+      "population": 7,
+      "sample": [
+        {
+          "audit": {
+            "status": "receipt_review_pending"
+          },
+          "document_sha256": "35667b3e198d5247f732025b46d3a21a798029eaf03b0594efeb16ec5b1955fd",
+          "draw": "162421c85373c9e23b9672bceba6a7500e4ef428d3c662ffbd03721d7818dd8e",
+          "filing_id": "2055736",
+          "id": "fec:C00946111:2055736:23423367",
+          "retrieved_at": "2026-12-11T03:03:06.000000Z",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2055736.fec",
+          "verification": "reported"
+        },
+        {
+          "audit": {
+            "status": "receipt_review_pending"
+          },
+          "document_sha256": "35667b3e198d5247f732025b46d3a21a798029eaf03b0594efeb16ec5b1955fd",
+          "draw": "32d4c7eedbd094ab7c36131bdc94c69c7dc714e6c7f0b4bd3baf9141f8808a93",
+          "filing_id": "2055736",
+          "id": "fec:C00946111:2055736:23423368",
+          "retrieved_at": "2026-12-11T03:03:06.000000Z",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2055736.fec",
+          "verification": "reported"
+        }
+      ],
+      "verification": "reported"
+    },
+    {
+      "category": "sampled_personal_receipts_gross",
+      "ecosystems": [
+        "anthropic"
+      ],
+      "kind": "financial",
+      "population": 185,
+      "sample": [
+        {
+          "audit": {
+            "status": "receipt_review_pending"
+          },
+          "document_sha256": "68248273d89757b5809ced6f94fbd388a998aca840c81d6d17cefb2661210a36",
+          "draw": "0136b87717363ef6755d0d13db6edaf2c9ccb63150cd9ba53de25880fcbb7709",
+          "filing_id": "1982566",
+          "id": "employee-sample:1982566:anthropic:2026-05-02:C00806018:L000598",
+          "retrieved_at": "2026-12-11T03:00:15.000000Z",
+          "source": "fec_employee_audit",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/1982566.fec",
+          "verification": "reported"
+        },
+        {
+          "audit": {
+            "status": "receipt_review_pending"
+          },
+          "document_sha256": "a39a05d89d59e145e717cf8307c355f11b6fc6597021efa626dab18541e33d09",
+          "draw": "0160cf4f10ad1b159d4022fb01b3e909a9cee0edd9abf4b44e6208fdb5a81648",
+          "filing_id": "2026949",
+          "id": "employee-sample:2026949:anthropic:2026-08-13:C00367862:R000575",
+          "retrieved_at": "2026-12-11T03:01:06.000000Z",
+          "source": "fec_employee_audit",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2026949.fec",
+          "verification": "reported"
+        }
+      ],
+      "verification": "reported"
+    },
+    {
+      "category": "foundation_grant_paid",
+      "ecosystems": [
+        "ea"
+      ],
+      "kind": "financial",
+      "population": 91,
+      "sample": [
+        {
+          "audit": {
+            "status": "receipt_review_pending"
+          },
+          "document_sha256": "59e3f50b90315655ea928fe9074de3efba9dc402da3d385d34feaec10e040df8",
+          "draw": "011c9008d77c1dbdb0db61f9798a0d8ed55598485b962eff4935e81f22f5d98b",
+          "filing_id": "202641359349102829",
+          "id": "202641359349102829-paid-88",
+          "retrieved_at": "2026-12-11T03:13:35.350405Z",
+          "source": "irs-good-ventures",
+          "source_url": "https://apps.irs.gov/pub/epostcard/990/xml/2026/2026_TEOS_XML_05B.zip",
+          "verification": "reported"
+        },
+        {
+          "audit": {
+            "status": "receipt_review_pending"
+          },
+          "document_sha256": "1b7151409a085e9b8bf0dd51ad8dabee8a5854b540fd5bf28f9d5d2de1a6ba09",
+          "draw": "01392a7e94cb0fa0d47d94c5355ce14dad10b0f8eac1e068ced94abab462c32b",
+          "filing_id": "202501349349105365",
+          "id": "202501349349105365-paid-73",
+          "retrieved_at": "2026-12-11T03:13:30.109769Z",
+          "source": "irs-good-ventures",
+          "source_url": "https://apps.irs.gov/pub/epostcard/990/xml/2025/2025_TEOS_XML_05A.zip",
+          "verification": "reported"
+        }
+      ],
+      "verification": "reported"
+    },
+    {
+      "category": "sampled_personal_receipts_gross",
+      "ecosystems": [
+        "nvidia"
+      ],
+      "kind": "financial",
+      "population": 332,
+      "sample": [
+        {
+          "audit": {
+            "status": "receipt_review_pending"
+          },
+          "document_sha256": "a169cd4ef391edc8448dcf6fc9917b0d3bc48219bd56d156a25d9e3979769619",
+          "draw": "0144a4e156b7058639b66b03f3b7d646a7a3f19fe852320f7138d6695586b5c2",
+          "filing_id": "1920997",
+          "id": "employee-sample:1920997:nvidia:2025-09-29:C00696526:K000377",
+          "retrieved_at": "2026-12-11T03:02:30.000000Z",
+          "source": "fec_employee_audit",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/1920997.fec",
+          "verification": "reported"
+        },
+        {
+          "audit": {
+            "status": "receipt_review_pending"
+          },
+          "document_sha256": "d8cc98dd6bb69a067e4f300c7ef26232e9e0016f65b6fbc58cbd1e4362820f4e",
+          "draw": "01f9204c0a9571f821f38b4d9aaa3272608d91bc4fc4d88fde4e1be292e4f9a3",
+          "filing_id": "1939484",
+          "id": "employee-sample:1939484:nvidia:2025-12-31:C00574889:D000622",
+          "retrieved_at": "2026-12-11T03:02:20.000000Z",
+          "source": "fec_employee_audit",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/1939484.fec",
+          "verification": "reported"
+        }
+      ],
+      "verification": "reported"
+    },
+    {
+      "category": "",
+      "ecosystems": [],
+      "kind": "legislation",
+      "population": 9,
+      "sample": [
+        {
+          "audit": {
+            "status": "receipt_review_pending"
+          },
+          "document_sha256": "2dc0e521c17080149e656124940d808b2f9b433dc07906f2704af6023c9fa046",
+          "draw": "04cf402b0b432b4e23227e73782d0b8ede0c1a73e4c841c67c1a51fc14b233a3",
+          "filing_id": null,
+          "id": "119hr7757",
+          "retrieved_at": "2026-12-11T03:01:02.000000Z",
+          "source": "congress-f6c482b5512b381e",
+          "source_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7757.xml",
+          "verification": "reported"
+        },
+        {
+          "audit": {
+            "status": "receipt_review_pending"
+          },
+          "document_sha256": "4333ae08b8575e3cc0116658802b0a81cee2b45a15f2a12bfbfe006722be00a8",
+          "draw": "44311fab3fa99c53f0c1bc198de0a8f3826451df5ccd285c935fcb6f2870dfb9",
+          "filing_id": null,
+          "id": "116hr6216",
+          "retrieved_at": "2026-12-11T03:01:02.000000Z",
+          "source": "congress-c788e70bd08db05a",
+          "source_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/116/hr/BILLSTATUS-116hr6216.xml",
+          "verification": "reported"
+        }
+      ],
+      "verification": "reported"
+    },
+    {
+      "category": "",
+      "ecosystems": [],
+      "kind": "member",
+      "population": 803,
+      "sample": [
+        {
+          "audit": {
+            "status": "receipt_review_pending"
+          },
+          "document_sha256": "ed21f3d3362c957c980d330c43015e138a256fbe4a926bf192415c44c24f319f",
+          "draw": "00183ed7b0f52959725feef5d98a3618056d86bdb9ef0ecd1c62bed86e64cb02",
+          "filing_id": null,
+          "id": "H001083",
+          "retrieved_at": "2026-12-11T03:01:00.000000Z",
+          "source": "congress-383b44a38564523c",
+          "source_url": "https://unitedstates.github.io/congress-legislators/legislators-historical.json",
+          "verification": "reported"
+        },
+        {
+          "audit": {
+            "status": "receipt_review_pending"
+          },
+          "document_sha256": "9e86e5b543004ad7653c67c684f47ac4cdac1e9095f9534a61e375824f839152",
+          "draw": "0062d5e49567c7af5ea86f3f5a3843f61f62548aee9e3c15b823f89c604fe272",
+          "filing_id": null,
+          "id": "M001196",
+          "retrieved_at": "2026-12-11T03:01:01.000000Z",
+          "source": "congress-99edd01243b6fb8c",
+          "source_url": "https://clerk.house.gov/xml/lists/MemberData.xml",
+          "verification": "reported"
+        }
+      ],
+      "verification": "reported"
+    },
+    {
+      "category": "outsourced_foundation_staff",
+      "ecosystems": [
+        "ea"
+      ],
+      "kind": "relationship",
+      "population": 1,
+      "sample": [
+        {
+          "audit": {
+            "status": "receipt_review_pending"
+          },
+          "document_sha256": "9fd1daba45484e5308fb6ae5024836c26e1e6d7e095fd5c620598273a3f6dfbe",
+          "draw": "c7f914244b954f89d20ea03d5250376e6d6667d3812d12def9fc615e123a56ae",
+          "filing_id": null,
+          "id": "staff-service",
+          "retrieved_at": "2026-12-11T03:10:06.204759Z",
+          "source": "registry-coefficient-good-ventures",
+          "source_url": "https://coefficientgiving.org/about-us/",
+          "verification": "reported"
+        }
+      ],
+      "verification": "reported"
+    },
+    {
+      "category": "recipient_reported_cumulative_funding",
+      "ecosystems": [
+        "ea"
+      ],
+      "kind": "relationship",
+      "population": 1,
+      "sample": [
+        {
+          "audit": {
+            "status": "receipt_review_pending"
+          },
+          "document_sha256": "fce99d1f1e159424061df163959b9dd25a941b01daa326349b04920ac92d8228",
+          "draw": "791388cf4e52cad32d913688b12384b7996b2c1ae01d1146ecec07ade3566697",
+          "filing_id": null,
+          "id": "miri-contributor",
+          "retrieved_at": "2026-12-11T03:09:21.392575Z",
+          "source": "registry-miri-transparency",
+          "source_url": "https://intelligence.org/transparency/",
+          "verification": "reported"
+        }
+      ],
+      "verification": "reported"
+    },
+    {
+      "category": "regulator_reported_historical_funding",
+      "ecosystems": [
+        "ea"
+      ],
+      "kind": "relationship",
+      "population": 1,
+      "sample": [
+        {
+          "audit": {
+            "status": "receipt_review_pending"
+          },
+          "document_sha256": "d19fe0c93fca13a99477fca9f3c4819966e4d0833582cd6f077c69b648b81a7e",
+          "draw": "4cbf04d58c014d75f39f7ebf1a4860230dfc68d7ff66d28f2ceba7e951634e26",
+          "filing_id": null,
+          "id": "ftx-ev-inquiry",
+          "retrieved_at": "2026-12-11T03:09:21.143114Z",
+          "source": "registry-ftx-commission",
+          "source_url": "https://www.gov.uk/government/news/charity-commission-concludes-its-inquiry-into-charity-with-links-to-failed-cryptocurrency-firm-ftx",
+          "verification": "reported"
+        }
+      ],
+      "verification": "reported"
+    },
+    {
+      "category": "",
+      "ecosystems": [],
+      "kind": "statement",
+      "population": 16,
+      "sample": [
+        {
+          "audit": {
+            "status": "receipt_review_pending"
+          },
+          "document_sha256": "36e2c69a28c40085c2bf6109e31ea3274333476bd5df59c8364098a5d53af3fb",
+          "draw": "132008f9dfa2187a2281db7a5d8c801a5935e5463348877884586bb746e0a3be",
+          "filing_id": null,
+          "id": "9bed974c2569d4718247b022",
+          "retrieved_at": "2026-12-11T03:01:05.000000Z",
+          "source": "congress-36d69b0e6cd29892",
+          "source_url": "https://science.house.gov/?a=rss.feed",
+          "verification": "reported"
+        },
+        {
+          "audit": {
+            "status": "receipt_review_pending"
+          },
+          "document_sha256": "36e2c69a28c40085c2bf6109e31ea3274333476bd5df59c8364098a5d53af3fb",
+          "draw": "13db57c11fd3c10a960465cad58162184423c3e5a5721091aa17596b4a917554",
+          "filing_id": null,
+          "id": "fca8a1cf10d3a1eecb1aa535",
+          "retrieved_at": "2026-12-11T03:01:05.000000Z",
+          "source": "congress-36d69b0e6cd29892",
+          "source_url": "https://science.house.gov/?a=rss.feed",
+          "verification": "reported"
+        }
+      ],
+      "verification": "reported"
+    },
+    {
+      "category": "",
+      "ecosystems": [
+        "nvidia"
+      ],
+      "kind": "statement",
+      "population": 2,
+      "sample": [
+        {
+          "audit": {
+            "status": "receipt_review_pending"
+          },
+          "document_sha256": "bdeb262f0dae435ba526fe335452dab0c10273c0a0b8f0581857412117d7be26",
+          "draw": "759898665c12fed2b234c6de839c6d4338d711c2eaacac52729e621ea666ec58",
+          "filing_id": null,
+          "id": "at://did:plc:ydtsvzzsl6nlfkmnuooeqcmc/app.bsky.feed.repost/3n253docuvu2l",
+          "retrieved_at": "2026-12-11T03:02:16.993503Z",
+          "source": "bluesky",
+          "source_url": "https://public.api.bsky.app/xrpc/com.atproto.repo.getRecord?repo=did%3Aplc%3Aydtsvzzsl6nlfkmnuooeqcmc&collection=app.bsky.feed.repost&rkey=3n253docuvu2l",
+          "verification": "reported"
+        },
+        {
+          "audit": {
+            "status": "receipt_review_pending"
+          },
+          "document_sha256": "00413f94342a9caa6f8da7dc8cff21e4a61e97fd69874aff8040b75b9b699377",
+          "draw": "b207c2e03aff2f8c5fa22d0e628d7f160f1c8fc3ef3c229ec820a1f6763c0a7d",
+          "filing_id": null,
+          "id": "at://did:plc:ydtsvzzsl6nlfkmnuooeqcmc/app.bsky.feed.repost/3n3rithse5e2j",
+          "retrieved_at": "2026-12-11T03:02:16.993503Z",
+          "source": "bluesky",
+          "source_url": "https://public.api.bsky.app/xrpc/com.atproto.repo.getRecord?repo=did%3Aplc%3Aydtsvzzsl6nlfkmnuooeqcmc&collection=app.bsky.feed.repost&rkey=3n3rithse5e2j",
+          "verification": "reported"
+        }
+      ],
+      "verification": "reported"
+    },
+    {
+      "category": "",
+      "ecosystems": [],
+      "kind": "vote",
+      "population": 9,
+      "sample": [
+        {
+          "audit": {
+            "status": "receipt_review_pending"
+          },
+          "document_sha256": "1072a3210abc56abfa6cdba2c8643a79ffa3b09633185d48ad579e334e4a92d4",
+          "draw": "00b2100afd08004d9245427e29ce9a91c846a45530d5c8a2cff3eaeca1b77220",
+          "filing_id": null,
+          "id": "vote1172-vote_117_2_00271",
+          "retrieved_at": "2026-12-11T03:01:04.000000Z",
+          "source": "congress-b67cd4bc1edbe7ec",
+          "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00271.xml",
+          "verification": "reported"
+        },
+        {
+          "audit": {
+            "status": "receipt_review_pending"
+          },
+          "document_sha256": "cba087e23845d09096b0da9ee5914caa1a560beb64284e16064c778f4368eaf5",
+          "draw": "2795b38afb4cafadac8e8f0788935b5d472ea682f4831cd1f82ff5c9884f5252",
+          "filing_id": null,
+          "id": "vote1172-vote_117_2_00268",
+          "retrieved_at": "2026-12-11T03:01:04.000000Z",
+          "source": "congress-ebe8971245e18c53",
+          "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00268.xml",
+          "verification": "reported"
+        }
+      ],
+      "verification": "reported"
+    }
+  ]
+}
