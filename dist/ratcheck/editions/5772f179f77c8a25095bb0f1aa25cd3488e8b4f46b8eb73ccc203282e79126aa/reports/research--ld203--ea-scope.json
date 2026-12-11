@@ -1,0 +1,80 @@
+[
+  {
+    "filing_id": "202121349349102747",
+    "source_url": "https://apps.irs.gov/pub/epostcard/990/xml/2021/2021_TEOS_XML_01A.zip",
+    "document_sha256": "47ac0de23567ab260714dfc1efde26827c89e8a72cf60ad838c99f59cbaec416",
+    "zip_member": "2021Redo_allCycles/202121349349102747_public.xml",
+    "retrieved_at": "2026-12-11T03:12:56.086381+00:00",
+    "filer": "GOOD VENTURES FOUNDATION",
+    "entity": "OPEN PHILANTHROPY ACTION FUND",
+    "relationship_as_filed": "COMMON CONTROL",
+    "type_as_filed": "501(C)(4)",
+    "start": "2019-07-01",
+    "end": "2020-06-30"
+  },
+  {
+    "filing_id": "202231329349104238",
+    "source_url": "https://apps.irs.gov/pub/epostcard/990/xml/2022/2022_TEOS_XML_01A.zip",
+    "document_sha256": "c4d1bd9a574dc718cd1f121fe79b52fa1921ca8532dec56b274708df6d4d1277",
+    "zip_member": "2022Redo_cycle01_41/202231329349104238_public.xml",
+    "retrieved_at": "2026-12-11T03:13:06.515460+00:00",
+    "filer": "GOOD VENTURES FOUNDATION",
+    "entity": "OPEN PHILANTHROPY ACTION FUND",
+    "relationship_as_filed": "COMMON CONTROL",
+    "type_as_filed": "501(C)(4)",
+    "start": "2020-07-01",
+    "end": "2021-06-30"
+  },
+  {
+    "filing_id": "202341359349105939",
+    "source_url": "https://apps.irs.gov/pub/epostcard/990/xml/2023/2023_TEOS_XML_05A.zip",
+    "document_sha256": "2d7fb0b95fe48143b48e82970152ba6d8d0b25d06522d1beacc835833ec3d4a9",
+    "zip_member": "2023_TEOS_XML_05A/202341359349105939_public.xml",
+    "retrieved_at": "2026-12-11T03:13:15.886323+00:00",
+    "filer": "GOOD VENTURES FOUNDATION",
+    "entity": "OPEN PHILANTHROPY ACTION FUND",
+    "relationship_as_filed": "COMMON CONTROL",
+    "type_as_filed": "501(C)(4)",
+    "start": "2021-07-01",
+    "end": "2022-06-30"
+  },
+  {
+    "filing_id": "202441369349105564",
+    "source_url": "https://apps.irs.gov/pub/epostcard/990/xml/2024/2024_TEOS_XML_05A.zip",
+    "document_sha256": "1f76a64e398481f72660787dbf7ad936aa4da995776eea9f19947e94d8a8536e",
+    "zip_member": "2024_TEOS_XML_05A/202441369349105564_public.xml",
+    "retrieved_at": "2026-12-11T03:13:24.105824+00:00",
+    "filer": "GOOD VENTURES FOUNDATION",
+    "entity": "OPEN PHILANTHROPY ACTION FUND",
+    "relationship_as_filed": "COMMON CONTROL",
+    "type_as_filed": "501(C)(4)",
+    "start": "2022-07-01",
+    "end": "2023-06-30"
+  },
+  {
+    "filing_id": "202501349349105365",
+    "source_url": "https://apps.irs.gov/pub/epostcard/990/xml/2025/2025_TEOS_XML_05A.zip",
+    "document_sha256": "1b7151409a085e9b8bf0dd51ad8dabee8a5854b540fd5bf28f9d5d2de1a6ba09",
+    "zip_member": "202501349349105365_public.xml",
+    "retrieved_at": "2026-12-11T03:13:30.109769+00:00",
+    "filer": "GOOD VENTURES FOUNDATION",
+    "entity": "OPEN PHILANTHROPY ACTION FUND",
+    "relationship_as_filed": "COMMON CONTROL",
+    "type_as_filed": "501(C)(4)",
+    "start": "2023-07-01",
+    "end": "2024-06-30"
+  },
+  {
+    "filing_id": "202641359349102829",
+    "source_url": "https://apps.irs.gov/pub/epostcard/990/xml/2026/2026_TEOS_XML_05B.zip",
+    "document_sha256": "59e3f50b90315655ea928fe9074de3efba9dc402da3d385d34feaec10e040df8",
+    "zip_member": "202641359349102829_public.xml",
+    "retrieved_at": "2026-12-11T03:13:35.350405+00:00",
+    "filer": "GOOD VENTURES FOUNDATION",
+    "entity": "OPEN PHILANTHROPY ACTION FUND",
+    "relationship_as_filed": "COMMON CONTROL",
+    "type_as_filed": "501(C)(4)",
+    "start": "2024-07-01",
+    "end": "2025-06-30"
+  }
+]

@@ -13,3 +13,7 @@
 The source health ledger reports the last successful or partial observation and failed attempts. A source can return a valid page while large parts of the intended population remain unobserved. [Audit](AUDIT.md) · [Congressional sources](research/congress/README.md) · [Securities sources](research/disclosures/README.md)
 
 The institutional collector also reads official Coefficient Giving disclosures, Companies House, the UK Charity Commission, and Nvidia SEC filings. It retains issuer and accession identities. The available Anthropic issuer-name results did not resolve a reliable Form D mapping. [Source inventory and search limitations](docs/institutions.md)
+
+### LD-203 contribution reports
+
+Federal lobbying contribution reports identify a registrant, a filing organization or lobbyist, a reporting period and the itemized payee and contribution type where applicable. The linked sample includes inauguration-related payments, plus separately identified lobbyist records with contemporaneous client context. Item amounts stay with their as-filed contributors. They are excluded from campaign, client-attributed and LD-2 expense totals. [LD-203 collection and coverage](research/ld203/README.md)

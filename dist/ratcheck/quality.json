@@ -1,14 +1,14 @@
 {
   "by_verification": {
-    "reported": 1858
+    "reported": 2185
   },
   "collection_sources_latest_status": {
     "blocked": 2,
-    "ok": 131,
-    "partial": 8
+    "ok": 135,
+    "partial": 7
   },
   "counts": {
-    "current_records": 1858,
+    "current_records": 2185,
     "financial_records": 728,
     "unknown_amount": 0,
     "unknown_disclosure_date": 608,
@@ -100,7 +100,7 @@
     "fec_large_filing_audit_1585746": 3,
     "fec_large_filing_audit_1613572": 3,
     "fec_large_filing_audit_1746037": 3,
-    "fec_large_filing_audit_1751875": 2,
+    "fec_large_filing_audit_1751875": 4,
     "fec_large_filing_audit_1775915": 4,
     "fec_large_filing_audit_1829586": 3,
     "fec_large_filing_audit_1856467": 3,
@@ -111,10 +111,13 @@
     "fec_large_filing_audit_2003883": 3,
     "fec_large_filing_audit_2023789": 3,
     "fec_large_filing_audit_2026162": 5,
-    "fec_large_filing_audit_2026660": 2,
+    "fec_large_filing_audit_2026660": 13,
+    "fec_large_filing_audit_2038132": 228,
+    "fec_large_filing_audit_2038450": 75,
     "house-stock-disclosures": 5,
     "irs-good-ventures": 104,
     "lda-anthropic": 80,
+    "lda-ld203": 11,
     "lda-nvidia": 60,
     "registry-cea-identities": 1,
     "registry-coefficient-good-ventures": 1,
@@ -143,14 +146,14 @@
     "sec-nvidia-0001045810-26-000021": 1,
     "sec-nvidia-0001045810-26-000036": 1
   },
-  "history_records": 1858,
+  "history_records": 2185,
   "interpretation": "Smallest SHA-256 draws per stratum under a public month seed. Byte matches, field comparisons and pending reviews have separate statuses. Coverage refers only to ingested records and checked sources.",
-  "manifest_sha256": "9a6613fb36a2833ae71dbae3714100ee77b7f20806a2dae214cd3800ab782206",
+  "manifest_sha256": "54613fd3c5cd8fa2a4c845eddf95ecbd6a75beec71941b1aea202ffc09bde974",
   "method": "ratcheck-audit-v1",
   "period": "2026-12",
   "review_alerts": 0,
   "sample_results": {
-    "receipt_review_pending": 49
+    "receipt_review_pending": 59
   },
   "source_health": {
     "bluesky": {
@@ -724,10 +727,10 @@
       "status": "ok"
     },
     "fec_large_filing_audit_1751875": {
-      "checked_at": "2026-12-11T03:19:10.910885Z",
-      "detail": "Receipt checks through byte 11972240 of 15325384. SHA-256 applies to the retrieved range.",
-      "latest_ok": null,
-      "status": "partial"
+      "checked_at": "2026-12-11T03:39:26.904035Z",
+      "detail": "All source bytes hashed; row-level audit dispositions available.",
+      "latest_ok": "2026-12-11T03:39:26.904035Z",
+      "status": "ok"
     },
     "fec_large_filing_audit_1775915": {
       "checked_at": "2026-12-11T03:19:54.701257Z",
@@ -790,10 +793,22 @@
       "status": "ok"
     },
     "fec_large_filing_audit_2026660": {
-      "checked_at": "2026-12-11T03:19:58.122534Z",
-      "detail": "Receipt checks through byte 13281175 of 96878152. SHA-256 applies to the retrieved range.",
-      "latest_ok": null,
-      "status": "partial"
+      "checked_at": "2026-12-11T03:39:26.465657Z",
+      "detail": "All source bytes hashed; row-level audit dispositions available.",
+      "latest_ok": "2026-12-11T03:39:26.465657Z",
+      "status": "ok"
+    },
+    "fec_large_filing_audit_2038132": {
+      "checked_at": "2026-12-11T03:40:50.680621Z",
+      "detail": "All source bytes hashed; row-level audit dispositions available.",
+      "latest_ok": "2026-12-11T03:40:50.680621Z",
+      "status": "ok"
+    },
+    "fec_large_filing_audit_2038450": {
+      "checked_at": "2026-12-11T03:39:42.058225Z",
+      "detail": "All source bytes hashed; row-level audit dispositions available.",
+      "latest_ok": "2026-12-11T03:39:42.058225Z",
+      "status": "ok"
     },
     "house-stock-disclosures": {
       "checked_at": "2026-12-11T03:06:28.000000Z",
@@ -810,6 +825,12 @@
     "lda-anthropic": {
       "checked_at": "2026-12-11T03:12:55.759045Z",
       "detail": "4 LD API pages scanned for Anthropic. Exact as-filed direct or expressly represented client names, 2020 onward. Income and expenses as filed. Registration, amendments and overlapping spending are non-additive.",
+      "latest_ok": null,
+      "status": "partial"
+    },
+    "lda-ld203": {
+      "checked_at": "2026-12-11T03:44:19.000000Z",
+      "detail": "Bounded LD-203 sample. Third-party reports have no client allocation. anthropic 2025: mid_year: 1 organization report(s); year_end: 1 organization report(s) | nvidia 2025: mid_year: 1 organization report(s); year_end: 1 organization report(s) | ea 2021: mid_year: 1 organization report(s); year_end: no qualifying dated LD-2/institutional context",
       "latest_ok": null,
       "status": "partial"
     },
@@ -1005,7 +1026,7 @@
       "category": "fec_audit_complete",
       "ecosystems": [],
       "kind": "disclosure",
-      "population": 14,
+      "population": 18,
       "sample": [
         {
           "audit": {
@@ -1040,32 +1061,102 @@
       "category": "fec_audit_range",
       "ecosystems": [],
       "kind": "disclosure",
-      "population": 37,
+      "population": 349,
       "sample": [
         {
           "audit": {
             "status": "receipt_review_pending"
           },
-          "document_sha256": "deb63dd50da4995f74d464fe916557650dd742cd9fec2ca1e0abbb3f2c11776f",
-          "draw": "0609ac44a0b2ea8e023bce44eb733162e0072b01edba5649d72cdec8ea9e0d96",
-          "filing_id": "1561124",
-          "id": "range:7836992",
-          "retrieved_at": "2026-12-11T03:19:04.360082Z",
-          "source": "fec_large_filing_audit_1561124",
-          "source_url": "https://docquery.fec.gov/dcdev/posted/1561124.fec",
+          "document_sha256": "eea95cbfe745ee1548471ba238a42a0688779205f299687c040c0d9fd85de40f",
+          "draw": "027efdc397c1a5e9a087b366b33c44606c35553225e6ddaad17a6646521bbb58",
+          "filing_id": "2038132",
+          "id": "range:1644138112",
+          "retrieved_at": "2026-12-11T03:40:42.531955Z",
+          "source": "fec_large_filing_audit_2038132",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2038132.fec",
           "verification": "reported"
         },
         {
           "audit": {
             "status": "receipt_review_pending"
           },
-          "document_sha256": "0129f502b6c6e0023a48c78a8a43e5da7709fb5f1c93c8d86a8f25790eb20d84",
-          "draw": "064cc9e2524b44d73c120e0c0ada0fe641115ea177730719306b4719089c5dab",
-          "filing_id": "1856467",
-          "id": "range:0",
-          "retrieved_at": "2026-12-11T03:19:07.629668Z",
-          "source": "fec_large_filing_audit_1856467",
-          "source_url": "https://docquery.fec.gov/dcdev/posted/1856467.fec",
+          "document_sha256": "781a4b806c2f602990f0fe63d648d245679d3ac20b3ed361edceaae5b7d9055b",
+          "draw": "029544c9c001867b81a701f21fefd29344e4502f5883d1f5faa44c0b41775857",
+          "filing_id": "2038450",
+          "id": "range:268430848",
+          "retrieved_at": "2026-12-11T03:39:33.752988Z",
+          "source": "fec_large_filing_audit_2038450",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2038450.fec",
+          "verification": "reported"
+        }
+      ],
+      "verification": "reported"
+    },
+    {
+      "category": "ld203_filing",
+      "ecosystems": [],
+      "kind": "disclosure",
+      "population": 3,
+      "sample": [
+        {
+          "audit": {
+            "status": "receipt_review_pending"
+          },
+          "document_sha256": "19b28c74c8fac9cc882ee0f45f1dc3b7cf4ca038544a82d5ba80a3979f9fb9a6",
+          "draw": "77244eb008e144d379fc04c82ea293d242e4dc5999c8cfb05293de849f0bd8ca",
+          "filing_id": "d841bc2b-41f5-4922-8f52-c81beb1bdfc8",
+          "id": "d841bc2b-41f5-4922-8f52-c81beb1bdfc8",
+          "retrieved_at": "2026-12-11T03:43:01.000000Z",
+          "source": "lda-ld203",
+          "source_url": "https://lda.gov/api/v1/contributions/d841bc2b-41f5-4922-8f52-c81beb1bdfc8/",
+          "verification": "reported"
+        },
+        {
+          "audit": {
+            "status": "receipt_review_pending"
+          },
+          "document_sha256": "688e9ad4668c88f3463cd2d196f31601a5da5eecdfba0bf7d4802a376a16f944",
+          "draw": "8fb51c21d2fd19b1947207aca138e0fdb6f1af110a737382d14b990c5b4f2841",
+          "filing_id": "9d59897f-3b63-4925-a25a-04c00cca62b8",
+          "id": "9d59897f-3b63-4925-a25a-04c00cca62b8",
+          "retrieved_at": "2026-12-11T03:43:02.000000Z",
+          "source": "lda-ld203",
+          "source_url": "https://lda.gov/api/v1/contributions/9d59897f-3b63-4925-a25a-04c00cca62b8/",
+          "verification": "reported"
+        }
+      ],
+      "verification": "reported"
+    },
+    {
+      "category": "ld203_item",
+      "ecosystems": [],
+      "kind": "disclosure",
+      "population": 2,
+      "sample": [
+        {
+          "audit": {
+            "status": "receipt_review_pending"
+          },
+          "document_sha256": "da9f6b3314dee753af40610754f3358a3607001165ee0057b3d2a083dda83e42",
+          "draw": "2bb59dbc118bf92dd95bbd3618027d653efdc289fb3be487c9788108b0b467a5",
+          "filing_id": "947097dc-834c-4c7b-8387-116febca7d2a",
+          "id": "947097dc-834c-4c7b-8387-116febca7d2a/item/3",
+          "retrieved_at": "2026-12-11T03:43:36.000000Z",
+          "source": "lda-ld203",
+          "source_url": "https://lda.gov/api/v1/contributions/947097dc-834c-4c7b-8387-116febca7d2a/",
+          "verification": "reported"
+        },
+        {
+          "audit": {
+            "status": "receipt_review_pending"
+          },
+          "document_sha256": "688e9ad4668c88f3463cd2d196f31601a5da5eecdfba0bf7d4802a376a16f944",
+          "draw": "b02786758504e4a0ce4e1fc868c619cd7c4a2f524c6ccb9e689c77e71a7528c4",
+          "filing_id": "9d59897f-3b63-4925-a25a-04c00cca62b8",
+          "id": "9d59897f-3b63-4925-a25a-04c00cca62b8/item/4",
+          "retrieved_at": "2026-12-11T03:43:36.000000Z",
+          "source": "lda-ld203",
+          "source_url": "https://lda.gov/api/v1/contributions/9d59897f-3b63-4925-a25a-04c00cca62b8/",
           "verification": "reported"
         }
       ],
@@ -1103,6 +1194,67 @@
           "retrieved_at": "2026-12-11T03:27:41.583441Z",
           "source": "fec-receipts-anthropac-2026-2026655",
           "source_url": "https://docquery.fec.gov/dcdev/posted/2026655.fec",
+          "verification": "reported"
+        }
+      ],
+      "verification": "reported"
+    },
+    {
+      "category": "ld203_filing",
+      "ecosystems": [
+        "anthropic"
+      ],
+      "kind": "disclosure",
+      "population": 2,
+      "sample": [
+        {
+          "audit": {
+            "status": "receipt_review_pending"
+          },
+          "document_sha256": "36948019a37c41a8092c91b4343f7abab73831dbb0646941cab22ad40e4a447a",
+          "draw": "31bf98d2b03d84dc38b5b3ef42db449bef663e730e3d0eaf8dbc00e69670b186",
+          "filing_id": "e75b2cf0-9ad9-460e-b7b0-4d9d4a00fa06",
+          "id": "e75b2cf0-9ad9-460e-b7b0-4d9d4a00fa06",
+          "retrieved_at": "2026-12-11T03:42:56.000000Z",
+          "source": "lda-ld203",
+          "source_url": "https://lda.gov/api/v1/contributions/e75b2cf0-9ad9-460e-b7b0-4d9d4a00fa06/",
+          "verification": "reported"
+        },
+        {
+          "audit": {
+            "status": "receipt_review_pending"
+          },
+          "document_sha256": "d453387d13d772c5accf2060aa1fe8cc93bd0b83d445d39e4fe2bb7061970d77",
+          "draw": "53717e9413b902dee81a22e97c6ba462df94fcee190a7e1546e2eb78cda10e68",
+          "filing_id": "45d9304f-0ec6-475a-92f5-39f55825460f",
+          "id": "45d9304f-0ec6-475a-92f5-39f55825460f",
+          "retrieved_at": "2026-12-11T03:42:57.000000Z",
+          "source": "lda-ld203",
+          "source_url": "https://lda.gov/api/v1/contributions/45d9304f-0ec6-475a-92f5-39f55825460f/",
+          "verification": "reported"
+        }
+      ],
+      "verification": "reported"
+    },
+    {
+      "category": "ld203_item",
+      "ecosystems": [
+        "anthropic"
+      ],
+      "kind": "disclosure",
+      "population": 1,
+      "sample": [
+        {
+          "audit": {
+            "status": "receipt_review_pending"
+          },
+          "document_sha256": "36948019a37c41a8092c91b4343f7abab73831dbb0646941cab22ad40e4a447a",
+          "draw": "733f145772de104fd64269696ff175f1f108c4cc56deef803985b9f3628c446d",
+          "filing_id": "e75b2cf0-9ad9-460e-b7b0-4d9d4a00fa06",
+          "id": "e75b2cf0-9ad9-460e-b7b0-4d9d4a00fa06/item/1",
+          "retrieved_at": "2026-12-11T03:43:36.000000Z",
+          "source": "lda-ld203",
+          "source_url": "https://lda.gov/api/v1/contributions/e75b2cf0-9ad9-460e-b7b0-4d9d4a00fa06/",
           "verification": "reported"
         }
       ],
@@ -1421,6 +1573,67 @@
           "retrieved_at": "2026-12-11T03:06:24.000000Z",
           "source": "house-stock-disclosures",
           "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2024/20025368.pdf",
+          "verification": "reported"
+        }
+      ],
+      "verification": "reported"
+    },
+    {
+      "category": "ld203_filing",
+      "ecosystems": [
+        "nvidia"
+      ],
+      "kind": "disclosure",
+      "population": 2,
+      "sample": [
+        {
+          "audit": {
+            "status": "receipt_review_pending"
+          },
+          "document_sha256": "403cc255696465d95746204d90767ebefc729f0a0528393d74c7fa2a86beba16",
+          "draw": "6c2b7c092bafec66f50867e2a9f714877585b0fbc8ee0febea4f194579987037",
+          "filing_id": "00b99182-92df-40e2-a195-e5e7e9a8c341",
+          "id": "00b99182-92df-40e2-a195-e5e7e9a8c341",
+          "retrieved_at": "2026-12-11T03:42:59.000000Z",
+          "source": "lda-ld203",
+          "source_url": "https://lda.gov/api/v1/contributions/00b99182-92df-40e2-a195-e5e7e9a8c341/",
+          "verification": "reported"
+        },
+        {
+          "audit": {
+            "status": "receipt_review_pending"
+          },
+          "document_sha256": "a2c02aab67a88bc820018a85b9203fb1e465267f1129f30234be980d6bf75c9d",
+          "draw": "fbab60309f4d9c4215922289a62b09d3783c8a2eface502354b2d6985ddac19d",
+          "filing_id": "e03f7e6a-d9ed-432b-b23e-199d5115901a",
+          "id": "e03f7e6a-d9ed-432b-b23e-199d5115901a",
+          "retrieved_at": "2026-12-11T03:43:00.000000Z",
+          "source": "lda-ld203",
+          "source_url": "https://lda.gov/api/v1/contributions/e03f7e6a-d9ed-432b-b23e-199d5115901a/",
+          "verification": "reported"
+        }
+      ],
+      "verification": "reported"
+    },
+    {
+      "category": "ld203_item",
+      "ecosystems": [
+        "nvidia"
+      ],
+      "kind": "disclosure",
+      "population": 1,
+      "sample": [
+        {
+          "audit": {
+            "status": "receipt_review_pending"
+          },
+          "document_sha256": "403cc255696465d95746204d90767ebefc729f0a0528393d74c7fa2a86beba16",
+          "draw": "bc2b79bfc81c04789fc6c8d60458cd513564ea75ecc434f5b3cfaf6ae3b564a1",
+          "filing_id": "00b99182-92df-40e2-a195-e5e7e9a8c341",
+          "id": "00b99182-92df-40e2-a195-e5e7e9a8c341/item/1",
+          "retrieved_at": "2026-12-11T03:44:19.000000Z",
+          "source": "lda-ld203",
+          "source_url": "https://lda.gov/api/v1/contributions/00b99182-92df-40e2-a195-e5e7e9a8c341/",
           "verification": "reported"
         }
       ],

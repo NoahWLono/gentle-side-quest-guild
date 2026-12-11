@@ -1,0 +1,43 @@
+# Supplemental employee filing audit, edition 2
+
+RatCheck completed four additional FEC electronic filings on December 11, 2026, locating **seven frozen Anthropic employee rows and 67 matched replay rows**. This edition prioritizes original frozen pointers and closes both partial scans from edition 1. The two employee tables overlap and have separate denominators. No new campaign transactions are added to the financial ledger. [Edition 2 evidence batches](edition-02.ndjson) · [Earlier edition and methods](README.md)
+
+| Measure | Through supplement 1 | Added here | Through supplement 2 |
+| --- | ---: | ---: | ---: |
+| Whole original filings read and hashed | 1,029 | 4 | 1,033 of 1,138 |
+| Frozen rows located on Schedule A or Form 6 | 1,255 | 7 | 1,262 of 1,317 |
+| Frozen rows matching date, amount and filing committee | 1,231 | 2 | 1,233 |
+| Matched replay rows located on Schedule A or Form 6 | 2,447 | 67 | 2,514 of 4,548 |
+| Replay rows matching date, amount and filing committee | 2,427 | 15 | 2,442 |
+
+**Two frozen lines were direct matches.** Rows 883 and 884 identify the same dated amounts, filing committee, employer string and transaction IDs as the original Schedule A. Their physical lines are 380607 and 123940 in report 2026660. [Original FEC filing](https://docquery.fec.gov/dcdev/posted/2026660.fec)
+
+**Five frozen rows concern conduit activity.** For row 49, WinRed's receipt names the committee that the baseline credited. For rows 1283, 1286, 1316 and 1317, ActBlue's receipts name the corresponding committees. All five match the baseline transaction date and signed amount. The filing committee is the conduit in each case, so these rows stay in the review column of the three-field comparison. Rows 1283 and 1286 retain the upstream conduit-conflict designation. Identifying a committee on the conduit receipt does not establish final delivery or resolve that conflict. The separate field comparison retains only committee IDs, booleans, source references and verification metadata. [Five source-line checks](conduits-02.json) · [WinRed filing](https://docquery.fec.gov/dcdev/posted/2038450.fec) · [ActBlue filing](https://docquery.fec.gov/dcdev/posted/2038132.fec)
+
+| FEC filing | Whole source bytes | Frozen rows located | Replay rows located |
+| --- | ---: | ---: | ---: |
+| 1751875 | 15,325,384 | 0 | 2 |
+| 2026660 | 96,878,152 | 2 | 13 |
+| 2038450 | 613,827,579 | 1 | 7 |
+| 2038132 | 1,902,701,172 | 4 | 45 |
+
+The four complete documents total **2,628,732,287 bytes**, including previously checked portions of 1751875 and 2026660. Independent whole-body hashlib reads for both resumed filings reproduced their full digests. The edition includes 312 new range-check batches. The final `whole_report` observation for each filing contains its full digest and per-row dispositions. Large documents remained outside Git. The original first audit, the first supplemental evidence file, and the historical personal-receipt sample retain their original contents.
+
+Of the 123 initially oversized reports, 105 remain uncompleted. Forty frozen employee rows reference those files and 15 lack a resolved electronic pointer. Gross conduit receipts and final campaign cash flows still require separate reconciliation. These selected records do not estimate an overall employee attribution error rate.
+
+## Reproduce
+
+The offline entry point imports both reviewed editions at their original observation times. Weekly collection starts from the resulting checkpoints. An offline release restore without `--apply-reviewed` retains the evidence set at the release's original cutoff.
+
+```sh
+python -m audit.fec.followup.run --db /tmp/ratcheck-supplement.sqlite --budget-mib 0
+python -m ratcheck.ledger --db /tmp/ratcheck-supplement.sqlite release /tmp/ratcheck-supplement-release
+python -m unittest discover -s tests -p test_fec_large_audit.py
+```
+
+To independently repeat the five conduit field comparisons against FEC, use the command below. The tool checks the strong ETag and previously published SHA-256 for each source byte range before reading the selected line. It writes no private source fields.
+
+```sh
+python -m audit.fec.followup.conduits --out /tmp/ratcheck-conduits-02.json
+cmp /tmp/ratcheck-conduits-02.json audit/fec/followup/conduits-02.json
+```

@@ -1,0 +1,9 @@
+# Changes
+
+## 2026-12-11
+
+The fourth edition adds four fully audited FEC filings and 312 range checks, plus seven LD-203 headers and four separately verified contribution lines. The graph now distinguishes activities on quarterly LD-2 reports from prospective or current issues on LD-1 registrations. The SEC audit documents where RatCheck searched for Anthropic’s Form D identity. The public December research proposal has a verified pre-observation timestamp. [FEC supplement](audit/fec/followup/EDITION-02.md) · [LD-203 filings](research/ld203/README.md) · [SEC search](audit/sec-issuer/README.md) · [Protocol publication](research/protocols/RC-2027-01/README.md)
+
+The third public edition adds 53 recipient-side FEC filing observations across 47 congressional profiles and the PAC's registration. The [filing comparison](audit/pac_checks/CROSSVIEW.md) identifies possible counterparts, competing claims and an unmatched stop payment. Each member profile links the two disclosures separately. The [blinded evaluation packet](audit/social/evaluation/README.md) supplies 29 real excerpts for independent annotation. Human accuracy estimates are pending.
+
+Preserved and audited Kevin Bass's original study. Added independent recounts, primary filing checks, evidence revisions, disclosure sampling, congressional profiles, grant and lobbying ingestion, blinded classification, graph queries, a reviewed-panel analysis workflow and a downloadable static dashboard. The initial coverage and unresolved audits are documented in the replication report. [Replication report](AUDIT.md)

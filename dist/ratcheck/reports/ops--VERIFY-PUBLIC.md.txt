@@ -1,0 +1,15 @@
+# Verify a public RatCheck edition
+
+Run from a trusted checkout of the RatCheck source with Python 3.11 or later. Choose an empty or new output directory. To check the currently advertised GitHub Pages edition anonymously, use this command.
+
+```sh
+python -m ops.verify_public \
+  https://noahwlono.github.io/gentle-side-quest-guild/ratcheck/current.json \
+  --out /tmp/ratcheck-public-verification
+```
+
+For a particular edition, supply its full Pages URL ending in `/editions/<catalog-sha256>/`. Alternatively pass a saved pointer with `--pointer-file current.json`. With an independently archived hash, add `--expected-catalog-sha256 <digest>` to pin a pointer before any edition artifacts are accepted.
+
+The verifier checks the catalog digest, downloads and hashes all eight listed artifacts, checks the release checksum list, requests each report URL and verifies the ZIP's internal member checksums and ledger manifest. It also compares the extracted ledger with the separately served ledger files. Successful runs retain the catalog, artifacts and a machine-readable `verification.json` with the report URLs and hashes. Report URLs without content hashes receive an HTTP availability check only. A hash copied from the same publisher establishes consistency with that edition. Independent archives provide an external reference for detecting a changed publication.
+
+Only the configured RatCheck GitHub Pages site and validated relative artifact paths are read. The downloaded source bundle remains opaque. This verifier supports the current release format. It fails if a new format introduces unfamiliar download paths or omits a required file.

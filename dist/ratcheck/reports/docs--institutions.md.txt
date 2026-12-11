@@ -26,6 +26,8 @@ The SEC adapter verifies CIK 1045810, the issuer name and ticker in EDGAR's issu
 
 The SEC issuer-name discovery page returned 37 candidate entries during the December check. It supplied no exact Anthropic PBC match. Investment vehicles containing “Anthropic” require a separate, verified identity. The source health ledger leaves Anthropic Form D coverage unresolved. [SEC issuer-name query](https://www.sec.gov/cgi-bin/browse-edgar?company=anthropic&owner=exclude&action=getcompany&output=atom&count=100)
 
+Two independent SEC searches spanning January 2020 through the available December 2026 index found no exact corporate issuer match for Anthropic, PBC. The structured tables include primary and other issuers; the final quarter has only a partial master index. Amazon’s 2025 10-K corroborates the operating company’s legal name. A separate Form D identifies ANTHROPIC SPV as a pooled investment fund. RatCheck leaves the operating company’s CIK unresolved. [Search audit and scope](../audit/sec-issuer/README.md) · [Source hashes](../audit/sec-issuer/receipt.json)
+
 ## Run and verify
 
 ```sh
@@ -35,3 +37,13 @@ python -m ratcheck.institution_registry --section registry --batch-dir var/regis
 ```
 
 The monthly run rechecks institutional pages, the issuer-name search and Nvidia's recent and archived index segments. A previously checked SEC accession can be reused. The annual refresh option retrieves it again. Set `SEC_USER_AGENT` to the project's identifying user agent and public contact when available. The collector uses bounded requests and stops contacting a host after authentication or rate-limit responses. Replaying the [seed batches](../research/registry) requires no network.
+
+## Following a lobbying disclosure
+
+The relationship explorer shows the client and registrant as filed. An LD-1 registration lists “current and anticipated” lobbying issues in item 12. An LD-2 quarterly report identifies activities during the reporting period. Select a filing to read its issue entries. Filing-level income and expenses stay on the LD-2 record. Repeated or amended filings can describe the same activity. [Original LD-1](https://lda.gov/filings/public/filing/824de74a-8545-4798-83dc-ff84b4621082/print/) · [Official filing type codes](https://lda.gov/api/v1/constants/filing/filingtypes/)
+
+In its third-quarter 2023 LD-2, Tower 19 named “Aquia Group on behalf of Anthropic, PBC” as its client. The first activity entry describes artificial intelligence generally and increased funding for NIST. The command below follows the identifier for that as-filed client to the activity through Tower 19’s filing. Both edges describe the same report for July 1 through September 30. The form gives no exact date for the activity. [Original LD-2, items 1, 7, 8 and 16](https://lda.gov/filings/public/filing/005a6c86-a73c-4b92-9b5a-1d4591ea4960/print/)
+
+```sh
+python -m ratcheck.graph release --include-reported paths lda-client:54583 lda-activity:005a6c86-a73c-4b92-9b5a-1d4591ea4960:1
+```

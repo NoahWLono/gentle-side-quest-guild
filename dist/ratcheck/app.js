@@ -729,7 +729,17 @@ function evidence(params, isGraph = false) {
   s.addEventListener("change", () => {
     location.hash = route(
       isGraph ? "graph" : "evidence",
-      s.value ? { scope: s.value } : {},
+      isGraph
+        ? Object.fromEntries(
+            Object.entries({
+              scope: s.value,
+              year: params.get("year"),
+              verification: params.get("verification"),
+            }).filter(([, v]) => v),
+          )
+        : s.value
+          ? { scope: s.value }
+          : {},
     );
   });
   const rows = data.ledger.filter(
@@ -851,13 +861,312 @@ function institutions(params) {
   update();
   main.append(join(node("div", null, "fields"), fieldEco, fieldQ), results);
 }
+function lobbyingForms(selected, scope) {
+  const nav = node("nav", null, "tabs");
+  nav.setAttribute("aria-label", "Lobbying form series");
+  for (const [type, title] of [
+    ["quarterly", "Registrations and quarterly reports"],
+    ["ld203", "LD-203 contribution disclosures"],
+  ]) {
+    const a = link(
+      title,
+      route("lobbying", {
+        ...(scope ? { scope } : {}),
+        ...(type === "ld203" ? { forms: type } : {}),
+      }),
+    );
+    if (type === selected) a.setAttribute("aria-current", "page");
+    nav.append(a);
+  }
+  return nav;
+}
+
+function ld203Context(payload) {
+  const box = node("div", null, "refs");
+  const scope = (payload.research_context || [])
+    .map((id) => scopes[id]?.[0] || id)
+    .join(", ");
+  box.append(node("span", scope || "Scope unresolved"));
+  for (const context of payload.ld2_context || []) {
+    box.append(
+      citation(
+        context.source_url,
+        [context.year, human(context.period), context.client].join(" · "),
+      ),
+    );
+  }
+  if (typeof payload.lobbyist_named_on_quarterly_report === "boolean") {
+    box.append(
+      node(
+        "span",
+        payload.lobbyist_named_on_quarterly_report
+          ? "Lobbyist listed on the quarterly report"
+          : "Lobbyist absent from the quarterly report’s roster",
+      ),
+    );
+  }
+  if (payload.registration_receipt?.source_url) {
+    box.append(
+      citation(
+        payload.registration_receipt.source_url,
+        payload.lobbyist_named_on_registration
+          ? "Lobbyist listed on registration"
+          : "Registration filing",
+      ),
+    );
+  }
+  for (const item of payload.institutional_context || []) {
+    box.append(
+      citation(
+        item.source_url,
+        item.filer +
+          " and " +
+          item.entity +
+          " · " +
+          item.relationship_as_filed +
+          " · " +
+          item.start +
+          " – " +
+          item.end,
+      ),
+    );
+  }
+  return box;
+}
+
+function ld203(scope, params) {
+  main.append(evidenceTabs("lobbying", scope), lobbyingForms("ld203", scope));
+  const rows = data.ledger.filter(
+    (r) =>
+      r.kind === "disclosure" &&
+      r.source === "lda-ld203" &&
+      ["ld203_item", "ld203_filing"].includes(r.payload.category),
+  );
+  const parents = new Map(
+    rows
+      .filter((r) => r.payload.category === "ld203_filing")
+      .map((r) => [r.filing_id, r]),
+  );
+  const children = rows.filter((r) => r.payload.category === "ld203_item");
+  const [context, fieldContext] = select(
+    "Research context",
+    [
+      ["", "All contexts"],
+      ...Object.entries(scopes).map(([id, v]) => [id, v[0]]),
+    ],
+    scope,
+  );
+  const [role, fieldRole] = select(
+    "Filer type",
+    [
+      ["", "All filers"],
+      ["organization", "Organization"],
+      ["lobbyist", "Individual lobbyist"],
+    ],
+    params.get("filer") || "",
+  );
+  const [q, fieldQ] = searchable(
+    "Search filings and items",
+    "Registrant, contributor, payee, honoree or filing ID",
+    params.get("q") || "",
+  );
+  const reportsBox = node("div"),
+    itemsBox = node("div");
+  function itemsTable(items) {
+    return panel(
+      items,
+      (r) => {
+        const p = r.payload;
+        const self = p.contributor_as_filed === "SELF";
+        const role = self
+          ? p.filer_type === "lobbyist"
+            ? "Lobbyist personal · SELF"
+            : "Registrant organization · SELF"
+          : "Named contributor as filed";
+        const payer = join(
+          node("div", null, "refs"),
+          node("strong", p.payer || "Payer undisclosed"),
+          node("span", role),
+          node("span", "Registrant · " + p.registrant),
+        );
+        if (!self && p.contributor_as_filed)
+          payer.append(
+            node("span", "Contributor entry · " + p.contributor_as_filed),
+          );
+        const payee = join(
+          node("div", null, "refs"),
+          node("strong", p.recipient || "Payee undisclosed"),
+        );
+        if (p.honoree_as_filed)
+          payee.append(node("span", "Honoree · " + p.honoree_as_filed));
+        const item = join(
+          node("div", null, "refs"),
+          link(
+            (p.purpose || p.contribution_type || "Unspecified type") +
+              " · item " +
+              p.source_ordinal,
+            recLink(r),
+          ),
+          node(
+            "span",
+            "Transaction · " + (p.transaction_date || "Date undisclosed"),
+          ),
+          node(
+            "span",
+            "Disclosed · " + (p.disclosure_date || "Date undisclosed"),
+          ),
+        );
+        const evidence = join(
+          node("div", null, "refs"),
+          citation(p.source_document, "Printed LD-203"),
+          citation(r.source_url, "Source receipt"),
+          node("span", "Verification · " + human(r.verification)),
+          node(
+            "span",
+            p.printed_item_corroborated === true
+              ? "Printed name, payee, date and amount agree"
+              : p.printed_item_corroborated === false
+                ? "Printed fields disputed"
+                : "Print comparison incomplete",
+          ),
+        );
+        return [item, payer, payee, money(p), ld203Context(p), evidence];
+      },
+      [
+        "As-filed item and dates",
+        "Contributor",
+        "Payee and honoree",
+        "Reported amount",
+        "Dated context",
+        "Evidence",
+      ],
+      "selected filing items",
+    );
+  }
+  function reportsTable(reports) {
+    return panel(
+      reports,
+      (r) => {
+        const p = r.payload;
+        const checked = children.filter(
+          (item) => item.filing_id === r.filing_id,
+        ).length;
+        const identity = join(
+          node("div", null, "refs"),
+          node("strong", p.registrant),
+          node(
+            "span",
+            p.filer_type === "lobbyist"
+              ? "Registrant of individual lobbyist"
+              : p.attribution === "organization filing"
+                ? "Registrant’s organization filing"
+                : "Independent registrant’s filing",
+          ),
+        );
+        const activity = join(
+          node("div", null, "refs"),
+          node("span", "Filed items · " + (p.filed_item_count ?? "Unknown")),
+          node("span", "Indexed items · " + checked),
+        );
+        if (p.no_contributions_as_reported === true)
+          activity.append(
+            node("span", "Filer declared no contributions for this period"),
+          );
+        const report = join(
+          node("div", null, "refs"),
+          link(p.filing_type || "LD-203 filing", recLink(r)),
+          node("span", p.year + " · " + human(p.period)),
+          node(
+            "span",
+            "Disclosed · " + (p.disclosure_date || "Date undisclosed"),
+          ),
+        );
+        if (p.is_amendment) report.append(node("span", "Amended filing"));
+        const sources = join(
+          node("div", null, "refs"),
+          citation(p.source_document, "Printed LD-203"),
+          citation(r.source_url, "Source receipt"),
+        );
+        return [report, identity, activity, ld203Context(p), sources];
+      },
+      [
+        "Semiannual report",
+        "Registrant and filer type",
+        "Declared and indexed items",
+        "Dated context",
+        "Evidence",
+      ],
+      "filings",
+    );
+  }
+  function update() {
+    const query = q.value.trim().toLowerCase();
+    const eligible = (r) =>
+      (!context.value ||
+        (r.payload.research_context || []).includes(context.value)) &&
+      (!role.value || r.payload.filer_type === role.value);
+    const matches = (r) =>
+      JSON.stringify([r.filing_id, r.payload]).toLowerCase().includes(query);
+    const items = children
+      .filter((r) => eligible(r) && matches(r))
+      .sort((a, b) =>
+        (b.payload.transaction_date || "").localeCompare(
+          a.payload.transaction_date || "",
+        ),
+      );
+    const selectedParents = new Set(items.map((r) => r.filing_id));
+    const reports = [...parents.values()]
+      .filter(
+        (r) => eligible(r) && (matches(r) || selectedParents.has(r.filing_id)),
+      )
+      .sort((a, b) =>
+        (b.payload.disclosure_date || "").localeCompare(
+          a.payload.disclosure_date || "",
+        ),
+      );
+    itemsBox.replaceChildren(itemsTable(items));
+    reportsBox.replaceChildren(reportsTable(reports));
+  }
+  context.addEventListener("change", () => {
+    location.hash = route("lobbying", {
+      forms: "ld203",
+      ...(role.value ? { filer: role.value } : {}),
+      ...(q.value ? { q: q.value } : {}),
+      ...(context.value ? { scope: context.value } : {}),
+    });
+  });
+  role.addEventListener("change", update);
+  q.addEventListener("input", update);
+  update();
+  main.append(
+    join(node("div", null, "fields"), fieldContext, fieldRole, fieldQ),
+    p(
+      "SELF identifies the filer’s own contribution. A dated client relationship establishes research context. These filing items carry no allocation to a client and are excluded from campaign totals.",
+      "note",
+    ),
+    join(section("Selected contribution items"), itemsBox),
+    join(section("Semiannual filings"), reportsBox),
+  );
+}
+
 function lobbying(params) {
   const scope = params.get("scope") || "";
+  if (params.get("forms") === "ld203") {
+    heading(
+      "LD-203 contribution disclosures",
+      "Inspect semiannual reports from registrants and lobbyists, their selected contribution items and the underlying filings.",
+    );
+    ld203(scope, params);
+    return;
+  }
   heading(
     "Lobbying disclosures",
     "Registrant income and client expenses appear as filed. Each row identifies its report, including registrations and amendments.",
   );
-  main.append(evidenceTabs("lobbying", scope));
+  main.append(
+    evidenceTabs("lobbying", scope),
+    lobbyingForms("quarterly", scope),
+  );
   const [s, sel] = select(
     "Ecosystem",
     [
@@ -930,54 +1239,152 @@ function lobbying(params) {
     ),
   );
 }
-function graph(records, sel, params, scope) {
-  const statuses =
-    params.get("verification") === "verified"
-      ? ["verified"]
-      : ["verified", "reported"];
-  const graphRecords = records.map((r) => {
-    const a = r.payload;
-    if (r.kind !== "disclosure" || a.category !== "lobbying_filing") return r;
-    return {
-      ...r,
-      kind: "relationship",
-      payload: {
-        ...a,
-        category: "listed registrant",
-        payer: a.client,
-        recipient: a.registrant,
-        payer_id: a.client_id ? "lda-client:" + a.client_id : null,
-        recipient_id: a.registrant_id
-          ? "lda-registrant:" + a.registrant_id
-          : null,
-      },
-    };
-  });
-  const edges = graphRecords.filter(
-    (r) =>
-      ["financial", "relationship"].includes(r.kind) &&
-      statuses.includes(r.verification) &&
-      r.payload.payer &&
-      r.payload.recipient,
+function graphKey(endpoint) {
+  if (!endpoint || typeof endpoint.name !== "string") return null;
+  return (
+    (typeof endpoint.entity_id === "string" && endpoint.entity_id) ||
+    (Array.isArray(endpoint.local_key)
+      ? JSON.stringify(endpoint.local_key)
+      : null)
   );
-  const identity = (r, side) =>
-    r.payload[side + "_id"] ||
-    (r.payload[side + "_committee_id"]
-      ? "fec:" + r.payload[side + "_committee_id"]
-      : JSON.stringify([r.source, r.id, side]));
-  const nodes = new Map();
-  for (const r of edges)
-    for (const side of ["payer", "recipient"])
-      nodes.set(identity(r, side), r.payload[side]);
-  const sorted = [...nodes.entries()].sort((a, b) => a[1].localeCompare(b[1]));
-  const focus = nodes.has(params.get("node"))
-    ? params.get("node")
-    : edges[0]
-      ? identity(edges[0], "payer")
-      : undefined;
+}
+
+function legacyEdges(records) {
+  // Older releases have no canonical entity projection. Retain their filing
+  // observations, with endpoints isolated to the source record.
+  return records.flatMap((record) => {
+    const p = record.payload;
+    const lobbying =
+      record.kind === "disclosure" && p.category === "lobbying_filing";
+    if (!lobbying && !["financial", "relationship"].includes(record.kind))
+      return [];
+    const from = lobbying ? p.client : p.payer,
+      to = lobbying ? p.registrant : p.recipient;
+    if (!from || !to) return [];
+    return [
+      {
+        ...p,
+        source: record.source,
+        id: record.id,
+        kind: record.kind,
+        verification: record.verification,
+        category: lobbying ? "listed registrant" : p.category,
+        from: { name: from, local_key: [record.source, record.id, "payer"] },
+        to: { name: to, local_key: [record.source, record.id, "recipient"] },
+      },
+    ];
+  });
+}
+
+function graphPeriod(edge) {
+  const day = (value) =>
+    typeof value === "string" && /^\d{4}-\d{2}-\d{2}$/.test(value)
+      ? value
+      : null;
+  const transaction = day(edge.transaction_date),
+    disclosure = day(edge.disclosure_date);
+  let start, end, label;
+  if (transaction) {
+    start = end = transaction;
+    label = transaction;
+  } else if (day(edge.fiscal_period_start) || day(edge.fiscal_period_end)) {
+    start = day(edge.fiscal_period_start);
+    end = day(edge.fiscal_period_end);
+    label =
+      start && end
+        ? "Reporting period " + start + " – " + end
+        : start
+          ? "Period starts " + start
+          : "Period ends " + end;
+  } else if (day(edge.start_date) || day(edge.end_date)) {
+    start = day(edge.start_date);
+    end = day(edge.end_date);
+    label =
+      start && end
+        ? start + " – " + end
+        : start
+          ? "Starts " + start
+          : "Ends " + end;
+  } else if (disclosure) {
+    start = end = disclosure;
+    label = "Disclosed " + disclosure;
+  } else {
+    return { label: "Date undisclosed", sort: "", first: null, last: null };
+  }
+  return {
+    label,
+    sort: end || start,
+    first: Number((start || end).slice(0, 4)),
+    last: Number((end || start).slice(0, 4)),
+  };
+}
+
+function graph(records, sel, params, scope) {
+  const recordKey = (r) => JSON.stringify([r.source, r.id]);
+  const sourceRecords = new Map(records.map((r) => [recordKey(r), r]));
+  const canonical = Array.isArray(data.graph_edges);
+  const projected = canonical ? data.graph_edges : legacyEdges(records);
+  const verified = params.get("verification") === "verified";
+  const year = params.get("year") || "";
+  const filing = params.get("filing") || "";
+  const all = [];
+  const years = new Set();
+  for (const edge of projected) {
+    const key = recordKey(edge);
+    const record = sourceRecords.get(key);
+    if (
+      !record ||
+      record.withdrawn ||
+      !["reported", "verified"].includes(edge.verification) ||
+      (verified && edge.verification !== "verified") ||
+      !graphKey(edge.from) ||
+      !graphKey(edge.to)
+    )
+      continue;
+    const period = graphPeriod(edge);
+    if (period.first !== null)
+      for (let y = period.first; y <= period.last; y++) years.add(y);
+    all.push({ edge, key, record, period });
+  }
+  const visible = all.filter(
+    (r) =>
+      (!filing || r.key === filing) &&
+      (!year ||
+        (year === "undated"
+          ? r.period.first === null
+          : r.period.first !== null &&
+            Number(year) >= r.period.first &&
+            Number(year) <= r.period.last)),
+  );
+  const nodes = new Map(),
+    nameCounts = new Map();
+  for (const { edge, record } of visible) {
+    for (const end of [edge.from, edge.to]) {
+      const id = graphKey(end);
+      if (!nodes.has(id)) {
+        nodes.set(id, {
+          name: end.name,
+          filing: record.filing_id || record.id,
+        });
+        nameCounts.set(end.name, (nameCounts.get(end.name) || 0) + 1);
+      }
+    }
+  }
+  const choices = [...nodes]
+    .map(([id, n]) => [
+      id,
+      nameCounts.get(n.name) > 1 ? n.name + " · " + n.filing : n.name,
+    ])
+    .sort((a, b) => a[1].localeCompare(b[1]));
+  const requested = params.get("node");
+  const missingNode = Boolean(requested) && !nodes.has(requested);
+  const focus = missingNode
+    ? null
+    : requested || (visible[0] ? graphKey(visible[0].edge.from) : null);
+  if (missingNode) choices.unshift(["", "Select another entity"]);
   const [selectNode, fieldNode] = select(
-    "Organization or party",
-    sorted,
+    "Entity, filing or activity",
+    choices,
     focus,
   );
   const [verify, fieldVerify] = select(
@@ -986,49 +1393,110 @@ function graph(records, sel, params, scope) {
       ["reported", "Reported and verified"],
       ["verified", "Verified only"],
     ],
-    statuses.length === 1 ? "verified" : "reported",
+    verified ? "verified" : "reported",
   );
-  const nodeRoute = (n) =>
-    route("graph", {
-      ...(scope ? { scope } : {}),
+  const yearChoices = [
+    ["", "All years"],
+    ...[...years].sort((a, b) => b - a).map((y) => [String(y), String(y)]),
+    ["undated", "Date undisclosed"],
+  ];
+  if (/^\d{4}$/.test(year) && !years.has(Number(year)))
+    yearChoices.push([year, year]);
+  const [selectYear, fieldYear] = select("Reported year", yearChoices, year);
+  function view(change) {
+    const values = {
+      scope,
+      year,
       verification: verify.value,
-      ...(n ? { node: n } : {}),
-    });
+      filing,
+      node: focus,
+      ...change,
+    };
+    return route(
+      "graph",
+      Object.fromEntries(Object.entries(values).filter(([, value]) => value)),
+    );
+  }
   selectNode.addEventListener("change", () => {
-    location.hash = nodeRoute(selectNode.value);
+    location.hash = view({ node: selectNode.value });
   });
   verify.addEventListener("change", () => {
-    location.hash = nodeRoute(focus);
+    location.hash = view({ node: null, filing: null });
+  });
+  selectYear.addEventListener("change", () => {
+    location.hash = view({ year: selectYear.value, node: null, filing: null });
   });
   main.append(
-    join(node("div", null, "fields"), sel, fieldVerify, fieldNode),
+    join(node("div", null, "fields"), sel, fieldVerify, fieldYear, fieldNode),
+  );
+  if (!canonical)
+    main.append(
+      p(
+        "This older edition shows filing-local observations. Each endpoint can be inspected within its own record.",
+        "note",
+      ),
+    );
+  main.append(
     p(
-      "Each arrow represents one disclosed relationship. Only mapped identifiers connect separate records. Open the filing for the purpose and any restrictions.",
+      "Reported year uses the transaction date, documented period or disclosure date. A period can span several years. Select an edge to inspect its source.",
       "note",
     ),
   );
+  if (filing) {
+    const pld = sourceRecords.get(filing)?.payload;
+    const label = pld
+      ? "Lobbying filing · " + pld.client + " · " + pld.registrant
+      : "Selected filing";
+    main.append(
+      join(
+        p(label + " · ", "note"),
+        link("Show all filings", view({ filing: null, node: focus })),
+      ),
+    );
+  }
   if (!focus) {
-    main.append(p("No documented edges in this selection.", "empty"));
+    main.append(
+      p(
+        missingNode
+          ? "This entity is unavailable in the selected edition or filters."
+          : "No documented edges in this selection.",
+        "empty",
+      ),
+    );
     return;
   }
-  const incident = edges
+  const incident = visible
     .filter(
-      (r) =>
-        identity(r, "payer") === focus || identity(r, "recipient") === focus,
+      ({ edge }) =>
+        graphKey(edge.from) === focus || graphKey(edge.to) === focus,
     )
-    .sort((a, b) => when(b).localeCompare(when(a)));
+    .sort(
+      (a, b) =>
+        b.period.sort.localeCompare(a.period.sort) ||
+        String(a.edge.edge_id || "").localeCompare(
+          String(b.edge.edge_id || ""),
+        ),
+    );
+  function endpointLink(end, item) {
+    const withinFiling =
+      item.record.payload.category === "lobbying_filing" ? item.key : null;
+    return link(
+      end.name,
+      view({ node: graphKey(end), filing: withinFiling }),
+      "graphnode",
+    );
+  }
   const diagram = node("div", null, "network");
-  const focusNode = node("strong", nodes.get(focus), "focusnode");
-  diagram.append(focusNode);
+  diagram.append(node("strong", nodes.get(focus).name, "focusnode"));
   const branches = node("div", null, "branches");
-  for (const r of incident.slice(0, 6)) {
-    const receiving = identity(r, "recipient") === focus;
-    const other = receiving ? "payer" : "recipient";
+  for (const item of incident.slice(0, 6)) {
+    const { edge } = item,
+      receiving = graphKey(edge.to) === focus;
     branches.append(
       join(
         node("div", null, "branch"),
-        link(receiving ? "← from" : "→ to", recLink(r), "direction"),
-        link(r.payload[other], nodeRoute(identity(r, other)), "graphnode"),
+        link(receiving ? "← from" : "→ to", recLink(edge), "direction"),
+        endpointLink(receiving ? edge.from : edge.to, item),
       ),
     );
   }
@@ -1036,20 +1504,60 @@ function graph(records, sel, params, scope) {
   main.append(
     panel(
       incident,
-      (r) => [
-        link(r.payload.payer, nodeRoute(identity(r, "payer")), "graphnode"),
-        link("→ " + human(r.payload.category) + " →", recLink(r), "graphedge"),
-        link(
-          r.payload.recipient,
-          nodeRoute(identity(r, "recipient")),
-          "graphnode",
-        ),
-        [when(r) || r.payload.fiscal_period_end, r.payload.end_date]
-          .filter(Boolean)
-          .join(" – ") || "Unknown",
-        r.verification,
+      (item) => {
+        const { edge, record, period } = item;
+        const detail = join(
+          node("div", null, "refs"),
+          link(human(edge.category), recLink(edge), "graphedge"),
+        );
+        if (record.payload.category === "lobbying_filing") {
+          detail.append(
+            node(
+              "span",
+              "Client as filed · " +
+                (edge.client_as_filed || record.payload.client),
+            ),
+            node(
+              "span",
+              "Filing type · " +
+                (record.payload.filing_type ||
+                  record.payload.filing_type_code ||
+                  "Unknown"),
+            ),
+            citation(
+              record.payload.source_document || record.source_url,
+              "Original filing",
+            ),
+          );
+          const role = edge.client_role || record.payload.client_role;
+          if (role) detail.append(node("span", "Client role · " + human(role)));
+        } else if (edge.kind === "financial") {
+          detail.append(node("span", "Filed amount · " + money(edge)));
+        }
+        if (edge.purpose && !edge.to.name.includes(edge.purpose)) {
+          detail.append(
+            join(
+              node("details"),
+              node("summary", "Documented purpose"),
+              p(edge.purpose),
+            ),
+          );
+        }
+        return [
+          endpointLink(edge.from, item),
+          detail,
+          endpointLink(edge.to, item),
+          period.label,
+          edge.verification,
+        ];
+      },
+      [
+        "From",
+        "Documented edge",
+        "To",
+        "Date or reporting period",
+        "Verification",
       ],
-      ["From", "Documented edge", "To", "Date or period end", "Verification"],
       "documented edges",
     ),
   );

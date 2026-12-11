@@ -1,0 +1,32 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; base-uri 'none'">
+<title>Campaign and PAC filing comparison · RatCheck</title><link rel="stylesheet" href="../style.css">
+<body><header><div class="wrap topline"><a class="wordmark" href="../index.html">RatCheck</a></div></header>
+<main class="wrap report"><a class="back" href="../index.html#research">← Research library</a>
+<article><h1>Comparing the campaign and PAC sides of a contribution</h1>
+<p>Of the 53 verified campaign-side AnthroPAC receipts, <strong>7 have one PAC disbursement with the same committees, signed amount and date</strong>. Another <strong>37</strong> have one disbursement with the same committees and amount, dated 1 to 42 days earlier. <strong>Eight</strong> campaign entries have competing matches. <strong>One</strong> is a negative receipt with no equal signed PAC disbursement in the snapshot. These are comparisons between two filers&#x27; records. Keep each pair as one comparison when inspecting financial activity. <a href="audit--pac_checks--crossview.json">All candidate pairs, filing lines and checksums</a></p>
+<div class="tablewrap"><table>
+<tr><th>Campaign-side disposition</th><th>Campaign lines</th><th>PAC lines in those groups</th></tr>
+<tr><td>Unique identified counterpart, same date</td><td>7</td><td>7</td></tr>
+<tr><td>Unique candidate counterpart, different dates</td><td>37</td><td>37</td></tr>
+<tr><td>Two receipts compete for one disbursement</td><td>8</td><td>4</td></tr>
+<tr><td>No equal signed PAC line</td><td>1</td><td>0</td></tr>
+</table></div>
+<p>The candidate rule uses the PAC ID C00946111, the <strong>recipient committee ID</strong>, currency and equal signed cents. It considers every date in the two snapshots. Each day&#x27;s difference is campaign receipt date minus PAC disbursement date. A unique candidate has no competitor within these files. The two filers&#x27; internal transaction IDs have different namespaces. Even identical dates and amounts do not establish a shared check number. For competing entries, every candidate pairing is retained without ranking. [Analysis code](crossview.py)</p>
+<p><strong>Ambiguities requiring source interpretation</strong></p>
+<div class="tablewrap"><table>
+<tr><th>Campaign committee</th><th>Filed evidence</th></tr>
+<tr><td>C00822767</td><td>Two $1,000 campaign lines dated June 30 have distinct transaction IDs, SA11C.389187 and SA11C.389188, and the same reported election designation. The PAC reports one $1,000 disbursement on June 29. <a href="https://docquery.fec.gov/dcdev/posted/1995497.fec">Campaign filing, lines 18914–18915</a> · <a href="https://docquery.fec.gov/dcdev/posted/1999114.fec">PAC filing</a></td></tr>
+<tr><td>C00257642</td><td>Two July 13 campaign receipts of $3,500 have different election designations, P2028 and G2028. Both compare to one $3,500 PAC disbursement on June 29. <a href="https://docquery.fec.gov/dcdev/posted/2024646.fec">Campaign filing, lines 5720–5721</a> · <a href="https://docquery.fec.gov/dcdev/posted/1999114.fec">PAC filing</a></td></tr>
+<tr><td>C00367862</td><td>The campaign reported $2,500 on June 23 and July 27. The one PAC line for this amount is July 7. Choosing the closer date would silently assign one receipt and discard the other. <a href="https://docquery.fec.gov/dcdev/posted/1997075.fec">June campaign filing</a> · <a href="https://docquery.fec.gov/dcdev/posted/2026949.fec">July campaign filing</a> · <a href="https://docquery.fec.gov/dcdev/posted/2007147.fec">PAC filing</a></td></tr>
+<tr><td>C00532465</td><td>A June 23 $1,500 receipt, July 9 −$1,500 entry explicitly marked “STOP PAYMENT,” and July 22 $1,500 receipt appear in campaign filings. The PAC-side candidate for either positive line is dated July 7. The negative line has no equal signed PAC-side entry. Its purpose supports a payment interruption. A shared check ID linking the full sequence is absent from these observations. <a href="https://docquery.fec.gov/dcdev/posted/1997215.fec">June campaign filing</a> · <a href="https://docquery.fec.gov/dcdev/posted/2026951.fec">July campaign filing, lines 576–577</a> · <a href="https://docquery.fec.gov/dcdev/posted/2007147.fec">PAC filing</a></td></tr>
+</table></div>
+<p><strong>Reading the disbursement side.</strong> Of 120 nonmemo Schedule B line 23 entries, 48 appear in a group with at least one eligible receipt. The other 72 include 47 lines to committees linked to authorized congressional campaigns, 24 lines with an identified recipient outside that linkage set, and one line lacking a recipient ID. Missing IDs stay unresolved. The campaign-side search covered positive and negative, nonmemo line 11C receipts at authorized House or Senate campaign committees in the 2026 linkage file. The broader PAC-side collection includes party and leadership committees, plus negative voids. An unpaired payment does not establish that the recipient failed to disclose it. <a href="audit--pac_checks--README.md.html">Campaign selection and coverage</a> · [Disbursement sample](../../research/fec/seed.json)</p>
+<p><strong>Filing versions and timing.</strong> Both files were retrieved December 11, 2026, at different times and under different selection rules. The PAC collector used the then-current F3X amendment chains. Each campaign entry was checked against the source filing identified by the OpenFEC search. An earlier or later deposit date, election designation, void, return or amendment can change which entries appear compatible. The report records source and transaction IDs, signed comparison amounts, dates, candidate IDs with their respective sources, original filing URLs, physical lines, retrieval timestamps and hashes. It does not create additional transactions or a new net total. <a href="audit--pac_checks--crossview.json">Frozen comparison and input hashes</a></p>
+<p>To reproduce the exact comparison from the repository root, run the following commands.</p>
+<pre>
+python -m audit.pac_checks.crossview --out /tmp/ratcheck-crossview.json
+cmp /tmp/ratcheck-crossview.json audit/pac_checks/crossview.json
+python -m unittest discover -s tests -p test_pac_crossview.py
+</pre></article><a href="audit--pac_checks--CROSSVIEW.md.txt">Download original text</a></main></body></html>

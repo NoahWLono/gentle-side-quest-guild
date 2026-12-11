@@ -1,0 +1,17 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; base-uri 'none'">
+<title>Organization registry · RatCheck</title><link rel="stylesheet" href="../style.css">
+<body><header><div class="wrap topline"><a class="wordmark" href="../index.html">RatCheck</a></div></header>
+<main class="wrap report"><a class="back" href="../index.html#research">← Research library</a>
+<article><h1>Research registry</h1>
+<p>The registry describes financial reporting identities and dated institutional relationships. Inclusion requires an official filing, an institutional disclosure or an explicitly unresolved research candidate. Historical names remain attached to the corresponding evidence period. Two entities with similar names or aligned views can remain distinct throughout the graph.</p>
+<div class="tablewrap"><table>
+<tr><th>Scope</th><th>Initial identities and inclusion rule</th></tr>
+<tr><td>Anthropic</td><td>Record the corporate client as filed, its documented PAC, and separately the personal receipts of people self-reporting an eligible employer. Record an executive, former employee or lobbyist affiliation only for the supported period and role.</td></tr>
+<tr><td>Effective Altruism and rationalist institutions</td><td>Good Ventures Foundation EIN 46-1008520 is a grant payer in the IRS data. CEA, Effective Ventures and other institutional recipients have separate as-filed identifiers. Preserve UK and US entities separately. A grantee can have many unrelated programs.</td></tr>
+<tr><td>Nvidia</td><td>The LD client name can be NVIDIA or NVIDIA CORPORATION. Record individual employees&#x27; contributions separately. Nvidia shares in a member disclosure are reported financial interests with ownership and value ranges. A share sale is a different event from a payment by Nvidia.</td></tr>
+</table></div>
+<p>The exact recipient strings in the [grant recipient registry](registry/grant-recipients.json) select filing lines for review. Each funding edge requires its own receipt. These strings alone cannot identify a donor&#x27;s beliefs or establish a funding path beyond a grant&#x27;s named recipient. The [policy taxonomy](taxonomy/topics.json) and [reviewed bill watchlist](taxonomy/bill-watch.json) define the policy collection boundaries.</p>
+<p>Good Ventures&#x27; fiscal 2025 return, for example, reports a grant to Effective Ventures Foundation with the purpose “SUPPORT THE CENTRE FOR THE GOVERNANCE OF AI.” The return establishes the named recipient, purpose and amount. A subsequent transfer requires a separate receipt. The IRS index for the filing points to monthly batch 05A, while the XML for object 202641359349102829 is in 05B. [Cited grant lines](research/institutions/irs-2026.json)</p>
+<p>Open Philanthropy publicly announced the Coefficient Giving name on November 18, 2025. Its published structure identifies distinct organizations for staffing, research and grant awards. The UK historical CEA name, the newer UK companies and the US recipient names have different legal histories. The dated registry also records the UK charity regulator&#x27;s account of FTX-related events. <a href="docs--institutions.md.html">Institutional sources and findings</a> · [Machine-readable registry](registry/institutions.json)</p></article><a href="REGISTRY.md.txt">Download original text</a></main></body></html>

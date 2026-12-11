@@ -1,4 +1,4 @@
-RatCheck source revision aec53184497e48425d4fc0194c2af66dfd156c42
+RatCheck source revision 2c439c6798e43fa9499e0bd389aef189a5d374c9
 Upstream baseline 21b28d83765dc225e925a9ecd3c5376c863866f4
 
 Download ratcheck-source.bundle. Fetch the upstream repository and apply this edition's commits:
