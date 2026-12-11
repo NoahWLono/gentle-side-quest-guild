@@ -1,14 +1,14 @@
 {
   "by_verification": {
-    "reported": 1804
+    "reported": 1858
   },
   "collection_sources_latest_status": {
     "blocked": 2,
-    "ok": 79,
+    "ok": 131,
     "partial": 8
   },
   "counts": {
-    "current_records": 1804,
+    "current_records": 1858,
     "financial_records": 728,
     "unknown_amount": 0,
     "unknown_disclosure_date": 608,
@@ -45,6 +45,56 @@
     "congress-f6c482b5512b381e": 1,
     "congress-ff58982cd9e455b8": 1,
     "fec": 120,
+    "fec-anthropac-registration": 1,
+    "fec-receipts-anthropac-2026-1995497": 2,
+    "fec-receipts-anthropac-2026-1997075": 1,
+    "fec-receipts-anthropac-2026-1997215": 1,
+    "fec-receipts-anthropac-2026-2003741": 1,
+    "fec-receipts-anthropac-2026-2004593": 1,
+    "fec-receipts-anthropac-2026-2010169": 1,
+    "fec-receipts-anthropac-2026-2010673": 1,
+    "fec-receipts-anthropac-2026-2023060": 1,
+    "fec-receipts-anthropac-2026-2023761": 1,
+    "fec-receipts-anthropac-2026-2023928": 1,
+    "fec-receipts-anthropac-2026-2023953": 1,
+    "fec-receipts-anthropac-2026-2023958": 1,
+    "fec-receipts-anthropac-2026-2023986": 1,
+    "fec-receipts-anthropac-2026-2024206": 1,
+    "fec-receipts-anthropac-2026-2024278": 1,
+    "fec-receipts-anthropac-2026-2024450": 1,
+    "fec-receipts-anthropac-2026-2024564": 1,
+    "fec-receipts-anthropac-2026-2024646": 2,
+    "fec-receipts-anthropac-2026-2024648": 1,
+    "fec-receipts-anthropac-2026-2024687": 1,
+    "fec-receipts-anthropac-2026-2024690": 1,
+    "fec-receipts-anthropac-2026-2024705": 2,
+    "fec-receipts-anthropac-2026-2024730": 1,
+    "fec-receipts-anthropac-2026-2024733": 1,
+    "fec-receipts-anthropac-2026-2024771": 1,
+    "fec-receipts-anthropac-2026-2024865": 1,
+    "fec-receipts-anthropac-2026-2024946": 1,
+    "fec-receipts-anthropac-2026-2024995": 1,
+    "fec-receipts-anthropac-2026-2025003": 1,
+    "fec-receipts-anthropac-2026-2025087": 1,
+    "fec-receipts-anthropac-2026-2025216": 1,
+    "fec-receipts-anthropac-2026-2025290": 1,
+    "fec-receipts-anthropac-2026-2025469": 1,
+    "fec-receipts-anthropac-2026-2025562": 1,
+    "fec-receipts-anthropac-2026-2025593": 1,
+    "fec-receipts-anthropac-2026-2025847": 1,
+    "fec-receipts-anthropac-2026-2026655": 1,
+    "fec-receipts-anthropac-2026-2026761": 1,
+    "fec-receipts-anthropac-2026-2026770": 1,
+    "fec-receipts-anthropac-2026-2026949": 1,
+    "fec-receipts-anthropac-2026-2026951": 2,
+    "fec-receipts-anthropac-2026-2027205": 1,
+    "fec-receipts-anthropac-2026-2027443": 1,
+    "fec-receipts-anthropac-2026-2027623": 1,
+    "fec-receipts-anthropac-2026-2027684": 1,
+    "fec-receipts-anthropac-2026-2027761": 1,
+    "fec-receipts-anthropac-2026-2027833": 1,
+    "fec-receipts-anthropac-2026-2051390": 1,
+    "fec-receipts-anthropac-2026-2060235": 1,
     "fec_employee_audit": 517,
     "fec_large_filing_audit_1561124": 3,
     "fec_large_filing_audit_1585746": 3,
@@ -93,14 +143,14 @@
     "sec-nvidia-0001045810-26-000021": 1,
     "sec-nvidia-0001045810-26-000036": 1
   },
-  "history_records": 1804,
+  "history_records": 1858,
   "interpretation": "Smallest SHA-256 draws per stratum under a public month seed. Byte matches, field comparisons and pending reviews have separate statuses. Coverage refers only to ingested records and checked sources.",
-  "manifest_sha256": "01c23f5267b617c5266c955ef67f1566573e162e507ad4491f00760eb70c673e",
+  "manifest_sha256": "9a6613fb36a2833ae71dbae3714100ee77b7f20806a2dae214cd3800ab782206",
   "method": "ratcheck-audit-v1",
   "period": "2026-12",
   "review_alerts": 0,
   "sample_results": {
-    "receipt_review_pending": 46
+    "receipt_review_pending": 49
   },
   "source_health": {
     "bluesky": {
@@ -329,6 +379,318 @@
       "checked_at": "2026-12-11T03:03:06.000000Z",
       "detail": "Checked 8 F3X reports for AnthroPAC Schedule B line 23. Recipient-reported refunds and employee contributions have separate coverage.",
       "latest_ok": "2026-12-11T03:03:06.000000Z",
+      "status": "ok"
+    },
+    "fec-anthropac-registration": {
+      "checked_at": "2026-12-11T03:27:27.648478Z",
+      "detail": "Verified original registration and connected organization against FEC Form 1.",
+      "latest_ok": "2026-12-11T03:27:27.648478Z",
+      "status": "ok"
+    },
+    "fec-ie-anthropac-2026": {
+      "checked_at": "2026-12-11T03:27:29.201022Z",
+      "detail": "FEC bulk IE census for C00946111, cycle 2026: 0 exact spender ID rows in 51966 filing-version rows. Superseded filings are retained in the source. SHA-256 d444b4a08b0c9e7097ab25e11132c8b37f7a48bdb2413eddb5e735f4d37cdcd0. https://www.fec.gov/files/bulk-downloads/2026/independent_expenditure_2026.csv",
+      "latest_ok": "2026-12-11T03:27:29.201022Z",
+      "status": "ok"
+    },
+    "fec-receipts-anthropac-2026": {
+      "checked_at": "2026-12-11T03:27:45.881905Z",
+      "detail": "74 Schedule A rows for contributor C00946111 in cycle 2026; 53 nonmemo line 11C rows for CCL-authorized congressional committees; 53 lines matched their primary filings. 0 unresolved. Exclude recipient-side evidence from disbursement totals. https://www.fec.gov/files/bulk-downloads/2026/ccl26.zip",
+      "latest_ok": "2026-12-11T03:27:45.881905Z",
+      "status": "ok"
+    },
+    "fec-receipts-anthropac-2026-1995497": {
+      "checked_at": "2026-12-11T03:27:30.331425Z",
+      "detail": "Matched 2 candidate-reported receipts to primary filing 1995497 and cycle CCL.",
+      "latest_ok": "2026-12-11T03:27:30.331425Z",
+      "status": "ok"
+    },
+    "fec-receipts-anthropac-2026-1997075": {
+      "checked_at": "2026-12-11T03:27:30.620209Z",
+      "detail": "Matched 1 candidate-reported receipts to primary filing 1997075 and cycle CCL.",
+      "latest_ok": "2026-12-11T03:27:30.620209Z",
+      "status": "ok"
+    },
+    "fec-receipts-anthropac-2026-1997215": {
+      "checked_at": "2026-12-11T03:27:30.953308Z",
+      "detail": "Matched 1 candidate-reported receipts to primary filing 1997215 and cycle CCL.",
+      "latest_ok": "2026-12-11T03:27:30.953308Z",
+      "status": "ok"
+    },
+    "fec-receipts-anthropac-2026-2003741": {
+      "checked_at": "2026-12-11T03:27:31.290704Z",
+      "detail": "Matched 1 candidate-reported receipts to primary filing 2003741 and cycle CCL.",
+      "latest_ok": "2026-12-11T03:27:31.290704Z",
+      "status": "ok"
+    },
+    "fec-receipts-anthropac-2026-2004593": {
+      "checked_at": "2026-12-11T03:27:31.590603Z",
+      "detail": "Matched 1 candidate-reported receipts to primary filing 2004593 and cycle CCL.",
+      "latest_ok": "2026-12-11T03:27:31.590603Z",
+      "status": "ok"
+    },
+    "fec-receipts-anthropac-2026-2010169": {
+      "checked_at": "2026-12-11T03:27:31.949461Z",
+      "detail": "Matched 1 candidate-reported receipts to primary filing 2010169 and cycle CCL.",
+      "latest_ok": "2026-12-11T03:27:31.949461Z",
+      "status": "ok"
+    },
+    "fec-receipts-anthropac-2026-2010673": {
+      "checked_at": "2026-12-11T03:27:32.268960Z",
+      "detail": "Matched 1 candidate-reported receipts to primary filing 2010673 and cycle CCL.",
+      "latest_ok": "2026-12-11T03:27:32.268960Z",
+      "status": "ok"
+    },
+    "fec-receipts-anthropac-2026-2023060": {
+      "checked_at": "2026-12-11T03:27:32.616546Z",
+      "detail": "Matched 1 candidate-reported receipts to primary filing 2023060 and cycle CCL.",
+      "latest_ok": "2026-12-11T03:27:32.616546Z",
+      "status": "ok"
+    },
+    "fec-receipts-anthropac-2026-2023761": {
+      "checked_at": "2026-12-11T03:27:33.068119Z",
+      "detail": "Matched 1 candidate-reported receipts to primary filing 2023761 and cycle CCL.",
+      "latest_ok": "2026-12-11T03:27:33.068119Z",
+      "status": "ok"
+    },
+    "fec-receipts-anthropac-2026-2023928": {
+      "checked_at": "2026-12-11T03:27:33.355364Z",
+      "detail": "Matched 1 candidate-reported receipts to primary filing 2023928 and cycle CCL.",
+      "latest_ok": "2026-12-11T03:27:33.355364Z",
+      "status": "ok"
+    },
+    "fec-receipts-anthropac-2026-2023953": {
+      "checked_at": "2026-12-11T03:27:33.646126Z",
+      "detail": "Matched 1 candidate-reported receipts to primary filing 2023953 and cycle CCL.",
+      "latest_ok": "2026-12-11T03:27:33.646126Z",
+      "status": "ok"
+    },
+    "fec-receipts-anthropac-2026-2023958": {
+      "checked_at": "2026-12-11T03:27:33.941650Z",
+      "detail": "Matched 1 candidate-reported receipts to primary filing 2023958 and cycle CCL.",
+      "latest_ok": "2026-12-11T03:27:33.941650Z",
+      "status": "ok"
+    },
+    "fec-receipts-anthropac-2026-2023986": {
+      "checked_at": "2026-12-11T03:27:34.279593Z",
+      "detail": "Matched 1 candidate-reported receipts to primary filing 2023986 and cycle CCL.",
+      "latest_ok": "2026-12-11T03:27:34.279593Z",
+      "status": "ok"
+    },
+    "fec-receipts-anthropac-2026-2024206": {
+      "checked_at": "2026-12-11T03:27:34.619118Z",
+      "detail": "Matched 1 candidate-reported receipts to primary filing 2024206 and cycle CCL.",
+      "latest_ok": "2026-12-11T03:27:34.619118Z",
+      "status": "ok"
+    },
+    "fec-receipts-anthropac-2026-2024278": {
+      "checked_at": "2026-12-11T03:27:34.896307Z",
+      "detail": "Matched 1 candidate-reported receipts to primary filing 2024278 and cycle CCL.",
+      "latest_ok": "2026-12-11T03:27:34.896307Z",
+      "status": "ok"
+    },
+    "fec-receipts-anthropac-2026-2024450": {
+      "checked_at": "2026-12-11T03:27:35.192810Z",
+      "detail": "Matched 1 candidate-reported receipts to primary filing 2024450 and cycle CCL.",
+      "latest_ok": "2026-12-11T03:27:35.192810Z",
+      "status": "ok"
+    },
+    "fec-receipts-anthropac-2026-2024564": {
+      "checked_at": "2026-12-11T03:27:35.567139Z",
+      "detail": "Matched 1 candidate-reported receipts to primary filing 2024564 and cycle CCL.",
+      "latest_ok": "2026-12-11T03:27:35.567139Z",
+      "status": "ok"
+    },
+    "fec-receipts-anthropac-2026-2024646": {
+      "checked_at": "2026-12-11T03:27:35.871977Z",
+      "detail": "Matched 2 candidate-reported receipts to primary filing 2024646 and cycle CCL.",
+      "latest_ok": "2026-12-11T03:27:35.871977Z",
+      "status": "ok"
+    },
+    "fec-receipts-anthropac-2026-2024648": {
+      "checked_at": "2026-12-11T03:27:36.152880Z",
+      "detail": "Matched 1 candidate-reported receipts to primary filing 2024648 and cycle CCL.",
+      "latest_ok": "2026-12-11T03:27:36.152880Z",
+      "status": "ok"
+    },
+    "fec-receipts-anthropac-2026-2024687": {
+      "checked_at": "2026-12-11T03:27:36.444724Z",
+      "detail": "Matched 1 candidate-reported receipts to primary filing 2024687 and cycle CCL.",
+      "latest_ok": "2026-12-11T03:27:36.444724Z",
+      "status": "ok"
+    },
+    "fec-receipts-anthropac-2026-2024690": {
+      "checked_at": "2026-12-11T03:27:36.740616Z",
+      "detail": "Matched 1 candidate-reported receipts to primary filing 2024690 and cycle CCL.",
+      "latest_ok": "2026-12-11T03:27:36.740616Z",
+      "status": "ok"
+    },
+    "fec-receipts-anthropac-2026-2024705": {
+      "checked_at": "2026-12-11T03:27:37.024291Z",
+      "detail": "Matched 2 candidate-reported receipts to primary filing 2024705 and cycle CCL.",
+      "latest_ok": "2026-12-11T03:27:37.024291Z",
+      "status": "ok"
+    },
+    "fec-receipts-anthropac-2026-2024730": {
+      "checked_at": "2026-12-11T03:27:37.373945Z",
+      "detail": "Matched 1 candidate-reported receipts to primary filing 2024730 and cycle CCL.",
+      "latest_ok": "2026-12-11T03:27:37.373945Z",
+      "status": "ok"
+    },
+    "fec-receipts-anthropac-2026-2024733": {
+      "checked_at": "2026-12-11T03:27:37.655155Z",
+      "detail": "Matched 1 candidate-reported receipts to primary filing 2024733 and cycle CCL.",
+      "latest_ok": "2026-12-11T03:27:37.655155Z",
+      "status": "ok"
+    },
+    "fec-receipts-anthropac-2026-2024771": {
+      "checked_at": "2026-12-11T03:27:37.951859Z",
+      "detail": "Matched 1 candidate-reported receipts to primary filing 2024771 and cycle CCL.",
+      "latest_ok": "2026-12-11T03:27:37.951859Z",
+      "status": "ok"
+    },
+    "fec-receipts-anthropac-2026-2024865": {
+      "checked_at": "2026-12-11T03:27:38.256876Z",
+      "detail": "Matched 1 candidate-reported receipts to primary filing 2024865 and cycle CCL.",
+      "latest_ok": "2026-12-11T03:27:38.256876Z",
+      "status": "ok"
+    },
+    "fec-receipts-anthropac-2026-2024946": {
+      "checked_at": "2026-12-11T03:27:38.542365Z",
+      "detail": "Matched 1 candidate-reported receipts to primary filing 2024946 and cycle CCL.",
+      "latest_ok": "2026-12-11T03:27:38.542365Z",
+      "status": "ok"
+    },
+    "fec-receipts-anthropac-2026-2024995": {
+      "checked_at": "2026-12-11T03:27:38.838322Z",
+      "detail": "Matched 1 candidate-reported receipts to primary filing 2024995 and cycle CCL.",
+      "latest_ok": "2026-12-11T03:27:38.838322Z",
+      "status": "ok"
+    },
+    "fec-receipts-anthropac-2026-2025003": {
+      "checked_at": "2026-12-11T03:27:39.138886Z",
+      "detail": "Matched 1 candidate-reported receipts to primary filing 2025003 and cycle CCL.",
+      "latest_ok": "2026-12-11T03:27:39.138886Z",
+      "status": "ok"
+    },
+    "fec-receipts-anthropac-2026-2025087": {
+      "checked_at": "2026-12-11T03:27:39.422804Z",
+      "detail": "Matched 1 candidate-reported receipts to primary filing 2025087 and cycle CCL.",
+      "latest_ok": "2026-12-11T03:27:39.422804Z",
+      "status": "ok"
+    },
+    "fec-receipts-anthropac-2026-2025216": {
+      "checked_at": "2026-12-11T03:27:39.716232Z",
+      "detail": "Matched 1 candidate-reported receipts to primary filing 2025216 and cycle CCL.",
+      "latest_ok": "2026-12-11T03:27:39.716232Z",
+      "status": "ok"
+    },
+    "fec-receipts-anthropac-2026-2025290": {
+      "checked_at": "2026-12-11T03:27:40.014015Z",
+      "detail": "Matched 1 candidate-reported receipts to primary filing 2025290 and cycle CCL.",
+      "latest_ok": "2026-12-11T03:27:40.014015Z",
+      "status": "ok"
+    },
+    "fec-receipts-anthropac-2026-2025469": {
+      "checked_at": "2026-12-11T03:27:40.346326Z",
+      "detail": "Matched 1 candidate-reported receipts to primary filing 2025469 and cycle CCL.",
+      "latest_ok": "2026-12-11T03:27:40.346326Z",
+      "status": "ok"
+    },
+    "fec-receipts-anthropac-2026-2025562": {
+      "checked_at": "2026-12-11T03:27:40.638286Z",
+      "detail": "Matched 1 candidate-reported receipts to primary filing 2025562 and cycle CCL.",
+      "latest_ok": "2026-12-11T03:27:40.638286Z",
+      "status": "ok"
+    },
+    "fec-receipts-anthropac-2026-2025593": {
+      "checked_at": "2026-12-11T03:27:40.946413Z",
+      "detail": "Matched 1 candidate-reported receipts to primary filing 2025593 and cycle CCL.",
+      "latest_ok": "2026-12-11T03:27:40.946413Z",
+      "status": "ok"
+    },
+    "fec-receipts-anthropac-2026-2025847": {
+      "checked_at": "2026-12-11T03:27:41.236855Z",
+      "detail": "Matched 1 candidate-reported receipts to primary filing 2025847 and cycle CCL.",
+      "latest_ok": "2026-12-11T03:27:41.236855Z",
+      "status": "ok"
+    },
+    "fec-receipts-anthropac-2026-2026655": {
+      "checked_at": "2026-12-11T03:27:41.583575Z",
+      "detail": "Matched 1 candidate-reported receipts to primary filing 2026655 and cycle CCL.",
+      "latest_ok": "2026-12-11T03:27:41.583575Z",
+      "status": "ok"
+    },
+    "fec-receipts-anthropac-2026-2026761": {
+      "checked_at": "2026-12-11T03:27:41.862266Z",
+      "detail": "Matched 1 candidate-reported receipts to primary filing 2026761 and cycle CCL.",
+      "latest_ok": "2026-12-11T03:27:41.862266Z",
+      "status": "ok"
+    },
+    "fec-receipts-anthropac-2026-2026770": {
+      "checked_at": "2026-12-11T03:27:42.188276Z",
+      "detail": "Matched 1 candidate-reported receipts to primary filing 2026770 and cycle CCL.",
+      "latest_ok": "2026-12-11T03:27:42.188276Z",
+      "status": "ok"
+    },
+    "fec-receipts-anthropac-2026-2026949": {
+      "checked_at": "2026-12-11T03:27:42.472984Z",
+      "detail": "Matched 1 candidate-reported receipts to primary filing 2026949 and cycle CCL.",
+      "latest_ok": "2026-12-11T03:27:42.472984Z",
+      "status": "ok"
+    },
+    "fec-receipts-anthropac-2026-2026951": {
+      "checked_at": "2026-12-11T03:27:42.760200Z",
+      "detail": "Matched 2 candidate-reported receipts to primary filing 2026951 and cycle CCL.",
+      "latest_ok": "2026-12-11T03:27:42.760200Z",
+      "status": "ok"
+    },
+    "fec-receipts-anthropac-2026-2027205": {
+      "checked_at": "2026-12-11T03:27:43.079145Z",
+      "detail": "Matched 1 candidate-reported receipts to primary filing 2027205 and cycle CCL.",
+      "latest_ok": "2026-12-11T03:27:43.079145Z",
+      "status": "ok"
+    },
+    "fec-receipts-anthropac-2026-2027443": {
+      "checked_at": "2026-12-11T03:27:43.368329Z",
+      "detail": "Matched 1 candidate-reported receipts to primary filing 2027443 and cycle CCL.",
+      "latest_ok": "2026-12-11T03:27:43.368329Z",
+      "status": "ok"
+    },
+    "fec-receipts-anthropac-2026-2027623": {
+      "checked_at": "2026-12-11T03:27:43.648991Z",
+      "detail": "Matched 1 candidate-reported receipts to primary filing 2027623 and cycle CCL.",
+      "latest_ok": "2026-12-11T03:27:43.648991Z",
+      "status": "ok"
+    },
+    "fec-receipts-anthropac-2026-2027684": {
+      "checked_at": "2026-12-11T03:27:44.043545Z",
+      "detail": "Matched 1 candidate-reported receipts to primary filing 2027684 and cycle CCL.",
+      "latest_ok": "2026-12-11T03:27:44.043545Z",
+      "status": "ok"
+    },
+    "fec-receipts-anthropac-2026-2027761": {
+      "checked_at": "2026-12-11T03:27:44.548056Z",
+      "detail": "Matched 1 candidate-reported receipts to primary filing 2027761 and cycle CCL.",
+      "latest_ok": "2026-12-11T03:27:44.548056Z",
+      "status": "ok"
+    },
+    "fec-receipts-anthropac-2026-2027833": {
+      "checked_at": "2026-12-11T03:27:45.140138Z",
+      "detail": "Matched 1 candidate-reported receipts to primary filing 2027833 and cycle CCL.",
+      "latest_ok": "2026-12-11T03:27:45.140138Z",
+      "status": "ok"
+    },
+    "fec-receipts-anthropac-2026-2051390": {
+      "checked_at": "2026-12-11T03:27:45.591124Z",
+      "detail": "Matched 1 candidate-reported receipts to primary filing 2051390 and cycle CCL.",
+      "latest_ok": "2026-12-11T03:27:45.591124Z",
+      "status": "ok"
+    },
+    "fec-receipts-anthropac-2026-2060235": {
+      "checked_at": "2026-12-11T03:27:45.881368Z",
+      "detail": "Matched 1 candidate-reported receipts to primary filing 2060235 and cycle CCL.",
+      "latest_ok": "2026-12-11T03:27:45.881368Z",
       "status": "ok"
     },
     "fec_employee_audit": {
@@ -710,6 +1072,43 @@
       "verification": "reported"
     },
     {
+      "category": "campaign_receipt_crosscheck",
+      "ecosystems": [
+        "anthropic"
+      ],
+      "kind": "disclosure",
+      "population": 53,
+      "sample": [
+        {
+          "audit": {
+            "status": "receipt_review_pending"
+          },
+          "document_sha256": "56e3391a96654be5c467171720ef4e59f331d23fb901aa915d40d02536a4bf10",
+          "draw": "00eb379bba69eb9438d10a42ea37c8fe89d31460da3f27067fb048486c6db58e",
+          "filing_id": "2024687",
+          "id": "receipt:2024687:C00614776:AD07C183F5A104906A14",
+          "retrieved_at": "2026-12-11T03:27:36.444558Z",
+          "source": "fec-receipts-anthropac-2026-2024687",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2024687.fec",
+          "verification": "reported"
+        },
+        {
+          "audit": {
+            "status": "receipt_review_pending"
+          },
+          "document_sha256": "eff72b4e8a796670ef0bc2e848b9971b3c75330c76abb031f3c8c33f6706991b",
+          "draw": "07c85e1c214b9d60e421fa467d700ed334091dfd4d28367157cac29f23567572",
+          "filing_id": "2026655",
+          "id": "receipt:2026655:C00895763:SA11C.115161",
+          "retrieved_at": "2026-12-11T03:27:41.583441Z",
+          "source": "fec-receipts-anthropac-2026-2026655",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2026655.fec",
+          "verification": "reported"
+        }
+      ],
+      "verification": "reported"
+    },
+    {
       "category": "lobbying_filing",
       "ecosystems": [
         "anthropic"
@@ -741,6 +1140,30 @@
           "retrieved_at": "2026-12-11T03:12:55.758135Z",
           "source": "lda-anthropic",
           "source_url": "https://lda.gov/api/v1/filings/?client_name=Anthropic&page=4&page_size=100",
+          "verification": "reported"
+        }
+      ],
+      "verification": "reported"
+    },
+    {
+      "category": "original_fec_registration",
+      "ecosystems": [
+        "anthropic"
+      ],
+      "kind": "disclosure",
+      "population": 1,
+      "sample": [
+        {
+          "audit": {
+            "status": "receipt_review_pending"
+          },
+          "document_sha256": "76004302f4cc8e95152676141ccc4ffc31bc310b8035a4ab986345f4018706bd",
+          "draw": "a3ae96702e6ed42beee89d8532bc00b365d053101de9fa8af3d66468817e7660",
+          "filing_id": "1957481",
+          "id": "1957481",
+          "retrieved_at": "2026-12-11T03:27:27.648430Z",
+          "source": "fec-anthropac-registration",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/1957481.fec",
           "verification": "reported"
         }
       ],

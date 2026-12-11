@@ -1,0 +1,35 @@
+# Monthly policy panel
+
+Run `python -m ratcheck.analysis reviewed-panel.csv --out estimates.json` with NumPy 2.3.5. The JSON includes the exact input SHA-256, denominators, missingness, odds ratios, risk differences, uncertainty intervals and Holm-adjusted p-values. A panel covers one exposure, one primary policy outcome, one prespecified comparison outcome, and one set of source definitions. Its observations require a reviewed release and a dated measurement specification. The initial release has no eligible panel.
+
+## Input
+
+Supply one CSV row per eligible member per calendar month, including months with missing observations. Resolve identity using the term that spans the observation. Keep entrants, departures, vacancies and eligibility decisions in the panel's cited cohort register. A monthly review must reconcile the row count to that register. The analyzer checks input shape and uniqueness. Independent source adjudication and complete-cohort review are upstream steps.
+
+| Field | Meaning |
+| --- | --- |
+| bioguide | One public official's stable ID |
+| month | Calendar month YYYY-MM in UTC |
+| net_cents | Signed monthly net of documented direct transactions under the same attribution and refund policy. Enter zero only when source/recipient coverage supports a measured zero. Omit for incomplete financial coverage. |
+| position | Binary endpoint defined by the protocol. For posting incidence, zero requires complete collection and no qualifying statement. For a specific vote, code only a verified vote and define the reference category in the protocol. Abstention, absence and missing evidence have separate source codes and a blank endpoint when outside the comparison. |
+| comparison_position | A separate prespecified comparison endpoint coded under the same coverage rule |
+| committee | 1 for documented membership in the relevant committee on the final day of the month, 0 for verified absence, blank when unknown |
+| evidence_ids | JSON array of ledger IDs and coverage/eligibility receipts for this row. For measured zero include the coverage manifest. |
+
+The review manifest must bind the CSV checksum, the exposure and endpoint definitions, receipt IDs, search universe, service dates, restriction and refund rules, lag convention, and the source snapshots. Validate the identifiers against those snapshots. Include decision dates and the release versions of manually reviewed classifications. Avoid employer and donor names in a panel of officials. Counting positive net contributions measures disclosed activity within a defined search universe.
+
+## Estimates
+
+The primary regressor indicates positive net contributions in the previous calendar month. The model is a linear probability model with member and month fixed effects, plus prior-month relevant committee membership when it varies independently. Member effects absorb stable characteristics, including stable party affiliation and baseline policy propensity. Changes in party, electoral vulnerability, unmeasured changes in priorities and source coverage can still confound estimates. Member-clustered CR1 uncertainty uses a large-sample normal approximation. Sparse within-member contrasts, a small number of effective clusters or strong cross-member dependence warrant further review. Each fit reports the number of complete adjacent observations. An additional sensitivity fit adjusts for measured policy position in the calendar month immediately before exposure. This requires three successive observed periods. Lagged outcomes can introduce finite-panel bias with member fixed effects, so this fit remains exploratory. Three-month lags, one-month future exposure and the comparison endpoint are sensitivity and falsification analyses. A common-calendar-month two-by-two table uses each member once, with a log-Woolf interval. Worst-case bounds assign each missing outcome to either category within each observed exposure group. The bounds concern observed exposures only.
+
+For the event study, a cohort first records positive net contributions in the same month after at least three fully measured calendar months. The comparison group has complete measured exposure and no positive month throughout the panel. For each cohort and event month, subtract each member's outcome in month −1, then compare mean changes between groups. The report keeps pre-event months −3 and −2. Cohorts sharing comparison members produce correlated estimates. Report all evaluated contrasts, with a two-sample normal interval for each cohort-month contrast. At least 20 measured pairs per group are required. Conditioning on future coverage or future non-exposure selects the comparison group. Entry is the first positive month **in this panel**. Pre-event differences, changes in participation and differential missingness affect interpretation. The analysis does not identify a causal effect.
+
+The Holm family includes the five fixed-effect specifications and all evaluated event-study contrasts for a single panel. Unavailable tests count toward family size. Report every planned panel together and adjust across confirmatory primary endpoints before any confirmatory publication. Each run produces a review artifact. It cannot change a previously published interpretation.
+
+## Scheduled replay of reviewed panels
+
+Weekly and longer-cadence runs read `research/panels/registry.json`. Add one entry with the unique panel ID, its UTC `as_of` date, `csv_sha256` and `protocol_sha256` in a review of methodology. Store the approved CSV and dated protocol beside the registry in `<id>/panel.csv` and `<id>/protocol.md`. The protocol documents the exposure, endpoints, negative control, eligible cohort, receipt coverage and missing-data decisions. Keep historical entries versioned. The registration must precede confirmatory observation for a confirmatory claim.
+
+Each row's evidence IDs must be `sha256:<hex>` for the exact relevant NDJSON lines in the release history or source health ledger. Hash canonical UTF-8 bytes excluding the final line feed. The batch runner checks source hashes against the release and rejects citations retrieved after the panel's as-of date. The panel must end before that calendar month. An automated match establishes that the cited receipt exists. A reviewer must still establish that the cited data support the coded endpoint and its coverage.
+
+The batch runner writes the approved input hashes, release hash and unreviewed estimates to the build's `review/` directory. The public report records how many panels ran. Publication of estimates and interpretation requires a separate review. Re-run a reviewed panel locally with `python -m ratcheck.analysis` or reproduce the scheduled batch using the frozen registry and release.

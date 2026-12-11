@@ -1,0 +1,30 @@
+{
+  "baseline": 533,
+  "primary_observations": 538,
+  "shared_ids": 531,
+  "baseline_only": [
+    "A000383",
+    "G000585"
+  ],
+  "primary_only": [
+    "H001103",
+    "K000404",
+    "M001219",
+    "N000147",
+    "P000610",
+    "R000600",
+    "T000493"
+  ],
+  "changed_fields": [
+    [
+      "H001082",
+      "chamber",
+      "House",
+      "Senate"
+    ]
+  ],
+  "primary_observation_dates": [
+    "2026-12-03",
+    "2026-12-10"
+  ]
+}

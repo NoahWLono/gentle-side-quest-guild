@@ -790,3 +790,8 @@ summary {
   font: 0.82rem/1.5 var(--mono);
   color: var(--muted);
 }
+
+.attention {
+  color: #893b24;
+  font-weight: 650;
+}

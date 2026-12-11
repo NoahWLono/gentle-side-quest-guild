@@ -375,6 +375,13 @@ function memberProfile(params) {
   main.append(
     join(section("Disclosed securities transactions"), securityList(records)),
   );
+  const receiptSection = section(
+    "Recipient-side campaign crosschecks",
+    link("All campaign crosschecks", "#receipts"),
+  );
+  const paired = receiptRows().filter(({ check }) => check.bioguide === id);
+  if (paired.length) receiptSection.append(receiptExplanation());
+  main.append(join(receiptSection, receiptTable(paired)));
   const bills = allBills().filter((b) =>
     [
       ...(b.sponsors || []),
@@ -410,6 +417,181 @@ function memberProfile(params) {
         "dated classifications",
       ),
     ),
+  );
+}
+const receiptStatuses = {
+  same_day_pair: "Unique same-date pair in audit",
+  different_day_pair: "Unique compatible pair, filed dates differ",
+  ambiguous: "Ambiguous correspondence",
+  receipt_only: "No compatible disbursement in audit",
+  not_compared: "Outside the frozen comparison",
+};
+function receiptRows() {
+  const rows = new Map(
+    data.ledger
+      .filter((r) => r.payload.category === "campaign_receipt_crosscheck")
+      .map((r) => [JSON.stringify([r.source, r.id]), r]),
+  );
+  return (data.recipient_crosschecks || [])
+    .map((check) => ({
+      check,
+      record: rows.get(JSON.stringify([check.source, check.id])),
+    }))
+    .filter((pair) => pair.record)
+    .sort((a, b) => when(b.record).localeCompare(when(a.record)));
+}
+function receiptTable(rows) {
+  return panel(
+    rows,
+    ({ check, record }) => {
+      const payload = record.payload;
+      const dates = join(
+        node("div", null, "refs"),
+        node("span", payload.transaction_date),
+        citation(
+          record.source_url,
+          "Schedule A · filing " +
+            record.filing_id +
+            ", line " +
+            payload.filing_line,
+        ),
+        link("Ledger record", recLink(record)),
+      );
+      const committee = join(
+        node("div", null, "refs"),
+        node("strong", payload.recipient_committee_id),
+        node(
+          "span",
+          "Cycle " +
+            (check.cycle ?? "unknown") +
+            " · " +
+            (check.candidate_ids.join(", ") || "candidate unknown"),
+        ),
+      );
+      if (check.committee_linkage.source_url)
+        committee.append(
+          citation(check.committee_linkage.source_url, "FEC committee linkage"),
+        );
+      const identity = node("div", null, "refs");
+      const member = data.members.find((m) => m.bioguide === check.bioguide);
+      if (member)
+        identity.append(
+          link(member.name, memberLink(member)),
+          node("span", member.bioguide),
+        );
+      identity.append(
+        node("span", check.identity_status, check.bioguide ? "" : "attention"),
+      );
+      if (check.identity_source_url)
+        identity.append(
+          citation(check.identity_source_url, "Identity crosswalk"),
+        );
+      const status = node("div", null, "refs");
+      status.append(
+        node(
+          "strong",
+          receiptStatuses[check.comparison_status] || "Unresolved comparison",
+          ["same_day_pair", "different_day_pair"].includes(
+            check.comparison_status,
+          )
+            ? ""
+            : "attention",
+        ),
+      );
+      for (const line of check.disbursements) {
+        const diff = line.receipt_minus_disbursement_days;
+        status.append(
+          citation(
+            line.source_url,
+            "Schedule B · filing " +
+              line.filing_id +
+              ", line " +
+              line.filing_line,
+          ),
+          node(
+            "span",
+            line.transaction_date +
+              " · receipt minus disbursement " +
+              (diff > 0 ? "+" : "") +
+              diff +
+              " days",
+          ),
+        );
+      }
+      return [
+        dates,
+        committee,
+        identity,
+        money({ amount_cents: payload.reported_receipt_cents }),
+        status,
+      ];
+    },
+    [
+      "Campaign receipt",
+      "Reporting committee",
+      "Member lookup",
+      "Amount as received",
+      "PAC-side comparison",
+    ],
+    "recipient-side crosschecks",
+  );
+}
+function receiptExplanation() {
+  return p(
+    "The reporting committee’s Schedule A and AnthroPAC’s Schedule B give separate views of a payment. The December 11, 2026 audit compared signed amounts and committee IDs. A compatible pair can have different filed dates. These checks do not change contribution totals.",
+    "note",
+  );
+}
+function receipts() {
+  heading(
+    "Recipient-side campaign crosschecks",
+    "Follow the campaign’s receipt back to its filing, the election-cycle committee linkage and the PAC’s disbursement.",
+  );
+  main.append(evidenceTabs("receipts"), receiptExplanation());
+  const [q, fieldQ] = searchable(
+    "Search filings",
+    "Candidate ID, committee, Bioguide or filing",
+  );
+  const [status, fieldStatus] = select("Comparison", [
+    ["", "All comparison outcomes"],
+    ...Object.entries(receiptStatuses),
+  ]);
+  const [identity, fieldIdentity] = select("Identity lookup", [
+    ["", "All identities"],
+    ["resolved", "Unique Bioguide"],
+    ["unresolved", "Missing or ambiguous"],
+  ]);
+  const all = receiptRows(),
+    result = node("div");
+  function update() {
+    const query = q.value.trim().toLowerCase();
+    result.replaceChildren(
+      receiptTable(
+        all.filter(
+          ({ check, record }) =>
+            (!status.value || check.comparison_status === status.value) &&
+            (!identity.value ||
+              (identity.value === "resolved") === Boolean(check.bioguide)) &&
+            [
+              check.bioguide,
+              ...check.candidate_ids,
+              record.payload.recipient_committee_id,
+              record.filing_id,
+              ...check.disbursements.map((s) => s.filing_id),
+            ]
+              .join(" ")
+              .toLowerCase()
+              .includes(query),
+        ),
+      ),
+    );
+  }
+  for (const input of [q, status, identity])
+    input.addEventListener("input", update);
+  update();
+  main.append(
+    join(node("div", null, "fields"), fieldQ, fieldStatus, fieldIdentity),
+    result,
   );
 }
 function categoryLabel(value) {
@@ -496,6 +678,7 @@ function evidenceTabs(active, scope) {
   nav.setAttribute("aria-label", "Evidence collections");
   for (const [id, label] of [
     ["evidence", "Financial ledger"],
+    ["receipts", "PAC crosschecks"],
     ["lobbying", "Lobbying"],
     ["securities", "Securities"],
     ["institutions", "Institutions & issuers"],
@@ -1266,6 +1449,7 @@ function render() {
     record: () => recDetail(params),
     graph: () => evidence(params, true),
     lobbying: () => lobbying(params),
+    receipts,
     securities: () => securities(params),
     institutions: () => institutions(params),
     bills: () => policy("bills"),
@@ -1294,6 +1478,7 @@ function render() {
               "statements",
               "record",
               "lobbying",
+              "receipts",
               "securities",
               "institutions",
             ].includes(path)

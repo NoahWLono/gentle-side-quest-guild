@@ -1,0 +1,5058 @@
+{
+  "aggregation": "evidence_only_non_additive",
+  "cycle": 2026,
+  "disbursement_count": 120,
+  "groups": [
+    {
+      "amount_cents": 500000,
+      "authorized_candidate_ids": [],
+      "comparisons": [],
+      "disbursements": [
+        {
+          "candidate_ids": [],
+          "cycle": 2026,
+          "disclosure_date": "2026-07-17",
+          "document_sha256": "3a736c2590e8c50f1840d484e4411e61fe7fd0c9e9d03512c6b9496cad1db2d1",
+          "documented_purpose": "Joint Fundraiser",
+          "filing_id": "1999114",
+          "filing_line": 86,
+          "id": "fec:C00946111:1999114:22735684",
+          "recipient_as_reported": "GOP Winning Women 2026",
+          "report_chain_root": 1999114,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/1999114.fec",
+          "transaction_date": "2026-06-29",
+          "transaction_id": "22735684"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [],
+      "recipient_committee_id": null,
+      "status": "unmapped_disbursement"
+    },
+    {
+      "amount_cents": 1500000,
+      "authorized_candidate_ids": [],
+      "comparisons": [],
+      "disbursements": [
+        {
+          "candidate_ids": [],
+          "cycle": 2026,
+          "disclosure_date": "2026-10-19",
+          "document_sha256": "4a528d87bc738470494d0e21a377848dc407f4e81ab2793776aee855f518307e",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2031402",
+          "filing_line": 117,
+          "id": "fec:C00946111:2031402:23345091",
+          "recipient_as_reported": "DCCC",
+          "report_chain_root": 2031402,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2031402.fec",
+          "transaction_date": "2026-09-25",
+          "transaction_id": "23345091"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [],
+      "recipient_committee_id": "C00000935",
+      "status": "disbursement_only"
+    },
+    {
+      "amount_cents": 1500000,
+      "authorized_candidate_ids": [],
+      "comparisons": [],
+      "disbursements": [
+        {
+          "candidate_ids": [],
+          "cycle": 2026,
+          "disclosure_date": "2026-09-18",
+          "document_sha256": "921ff5554c70fc55d51944eb3da0532ab91368f02c0333f569e1807a7659c8da",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2013792",
+          "filing_line": 96,
+          "id": "fec:C00946111:2013792:23134194",
+          "recipient_as_reported": "NRSC",
+          "report_chain_root": 2013792,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2013792.fec",
+          "transaction_date": "2026-08-06",
+          "transaction_id": "23134194"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [],
+      "recipient_committee_id": "C00027466",
+      "status": "disbursement_only"
+    },
+    {
+      "amount_cents": 1500000,
+      "authorized_candidate_ids": [],
+      "comparisons": [],
+      "disbursements": [
+        {
+          "candidate_ids": [],
+          "cycle": 2026,
+          "disclosure_date": "2026-09-18",
+          "document_sha256": "921ff5554c70fc55d51944eb3da0532ab91368f02c0333f569e1807a7659c8da",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2013792",
+          "filing_line": 103,
+          "id": "fec:C00946111:2013792:23134226",
+          "recipient_as_reported": "DSCC",
+          "report_chain_root": 2013792,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2013792.fec",
+          "transaction_date": "2026-08-06",
+          "transaction_id": "23134226"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [],
+      "recipient_committee_id": "C00042366",
+      "status": "disbursement_only"
+    },
+    {
+      "amount_cents": 1500000,
+      "authorized_candidate_ids": [],
+      "comparisons": [],
+      "disbursements": [
+        {
+          "candidate_ids": [],
+          "cycle": 2026,
+          "disclosure_date": "2026-07-17",
+          "document_sha256": "3a736c2590e8c50f1840d484e4411e61fe7fd0c9e9d03512c6b9496cad1db2d1",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "1999114",
+          "filing_line": 83,
+          "id": "fec:C00946111:1999114:22735639",
+          "recipient_as_reported": "NRCC",
+          "report_chain_root": 1999114,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/1999114.fec",
+          "transaction_date": "2026-06-29",
+          "transaction_id": "22735639"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [],
+      "recipient_committee_id": "C00075820",
+      "status": "disbursement_only"
+    },
+    {
+      "amount_cents": 500000,
+      "authorized_candidate_ids": [],
+      "comparisons": [],
+      "disbursements": [
+        {
+          "candidate_ids": [],
+          "cycle": 2026,
+          "disclosure_date": "2026-07-17",
+          "document_sha256": "3a736c2590e8c50f1840d484e4411e61fe7fd0c9e9d03512c6b9496cad1db2d1",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "1999114",
+          "filing_line": 92,
+          "id": "fec:C00946111:1999114:22735693",
+          "recipient_as_reported": "Congressional Black Caucus PAC",
+          "report_chain_root": 1999114,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/1999114.fec",
+          "transaction_date": "2026-06-29",
+          "transaction_id": "22735693"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [],
+      "recipient_committee_id": "C00147512",
+      "status": "disbursement_only"
+    },
+    {
+      "amount_cents": 150000,
+      "authorized_candidate_ids": [
+        "H2OH09031"
+      ],
+      "comparisons": [],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "H2OH09031"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-10-19",
+          "document_sha256": "4a528d87bc738470494d0e21a377848dc407f4e81ab2793776aee855f518307e",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2031402",
+          "filing_line": 152,
+          "id": "fec:C00946111:2031402:23350800",
+          "recipient_as_reported": "Kaptur For Congress",
+          "report_chain_root": 2031402,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2031402.fec",
+          "transaction_date": "2026-09-30",
+          "transaction_id": "23350800"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [],
+      "recipient_committee_id": "C00154625",
+      "status": "disbursement_only"
+    },
+    {
+      "amount_cents": 250000,
+      "authorized_candidate_ids": [
+        "H8NJ03073"
+      ],
+      "comparisons": [
+        {
+          "disbursement_id": "fec:C00946111:2031402:23345088",
+          "receipt_id": "receipt:2027684:C00226928:11159760",
+          "receipt_minus_disbursement_days": 5
+        }
+      ],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "H8NJ03073"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-10-19",
+          "document_sha256": "4a528d87bc738470494d0e21a377848dc407f4e81ab2793776aee855f518307e",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2031402",
+          "filing_line": 114,
+          "id": "fec:C00946111:2031402:23345088",
+          "recipient_as_reported": "Pallone For Congress",
+          "report_chain_root": 2031402,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2031402.fec",
+          "transaction_date": "2026-09-25",
+          "transaction_id": "23345088"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [
+        {
+          "candidate_ids": [
+            "H8NJ03073"
+          ],
+          "cycle": 2026,
+          "document_sha256": "632eb7ea50a6a417aca67b18272b1b96ffdae6b1f690b50eed79bce8c1cd187e",
+          "filing_id": "2027684",
+          "filing_line": 431,
+          "id": "receipt:2027684:C00226928:11159760",
+          "retrieved_at": "2026-12-11T03:27:44.043485+00:00",
+          "schedule": "SA11C",
+          "source": "fec-receipts-anthropac-2026-2027684",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2027684.fec",
+          "transaction_date": "2026-09-30",
+          "transaction_id": "11159760"
+        }
+      ],
+      "recipient_committee_id": "C00226928",
+      "status": "different_day_pair"
+    },
+    {
+      "amount_cents": 350000,
+      "authorized_candidate_ids": [
+        "S6RI00163"
+      ],
+      "comparisons": [],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "S6RI00163"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-10-19",
+          "document_sha256": "4a528d87bc738470494d0e21a377848dc407f4e81ab2793776aee855f518307e",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2031402",
+          "filing_line": 125,
+          "id": "fec:C00946111:2031402:23345099",
+          "recipient_as_reported": "The Reed Committee",
+          "report_chain_root": 2031402,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2031402.fec",
+          "transaction_date": "2026-09-25",
+          "transaction_id": "23345099"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [],
+      "recipient_committee_id": "C00238907",
+      "status": "disbursement_only"
+    },
+    {
+      "amount_cents": 350000,
+      "authorized_candidate_ids": [
+        "S2WA00189"
+      ],
+      "comparisons": [
+        {
+          "disbursement_id": "fec:C00946111:1999114:22735692",
+          "receipt_id": "receipt:2024646:C00257642:25303913",
+          "receipt_minus_disbursement_days": 14
+        },
+        {
+          "disbursement_id": "fec:C00946111:1999114:22735692",
+          "receipt_id": "receipt:2024646:C00257642:25330972",
+          "receipt_minus_disbursement_days": 14
+        }
+      ],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "S2WA00189"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-07-17",
+          "document_sha256": "3a736c2590e8c50f1840d484e4411e61fe7fd0c9e9d03512c6b9496cad1db2d1",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "1999114",
+          "filing_line": 91,
+          "id": "fec:C00946111:1999114:22735692",
+          "recipient_as_reported": "People For Patty Murray",
+          "report_chain_root": 1999114,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/1999114.fec",
+          "transaction_date": "2026-06-29",
+          "transaction_id": "22735692"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [
+        {
+          "candidate_ids": [
+            "S2WA00189"
+          ],
+          "cycle": 2026,
+          "document_sha256": "5767b96220c7d4cf880ea7fc1bf7d7a8a875ca6571b459ca4049020619d834b5",
+          "filing_id": "2024646",
+          "filing_line": 5720,
+          "id": "receipt:2024646:C00257642:25303913",
+          "retrieved_at": "2026-12-11T03:27:35.871878+00:00",
+          "schedule": "SA11C",
+          "source": "fec-receipts-anthropac-2026-2024646",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2024646.fec",
+          "transaction_date": "2026-07-13",
+          "transaction_id": "25303913"
+        },
+        {
+          "candidate_ids": [
+            "S2WA00189"
+          ],
+          "cycle": 2026,
+          "document_sha256": "5767b96220c7d4cf880ea7fc1bf7d7a8a875ca6571b459ca4049020619d834b5",
+          "filing_id": "2024646",
+          "filing_line": 5721,
+          "id": "receipt:2024646:C00257642:25330972",
+          "retrieved_at": "2026-12-11T03:27:35.871878+00:00",
+          "schedule": "SA11C",
+          "source": "fec-receipts-anthropac-2026-2024646",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2024646.fec",
+          "transaction_date": "2026-07-13",
+          "transaction_id": "25330972"
+        }
+      ],
+      "recipient_committee_id": "C00257642",
+      "status": "ambiguous"
+    },
+    {
+      "amount_cents": 200000,
+      "authorized_candidate_ids": [
+        "H4CA16049"
+      ],
+      "comparisons": [
+        {
+          "disbursement_id": "fec:C00946111:2031402:23345111",
+          "receipt_id": "receipt:2024450:C00289603:6766301",
+          "receipt_minus_disbursement_days": 3
+        }
+      ],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "H4CA16049"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-10-19",
+          "document_sha256": "4a528d87bc738470494d0e21a377848dc407f4e81ab2793776aee855f518307e",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2031402",
+          "filing_line": 135,
+          "id": "fec:C00946111:2031402:23345111",
+          "recipient_as_reported": "Lofgren For Congress",
+          "report_chain_root": 2031402,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2031402.fec",
+          "transaction_date": "2026-09-25",
+          "transaction_id": "23345111"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [
+        {
+          "candidate_ids": [
+            "H4CA16049"
+          ],
+          "cycle": 2026,
+          "document_sha256": "6d99ffedfffb46959b35c69f65bfcbcd71ff124cd967b4f5e2e0649384975b08",
+          "filing_id": "2024450",
+          "filing_line": 1600,
+          "id": "receipt:2024450:C00289603:6766301",
+          "retrieved_at": "2026-12-11T03:27:35.192753+00:00",
+          "schedule": "SA11C",
+          "source": "fec-receipts-anthropac-2026-2024450",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2024450.fec",
+          "transaction_date": "2026-09-28",
+          "transaction_id": "6766301"
+        }
+      ],
+      "recipient_committee_id": "C00289603",
+      "status": "different_day_pair"
+    },
+    {
+      "amount_cents": 200000,
+      "authorized_candidate_ids": [
+        "H6WA09025"
+      ],
+      "comparisons": [],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "H6WA09025"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-10-19",
+          "document_sha256": "4a528d87bc738470494d0e21a377848dc407f4e81ab2793776aee855f518307e",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2031402",
+          "filing_line": 141,
+          "id": "fec:C00946111:2031402:23345119",
+          "recipient_as_reported": "Adam Smith For Congress Committee",
+          "report_chain_root": 2031402,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2031402.fec",
+          "transaction_date": "2026-09-25",
+          "transaction_id": "23345119"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [],
+      "recipient_committee_id": "C00304709",
+      "status": "disbursement_only"
+    },
+    {
+      "amount_cents": 500000,
+      "authorized_candidate_ids": [],
+      "comparisons": [],
+      "disbursements": [
+        {
+          "candidate_ids": [],
+          "cycle": 2026,
+          "disclosure_date": "2026-10-19",
+          "document_sha256": "4a528d87bc738470494d0e21a377848dc407f4e81ab2793776aee855f518307e",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2031402",
+          "filing_line": 110,
+          "id": "fec:C00946111:2031402:23345084",
+          "recipient_as_reported": "House Conservatives Fund",
+          "report_chain_root": 2031402,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2031402.fec",
+          "transaction_date": "2026-09-25",
+          "transaction_id": "23345084"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [],
+      "recipient_committee_id": "C00326439",
+      "status": "disbursement_only"
+    },
+    {
+      "amount_cents": 350000,
+      "authorized_candidate_ids": [
+        "S4CA00555"
+      ],
+      "comparisons": [],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "S4CA00555"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-09-18",
+          "document_sha256": "921ff5554c70fc55d51944eb3da0532ab91368f02c0333f569e1807a7659c8da",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2013792",
+          "filing_line": 101,
+          "id": "fec:C00946111:2013792:23134224",
+          "recipient_as_reported": "Schiff For Senate",
+          "report_chain_root": 2013792,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2013792.fec",
+          "transaction_date": "2026-08-06",
+          "transaction_id": "23134224"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [],
+      "recipient_committee_id": "C00343871",
+      "status": "disbursement_only"
+    },
+    {
+      "amount_cents": 350000,
+      "authorized_candidate_ids": [
+        "S8NY00082"
+      ],
+      "comparisons": [
+        {
+          "disbursement_id": "fec:C00946111:2031402:23345100",
+          "receipt_id": "receipt:2025562:C00346312:47357416",
+          "receipt_minus_disbursement_days": 3
+        }
+      ],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "S8NY00082"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-10-19",
+          "document_sha256": "4a528d87bc738470494d0e21a377848dc407f4e81ab2793776aee855f518307e",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2031402",
+          "filing_line": 126,
+          "id": "fec:C00946111:2031402:23345100",
+          "recipient_as_reported": "Friends Of Schumer",
+          "report_chain_root": 2031402,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2031402.fec",
+          "transaction_date": "2026-09-25",
+          "transaction_id": "23345100"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [
+        {
+          "candidate_ids": [
+            "S8NY00082"
+          ],
+          "cycle": 2026,
+          "document_sha256": "b4c8ee76536081ec2747e0b816909a94855d55371cbc26a6310f45e4b07a9eda",
+          "filing_id": "2025562",
+          "filing_line": 3470,
+          "id": "receipt:2025562:C00346312:47357416",
+          "retrieved_at": "2026-12-11T03:27:40.638226+00:00",
+          "schedule": "SA11C",
+          "source": "fec-receipts-anthropac-2026-2025562",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2025562.fec",
+          "transaction_date": "2026-09-28",
+          "transaction_id": "47357416"
+        }
+      ],
+      "recipient_committee_id": "C00346312",
+      "status": "different_day_pair"
+    },
+    {
+      "amount_cents": 350000,
+      "authorized_candidate_ids": [
+        "S8WA00194"
+      ],
+      "comparisons": [],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "S8WA00194"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-10-19",
+          "document_sha256": "4a528d87bc738470494d0e21a377848dc407f4e81ab2793776aee855f518307e",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2031402",
+          "filing_line": 131,
+          "id": "fec:C00946111:2031402:23345105",
+          "recipient_as_reported": "Friends Of Maria",
+          "report_chain_root": 2031402,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2031402.fec",
+          "transaction_date": "2026-09-25",
+          "transaction_id": "23345105"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [],
+      "recipient_committee_id": "C00349506",
+      "status": "disbursement_only"
+    },
+    {
+      "amount_cents": 500000,
+      "authorized_candidate_ids": [],
+      "comparisons": [],
+      "disbursements": [
+        {
+          "candidate_ids": [],
+          "cycle": 2026,
+          "disclosure_date": "2026-07-17",
+          "document_sha256": "3a736c2590e8c50f1840d484e4411e61fe7fd0c9e9d03512c6b9496cad1db2d1",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "1999114",
+          "filing_line": 93,
+          "id": "fec:C00946111:1999114:22735694",
+          "recipient_as_reported": "CHC Bold PAC",
+          "report_chain_root": 1999114,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/1999114.fec",
+          "transaction_date": "2026-06-29",
+          "transaction_id": "22735694"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [],
+      "recipient_committee_id": "C00365536",
+      "status": "disbursement_only"
+    },
+    {
+      "amount_cents": 250000,
+      "authorized_candidate_ids": [
+        "H2AL03032"
+      ],
+      "comparisons": [
+        {
+          "disbursement_id": "fec:C00946111:2007147:22761035",
+          "receipt_id": "receipt:1997075:C00367862:SA11C.64120",
+          "receipt_minus_disbursement_days": -14
+        },
+        {
+          "disbursement_id": "fec:C00946111:2007147:22761035",
+          "receipt_id": "receipt:2026949:C00367862:SA11C.64503",
+          "receipt_minus_disbursement_days": 20
+        }
+      ],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "H2AL03032"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-08-18",
+          "document_sha256": "c218914bd2d624208f73b474bd72ac4a639b4970063217fef5c5214a79eb9a83",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2007147",
+          "filing_line": 103,
+          "id": "fec:C00946111:2007147:22761035",
+          "recipient_as_reported": "Mike Rogers For Congress",
+          "report_chain_root": 2007147,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2007147.fec",
+          "transaction_date": "2026-07-07",
+          "transaction_id": "22761035"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [
+        {
+          "candidate_ids": [
+            "H2AL03032"
+          ],
+          "cycle": 2026,
+          "document_sha256": "eb85b1f9fbb6b94ec6db522e6e61c7f1cc1949db5bc7e324241085d20a7d53d6",
+          "filing_id": "1997075",
+          "filing_line": 129,
+          "id": "receipt:1997075:C00367862:SA11C.64120",
+          "retrieved_at": "2026-12-11T03:27:30.620153+00:00",
+          "schedule": "SA11C",
+          "source": "fec-receipts-anthropac-2026-1997075",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/1997075.fec",
+          "transaction_date": "2026-06-23",
+          "transaction_id": "SA11C.64120"
+        },
+        {
+          "candidate_ids": [
+            "H2AL03032"
+          ],
+          "cycle": 2026,
+          "document_sha256": "a39a05d89d59e145e717cf8307c355f11b6fc6597021efa626dab18541e33d09",
+          "filing_id": "2026949",
+          "filing_line": 143,
+          "id": "receipt:2026949:C00367862:SA11C.64503",
+          "retrieved_at": "2026-12-11T03:27:42.472868+00:00",
+          "schedule": "SA11C",
+          "source": "fec-receipts-anthropac-2026-2026949",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2026949.fec",
+          "transaction_date": "2026-07-27",
+          "transaction_id": "SA11C.64503"
+        }
+      ],
+      "recipient_committee_id": "C00367862",
+      "status": "ambiguous"
+    },
+    {
+      "amount_cents": 125000,
+      "authorized_candidate_ids": [
+        "H2TX23082"
+      ],
+      "comparisons": [],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "H2TX23082"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-10-19",
+          "document_sha256": "4a528d87bc738470494d0e21a377848dc407f4e81ab2793776aee855f518307e",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2031402",
+          "filing_line": 139,
+          "id": "fec:C00946111:2031402:23345116",
+          "recipient_as_reported": "Texans For Henry Cuellar Congressional Campaign",
+          "report_chain_root": 2031402,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2031402.fec",
+          "transaction_date": "2026-09-25",
+          "transaction_id": "23345116"
+        },
+        {
+          "candidate_ids": [
+            "H2TX23082"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-12-03",
+          "document_sha256": "35667b3e198d5247f732025b46d3a21a798029eaf03b0594efeb16ec5b1955fd",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2055736",
+          "filing_line": 106,
+          "id": "fec:C00946111:2055736:23423373",
+          "recipient_as_reported": "Texans For Henry Cuellar Congressional Campaign",
+          "report_chain_root": 2055736,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2055736.fec",
+          "transaction_date": "2026-10-21",
+          "transaction_id": "23423373"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [],
+      "recipient_committee_id": "C00371302",
+      "status": "disbursement_only"
+    },
+    {
+      "amount_cents": 350000,
+      "authorized_candidate_ids": [
+        "H6FL09070"
+      ],
+      "comparisons": [
+        {
+          "disbursement_id": "fec:C00946111:2031402:23345078",
+          "receipt_id": "receipt:2024206:C00408534:AC13A60B696224C42913",
+          "receipt_minus_disbursement_days": 5
+        }
+      ],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "H6FL09070"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-10-19",
+          "document_sha256": "4a528d87bc738470494d0e21a377848dc407f4e81ab2793776aee855f518307e",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2031402",
+          "filing_line": 104,
+          "id": "fec:C00946111:2031402:23345078",
+          "recipient_as_reported": "Bilirakis For Congress",
+          "report_chain_root": 2031402,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2031402.fec",
+          "transaction_date": "2026-09-25",
+          "transaction_id": "23345078"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [
+        {
+          "candidate_ids": [
+            "H6FL09070"
+          ],
+          "cycle": 2026,
+          "document_sha256": "e4005ce2b962648dd6ec11a50d93223de7ced69a661da533b5a2e8e63d873eb0",
+          "filing_id": "2024206",
+          "filing_line": 270,
+          "id": "receipt:2024206:C00408534:AC13A60B696224C42913",
+          "retrieved_at": "2026-12-11T03:27:34.619060+00:00",
+          "schedule": "SA11C",
+          "source": "fec-receipts-anthropac-2026-2024206",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2024206.fec",
+          "transaction_date": "2026-09-30",
+          "transaction_id": "AC13A60B696224C42913"
+        }
+      ],
+      "recipient_committee_id": "C00408534",
+      "status": "different_day_pair"
+    },
+    {
+      "amount_cents": 500000,
+      "authorized_candidate_ids": [],
+      "comparisons": [],
+      "disbursements": [
+        {
+          "candidate_ids": [],
+          "cycle": 2026,
+          "disclosure_date": "2026-10-19",
+          "document_sha256": "4a528d87bc738470494d0e21a377848dc407f4e81ab2793776aee855f518307e",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2031402",
+          "filing_line": 119,
+          "id": "fec:C00946111:2031402:23345093",
+          "recipient_as_reported": "New Democrat Coalition Action Fund",
+          "report_chain_root": 2031402,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2031402.fec",
+          "transaction_date": "2026-09-25",
+          "transaction_id": "23345093"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [],
+      "recipient_committee_id": "C00409730",
+      "status": "disbursement_only"
+    },
+    {
+      "amount_cents": 250000,
+      "authorized_candidate_ids": [
+        "H8NY06048"
+      ],
+      "comparisons": [],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "H8NY06048"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-07-17",
+          "document_sha256": "3a736c2590e8c50f1840d484e4411e61fe7fd0c9e9d03512c6b9496cad1db2d1",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "1999114",
+          "filing_line": 95,
+          "id": "fec:C00946111:1999114:22735696",
+          "recipient_as_reported": "Friends For Gregory Meeks",
+          "report_chain_root": 1999114,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/1999114.fec",
+          "transaction_date": "2026-06-29",
+          "transaction_id": "22735696"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [],
+      "recipient_committee_id": "C00430991",
+      "status": "disbursement_only"
+    },
+    {
+      "amount_cents": 200000,
+      "authorized_candidate_ids": [
+        "H8CT04172"
+      ],
+      "comparisons": [
+        {
+          "disbursement_id": "fec:C00946111:2031402:23345121",
+          "receipt_id": "receipt:2023953:C00434191:25763880",
+          "receipt_minus_disbursement_days": 5
+        }
+      ],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "H8CT04172"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-10-19",
+          "document_sha256": "4a528d87bc738470494d0e21a377848dc407f4e81ab2793776aee855f518307e",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2031402",
+          "filing_line": 142,
+          "id": "fec:C00946111:2031402:23345121",
+          "recipient_as_reported": "Himes For Congress",
+          "report_chain_root": 2031402,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2031402.fec",
+          "transaction_date": "2026-09-25",
+          "transaction_id": "23345121"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [
+        {
+          "candidate_ids": [
+            "H8CT04172"
+          ],
+          "cycle": 2026,
+          "document_sha256": "42cd4ecb125fe6d54e211818a41d6c882451fe4c41161ac623f512a69b273869",
+          "filing_id": "2023953",
+          "filing_line": 460,
+          "id": "receipt:2023953:C00434191:25763880",
+          "retrieved_at": "2026-12-11T03:27:33.646028+00:00",
+          "schedule": "SA11C",
+          "source": "fec-receipts-anthropac-2026-2023953",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2023953.fec",
+          "transaction_date": "2026-09-30",
+          "transaction_id": "25763880"
+        }
+      ],
+      "recipient_committee_id": "C00434191",
+      "status": "different_day_pair"
+    },
+    {
+      "amount_cents": 350000,
+      "authorized_candidate_ids": [
+        "S2NM00088"
+      ],
+      "comparisons": [],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "S2NM00088"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-10-19",
+          "document_sha256": "4a528d87bc738470494d0e21a377848dc407f4e81ab2793776aee855f518307e",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2031402",
+          "filing_line": 132,
+          "id": "fec:C00946111:2031402:23345106",
+          "recipient_as_reported": "Martin Heinrich For Senate",
+          "report_chain_root": 2031402,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2031402.fec",
+          "transaction_date": "2026-09-25",
+          "transaction_id": "23345106"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [],
+      "recipient_committee_id": "C00434563",
+      "status": "disbursement_only"
+    },
+    {
+      "amount_cents": 250000,
+      "authorized_candidate_ids": [
+        "S6VA00093"
+      ],
+      "comparisons": [
+        {
+          "disbursement_id": "fec:C00946111:2007147:22761047",
+          "receipt_id": "receipt:2026770:C00438713:8176897",
+          "receipt_minus_disbursement_days": 14
+        }
+      ],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "S6VA00093"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-08-18",
+          "document_sha256": "c218914bd2d624208f73b474bd72ac4a639b4970063217fef5c5214a79eb9a83",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2007147",
+          "filing_line": 106,
+          "id": "fec:C00946111:2007147:22761047",
+          "recipient_as_reported": "Friends Of Mark Warner",
+          "report_chain_root": 2007147,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2007147.fec",
+          "transaction_date": "2026-07-07",
+          "transaction_id": "22761047"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [
+        {
+          "candidate_ids": [
+            "S6VA00093"
+          ],
+          "cycle": 2026,
+          "document_sha256": "5f0ac10bef1d9ebe5df77e8861e544ed052820d088b912607f497fc5407ac3a6",
+          "filing_id": "2026770",
+          "filing_line": 17259,
+          "id": "receipt:2026770:C00438713:8176897",
+          "retrieved_at": "2026-12-11T03:27:42.188209+00:00",
+          "schedule": "SA11C",
+          "source": "fec-receipts-anthropac-2026-2026770",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2026770.fec",
+          "transaction_date": "2026-07-21",
+          "transaction_id": "8176897"
+        }
+      ],
+      "recipient_committee_id": "C00438713",
+      "status": "different_day_pair"
+    },
+    {
+      "amount_cents": 400000,
+      "authorized_candidate_ids": [],
+      "comparisons": [],
+      "disbursements": [
+        {
+          "candidate_ids": [],
+          "cycle": 2026,
+          "disclosure_date": "2026-08-18",
+          "document_sha256": "c218914bd2d624208f73b474bd72ac4a639b4970063217fef5c5214a79eb9a83",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2007147",
+          "filing_line": 104,
+          "id": "fec:C00946111:2007147:22761041",
+          "recipient_as_reported": "American Security PAC",
+          "report_chain_root": 2007147,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2007147.fec",
+          "transaction_date": "2026-07-07",
+          "transaction_id": "22761041"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [],
+      "recipient_committee_id": "C00439521",
+      "status": "disbursement_only"
+    },
+    {
+      "amount_cents": -250000,
+      "authorized_candidate_ids": [
+        "S8ID00092"
+      ],
+      "comparisons": [],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "S8ID00092"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-09-18",
+          "document_sha256": "921ff5554c70fc55d51944eb3da0532ab91368f02c0333f569e1807a7659c8da",
+          "documented_purpose": "Void - 8/6/2026 Contribution",
+          "filing_id": "2013792",
+          "filing_line": 114,
+          "id": "fec:C00946111:2013792:23213613",
+          "recipient_as_reported": "Jim Risch For U.S. Senate Committee",
+          "report_chain_root": 2013792,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2013792.fec",
+          "transaction_date": "2026-08-27",
+          "transaction_id": "23213613"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [],
+      "recipient_committee_id": "C00440362",
+      "status": "disbursement_only"
+    },
+    {
+      "amount_cents": 250000,
+      "authorized_candidate_ids": [
+        "S8ID00092"
+      ],
+      "comparisons": [],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "S8ID00092"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-09-18",
+          "document_sha256": "921ff5554c70fc55d51944eb3da0532ab91368f02c0333f569e1807a7659c8da",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2013792",
+          "filing_line": 104,
+          "id": "fec:C00946111:2013792:23134227",
+          "recipient_as_reported": "Jim Risch For U.S. Senate Committee",
+          "report_chain_root": 2013792,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2013792.fec",
+          "transaction_date": "2026-08-06",
+          "transaction_id": "23134227"
+        },
+        {
+          "candidate_ids": [
+            "S8ID00092"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-09-18",
+          "document_sha256": "921ff5554c70fc55d51944eb3da0532ab91368f02c0333f569e1807a7659c8da",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2013792",
+          "filing_line": 115,
+          "id": "fec:C00946111:2013792:23213614",
+          "recipient_as_reported": "Jim Risch For U.S. Senate Committee",
+          "report_chain_root": 2013792,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2013792.fec",
+          "transaction_date": "2026-08-27",
+          "transaction_id": "23213614"
+        },
+        {
+          "candidate_ids": [
+            "S8ID00092"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-10-19",
+          "document_sha256": "4a528d87bc738470494d0e21a377848dc407f4e81ab2793776aee855f518307e",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2031402",
+          "filing_line": 164,
+          "id": "fec:C00946111:2031402:23411995",
+          "recipient_as_reported": "Jim Risch For U.S. Senate Committee",
+          "report_chain_root": 2031402,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2031402.fec",
+          "transaction_date": "2026-09-30",
+          "transaction_id": "23411995"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [],
+      "recipient_committee_id": "C00440362",
+      "status": "disbursement_only"
+    },
+    {
+      "amount_cents": 100000,
+      "authorized_candidate_ids": [
+        "H8VA01147"
+      ],
+      "comparisons": [],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "H8VA01147"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-09-18",
+          "document_sha256": "921ff5554c70fc55d51944eb3da0532ab91368f02c0333f569e1807a7659c8da",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2013792",
+          "filing_line": 95,
+          "id": "fec:C00946111:2013792:23134193",
+          "recipient_as_reported": "Rob Wittman For Congress",
+          "report_chain_root": 2013792,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2013792.fec",
+          "transaction_date": "2026-08-06",
+          "transaction_id": "23134193"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [],
+      "recipient_committee_id": "C00441014",
+      "status": "disbursement_only"
+    },
+    {
+      "amount_cents": 250000,
+      "authorized_candidate_ids": [
+        "H8VA01147"
+      ],
+      "comparisons": [],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "H8VA01147"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-10-19",
+          "document_sha256": "4a528d87bc738470494d0e21a377848dc407f4e81ab2793776aee855f518307e",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2031402",
+          "filing_line": 113,
+          "id": "fec:C00946111:2031402:23345087",
+          "recipient_as_reported": "Rob Wittman For Congress",
+          "report_chain_root": 2031402,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2031402.fec",
+          "transaction_date": "2026-09-25",
+          "transaction_id": "23345087"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [],
+      "recipient_committee_id": "C00441014",
+      "status": "disbursement_only"
+    },
+    {
+      "amount_cents": 350000,
+      "authorized_candidate_ids": [
+        "S0NM00058"
+      ],
+      "comparisons": [],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "S0NM00058"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-10-19",
+          "document_sha256": "4a528d87bc738470494d0e21a377848dc407f4e81ab2793776aee855f518307e",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2031402",
+          "filing_line": 124,
+          "id": "fec:C00946111:2031402:23345098",
+          "recipient_as_reported": "People For Ben",
+          "report_chain_root": 2031402,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2031402.fec",
+          "transaction_date": "2026-09-25",
+          "transaction_id": "23345098"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [],
+      "recipient_committee_id": "C00443689",
+      "status": "disbursement_only"
+    },
+    {
+      "amount_cents": 350000,
+      "authorized_candidate_ids": [
+        "H8KY02031"
+      ],
+      "comparisons": [
+        {
+          "disbursement_id": "fec:C00946111:2013792:23136885",
+          "receipt_id": "receipt:2027623:C00445023:A-143415",
+          "receipt_minus_disbursement_days": 12
+        }
+      ],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "H8KY02031"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-09-18",
+          "document_sha256": "921ff5554c70fc55d51944eb3da0532ab91368f02c0333f569e1807a7659c8da",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2013792",
+          "filing_line": 107,
+          "id": "fec:C00946111:2013792:23136885",
+          "recipient_as_reported": "Guthrie For Congress",
+          "report_chain_root": 2013792,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2013792.fec",
+          "transaction_date": "2026-08-06",
+          "transaction_id": "23136885"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [
+        {
+          "candidate_ids": [
+            "H8KY02031"
+          ],
+          "cycle": 2026,
+          "document_sha256": "25d1d1f13ad2b586e5b3fda07f9d09e0466005407f093cd85b066046390aa79f",
+          "filing_id": "2027623",
+          "filing_line": 141,
+          "id": "receipt:2027623:C00445023:A-143415",
+          "retrieved_at": "2026-12-11T03:27:43.648916+00:00",
+          "schedule": "SA11C",
+          "source": "fec-receipts-anthropac-2026-2027623",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2027623.fec",
+          "transaction_date": "2026-08-18",
+          "transaction_id": "A-143415"
+        }
+      ],
+      "recipient_committee_id": "C00445023",
+      "status": "different_day_pair"
+    },
+    {
+      "amount_cents": 100000,
+      "authorized_candidate_ids": [
+        "H0MI02094"
+      ],
+      "comparisons": [],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "H0MI02094"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-10-19",
+          "document_sha256": "4a528d87bc738470494d0e21a377848dc407f4e81ab2793776aee855f518307e",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2031402",
+          "filing_line": 148,
+          "id": "fec:C00946111:2031402:23350796",
+          "recipient_as_reported": "Huizenga For Congress",
+          "report_chain_root": 2031402,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2031402.fec",
+          "transaction_date": "2026-09-30",
+          "transaction_id": "23350796"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [],
+      "recipient_committee_id": "C00459297",
+      "status": "disbursement_only"
+    },
+    {
+      "amount_cents": 250000,
+      "authorized_candidate_ids": [
+        "H0MI02094"
+      ],
+      "comparisons": [
+        {
+          "disbursement_id": "fec:C00946111:1999114:22735685",
+          "receipt_id": "receipt:2003741:C00459297:A052EF585E7EC419A833",
+          "receipt_minus_disbursement_days": 16
+        }
+      ],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "H0MI02094"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-07-17",
+          "document_sha256": "3a736c2590e8c50f1840d484e4411e61fe7fd0c9e9d03512c6b9496cad1db2d1",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "1999114",
+          "filing_line": 87,
+          "id": "fec:C00946111:1999114:22735685",
+          "recipient_as_reported": "Huizenga For Congress",
+          "report_chain_root": 1999114,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/1999114.fec",
+          "transaction_date": "2026-06-29",
+          "transaction_id": "22735685"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [
+        {
+          "candidate_ids": [
+            "H0MI02094"
+          ],
+          "cycle": 2026,
+          "document_sha256": "3eee021ee971041e6186f7d84098b1e0c6c9bb807594794807a095168a7962f8",
+          "filing_id": "2003741",
+          "filing_line": 340,
+          "id": "receipt:2003741:C00459297:A052EF585E7EC419A833",
+          "retrieved_at": "2026-12-11T03:27:31.290461+00:00",
+          "schedule": "SA11C",
+          "source": "fec-receipts-anthropac-2026-2003741",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2003741.fec",
+          "transaction_date": "2026-07-15",
+          "transaction_id": "A052EF585E7EC419A833"
+        }
+      ],
+      "recipient_committee_id": "C00459297",
+      "status": "different_day_pair"
+    },
+    {
+      "amount_cents": 150000,
+      "authorized_candidate_ids": [
+        "H0CA03078"
+      ],
+      "comparisons": [
+        {
+          "disbursement_id": "fec:C00946111:2031402:23350798",
+          "receipt_id": "receipt:2023928:C00461061:29124885",
+          "receipt_minus_disbursement_days": 0
+        }
+      ],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "H0CA03078"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-10-19",
+          "document_sha256": "4a528d87bc738470494d0e21a377848dc407f4e81ab2793776aee855f518307e",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2031402",
+          "filing_line": 150,
+          "id": "fec:C00946111:2031402:23350798",
+          "recipient_as_reported": "Bera For Congress",
+          "report_chain_root": 2031402,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2031402.fec",
+          "transaction_date": "2026-09-30",
+          "transaction_id": "23350798"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [
+        {
+          "candidate_ids": [
+            "H0CA03078"
+          ],
+          "cycle": 2026,
+          "document_sha256": "ea9eabda55c7a6da49b2eeefd3139405c2bb7ff0df9053e764f50e84516c6284",
+          "filing_id": "2023928",
+          "filing_line": 454,
+          "id": "receipt:2023928:C00461061:29124885",
+          "retrieved_at": "2026-12-11T03:27:33.354962+00:00",
+          "schedule": "SA11C",
+          "source": "fec-receipts-anthropac-2026-2023928",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2023928.fec",
+          "transaction_date": "2026-09-30",
+          "transaction_id": "29124885"
+        }
+      ],
+      "recipient_committee_id": "C00461061",
+      "status": "same_day_pair"
+    },
+    {
+      "amount_cents": 100000,
+      "authorized_candidate_ids": [
+        "H0AR01083"
+      ],
+      "comparisons": [
+        {
+          "disbursement_id": "fec:C00946111:2007147:22761031",
+          "receipt_id": "receipt:2051390:C00462374:SA11C.16593",
+          "receipt_minus_disbursement_days": 29
+        }
+      ],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "H0AR01083"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-08-18",
+          "document_sha256": "c218914bd2d624208f73b474bd72ac4a639b4970063217fef5c5214a79eb9a83",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2007147",
+          "filing_line": 100,
+          "id": "fec:C00946111:2007147:22761031",
+          "recipient_as_reported": "Crawford For Congress",
+          "report_chain_root": 2007147,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2007147.fec",
+          "transaction_date": "2026-07-07",
+          "transaction_id": "22761031"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [
+        {
+          "candidate_ids": [
+            "H0AR01083"
+          ],
+          "cycle": 2026,
+          "document_sha256": "6d376069e0dfedddcc6255a4a3d1b6e6c81bdce76e4b0abe6c6c0fc1d92f50e5",
+          "filing_id": "2051390",
+          "filing_line": 66,
+          "id": "receipt:2051390:C00462374:SA11C.16593",
+          "retrieved_at": "2026-12-11T03:27:45.591068+00:00",
+          "schedule": "SA11C",
+          "source": "fec-receipts-anthropac-2026-2051390",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2051390.fec",
+          "transaction_date": "2026-08-05",
+          "transaction_id": "SA11C.16593"
+        }
+      ],
+      "recipient_committee_id": "C00462374",
+      "status": "different_day_pair"
+    },
+    {
+      "amount_cents": 250000,
+      "authorized_candidate_ids": [
+        "S0DE00092"
+      ],
+      "comparisons": [
+        {
+          "disbursement_id": "fec:C00946111:2007147:22761033",
+          "receipt_id": "receipt:2010673:C00475392:25368385",
+          "receipt_minus_disbursement_days": 17
+        }
+      ],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "S0DE00092"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-08-18",
+          "document_sha256": "c218914bd2d624208f73b474bd72ac4a639b4970063217fef5c5214a79eb9a83",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2007147",
+          "filing_line": 101,
+          "id": "fec:C00946111:2007147:22761033",
+          "recipient_as_reported": "Chris Coons For Delaware",
+          "report_chain_root": 2007147,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2007147.fec",
+          "transaction_date": "2026-07-07",
+          "transaction_id": "22761033"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [
+        {
+          "candidate_ids": [
+            "S0DE00092"
+          ],
+          "cycle": 2026,
+          "document_sha256": "8d6cf54edd9a637374999efb7b9bb1229a4e15761bea4867f6cef5bdfbe0bd6f",
+          "filing_id": "2010673",
+          "filing_line": 556,
+          "id": "receipt:2010673:C00475392:25368385",
+          "retrieved_at": "2026-12-11T03:27:32.268837+00:00",
+          "schedule": "SA11C",
+          "source": "fec-receipts-anthropac-2026-2010673",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2010673.fec",
+          "transaction_date": "2026-07-24",
+          "transaction_id": "25368385"
+        }
+      ],
+      "recipient_committee_id": "C00475392",
+      "status": "different_day_pair"
+    },
+    {
+      "amount_cents": 350000,
+      "authorized_candidate_ids": [],
+      "comparisons": [],
+      "disbursements": [
+        {
+          "candidate_ids": [],
+          "cycle": 2026,
+          "disclosure_date": "2026-09-18",
+          "document_sha256": "921ff5554c70fc55d51944eb3da0532ab91368f02c0333f569e1807a7659c8da",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2013792",
+          "filing_line": 108,
+          "id": "fec:C00946111:2013792:23212538",
+          "recipient_as_reported": "Wild and Wonderful PAC",
+          "report_chain_root": 2013792,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2013792.fec",
+          "transaction_date": "2026-08-25",
+          "transaction_id": "23212538"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [],
+      "recipient_committee_id": "C00489336",
+      "status": "disbursement_only"
+    },
+    {
+      "amount_cents": 350000,
+      "authorized_candidate_ids": [
+        "S0CT00177"
+      ],
+      "comparisons": [],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "S0CT00177"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-10-19",
+          "document_sha256": "4a528d87bc738470494d0e21a377848dc407f4e81ab2793776aee855f518307e",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2031402",
+          "filing_line": 127,
+          "id": "fec:C00946111:2031402:23345101",
+          "recipient_as_reported": "Blumenthal For Connecticut",
+          "report_chain_root": 2031402,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2031402.fec",
+          "transaction_date": "2026-09-25",
+          "transaction_id": "23345101"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [],
+      "recipient_committee_id": "C00492991",
+      "status": "disbursement_only"
+    },
+    {
+      "amount_cents": 250000,
+      "authorized_candidate_ids": [
+        "S4AR00103"
+      ],
+      "comparisons": [],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "S4AR00103"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-10-19",
+          "document_sha256": "4a528d87bc738470494d0e21a377848dc407f4e81ab2793776aee855f518307e",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2031402",
+          "filing_line": 160,
+          "id": "fec:C00946111:2031402:23350810",
+          "recipient_as_reported": "Cotton For Senate, Inc.",
+          "report_chain_root": 2031402,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2031402.fec",
+          "transaction_date": "2026-09-30",
+          "transaction_id": "23350810"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [],
+      "recipient_committee_id": "C00499988",
+      "status": "disbursement_only"
+    },
+    {
+      "amount_cents": 125000,
+      "authorized_candidate_ids": [
+        "H2CA36439"
+      ],
+      "comparisons": [],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "H2CA36439"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-10-19",
+          "document_sha256": "4a528d87bc738470494d0e21a377848dc407f4e81ab2793776aee855f518307e",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2031402",
+          "filing_line": 145,
+          "id": "fec:C00946111:2031402:23345124",
+          "recipient_as_reported": "Dr. Raul Ruiz For Congress",
+          "report_chain_root": 2031402,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2031402.fec",
+          "transaction_date": "2026-09-25",
+          "transaction_id": "23345124"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [],
+      "recipient_committee_id": "C00502575",
+      "status": "disbursement_only"
+    },
+    {
+      "amount_cents": 250000,
+      "authorized_candidate_ids": [
+        "H2NC08185"
+      ],
+      "comparisons": [
+        {
+          "disbursement_id": "fec:C00946111:2031402:23350806",
+          "receipt_id": "receipt:2024690:C00504522:A9E9F0D0981DE4BF481C",
+          "receipt_minus_disbursement_days": 0
+        }
+      ],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "H2NC08185"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-10-19",
+          "document_sha256": "4a528d87bc738470494d0e21a377848dc407f4e81ab2793776aee855f518307e",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2031402",
+          "filing_line": 156,
+          "id": "fec:C00946111:2031402:23350806",
+          "recipient_as_reported": "Hudson For Congress",
+          "report_chain_root": 2031402,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2031402.fec",
+          "transaction_date": "2026-09-30",
+          "transaction_id": "23350806"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [
+        {
+          "candidate_ids": [
+            "H2NC08185"
+          ],
+          "cycle": 2026,
+          "document_sha256": "473b01494e17cd04e843434133d370eb752cc21ed01e1e4e892324b4ff1f466b",
+          "filing_id": "2024690",
+          "filing_line": 2819,
+          "id": "receipt:2024690:C00504522:A9E9F0D0981DE4BF481C",
+          "retrieved_at": "2026-12-11T03:27:36.740561+00:00",
+          "schedule": "SA11C",
+          "source": "fec-receipts-anthropac-2026-2024690",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2024690.fec",
+          "transaction_date": "2026-09-30",
+          "transaction_id": "A9E9F0D0981DE4BF481C"
+        }
+      ],
+      "recipient_committee_id": "C00504522",
+      "status": "same_day_pair"
+    },
+    {
+      "amount_cents": 100000,
+      "authorized_candidate_ids": [
+        "S8ND00120"
+      ],
+      "comparisons": [],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "S8ND00120"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-08-18",
+          "document_sha256": "c218914bd2d624208f73b474bd72ac4a639b4970063217fef5c5214a79eb9a83",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2007147",
+          "filing_line": 105,
+          "id": "fec:C00946111:2007147:22761044",
+          "recipient_as_reported": "Cramer For Senate",
+          "report_chain_root": 2007147,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2007147.fec",
+          "transaction_date": "2026-07-07",
+          "transaction_id": "22761044"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [],
+      "recipient_committee_id": "C00504704",
+      "status": "disbursement_only"
+    },
+    {
+      "amount_cents": 500000,
+      "authorized_candidate_ids": [],
+      "comparisons": [],
+      "disbursements": [
+        {
+          "candidate_ids": [],
+          "cycle": 2026,
+          "disclosure_date": "2026-07-17",
+          "document_sha256": "3a736c2590e8c50f1840d484e4411e61fe7fd0c9e9d03512c6b9496cad1db2d1",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "1999114",
+          "filing_line": 94,
+          "id": "fec:C00946111:1999114:22735695",
+          "recipient_as_reported": "Aspire PAC",
+          "report_chain_root": 1999114,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/1999114.fec",
+          "transaction_date": "2026-06-29",
+          "transaction_id": "22735695"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [],
+      "recipient_committee_id": "C00506907",
+      "status": "disbursement_only"
+    },
+    {
+      "amount_cents": 350000,
+      "authorized_candidate_ids": [
+        "H2CA31125"
+      ],
+      "comparisons": [
+        {
+          "disbursement_id": "fec:C00946111:2031402:23345117",
+          "receipt_id": "receipt:2025847:C00510461:25767329",
+          "receipt_minus_disbursement_days": 5
+        }
+      ],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "H2CA31125"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-10-19",
+          "document_sha256": "4a528d87bc738470494d0e21a377848dc407f4e81ab2793776aee855f518307e",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2031402",
+          "filing_line": 140,
+          "id": "fec:C00946111:2031402:23345117",
+          "recipient_as_reported": "Pete Aguilar For Congress",
+          "report_chain_root": 2031402,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2031402.fec",
+          "transaction_date": "2026-09-25",
+          "transaction_id": "23345117"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [
+        {
+          "candidate_ids": [
+            "H2CA31125"
+          ],
+          "cycle": 2026,
+          "document_sha256": "a076ced0204d45d8e1aae42c1193e4a1e53a4e259faa7d08f15cc203fa39359e",
+          "filing_id": "2025847",
+          "filing_line": 1340,
+          "id": "receipt:2025847:C00510461:25767329",
+          "retrieved_at": "2026-12-11T03:27:41.236795+00:00",
+          "schedule": "SA11C",
+          "source": "fec-receipts-anthropac-2026-2025847",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2025847.fec",
+          "transaction_date": "2026-09-30",
+          "transaction_id": "25767329"
+        }
+      ],
+      "recipient_committee_id": "C00510461",
+      "status": "different_day_pair"
+    },
+    {
+      "amount_cents": -150000,
+      "authorized_candidate_ids": [
+        "S4SD00049"
+      ],
+      "comparisons": [],
+      "disbursements": [],
+      "payer_committee_id": "C00946111",
+      "receipts": [
+        {
+          "candidate_ids": [
+            "S4SD00049"
+          ],
+          "cycle": 2026,
+          "document_sha256": "4c9aedd1af2a1d56d67a14d0902d6656c883bcaff54852fb4695268a0e55ec8b",
+          "filing_id": "2026951",
+          "filing_line": 576,
+          "id": "receipt:2026951:C00532465:A61C800B285404E1C91E",
+          "retrieved_at": "2026-12-11T03:27:42.760134+00:00",
+          "schedule": "SA11C",
+          "source": "fec-receipts-anthropac-2026-2026951",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2026951.fec",
+          "transaction_date": "2026-07-09",
+          "transaction_id": "A61C800B285404E1C91E"
+        }
+      ],
+      "recipient_committee_id": "C00532465",
+      "status": "receipt_only"
+    },
+    {
+      "amount_cents": 150000,
+      "authorized_candidate_ids": [
+        "S4SD00049"
+      ],
+      "comparisons": [
+        {
+          "disbursement_id": "fec:C00946111:2007147:22761034",
+          "receipt_id": "receipt:1997215:C00532465:AF8EBB7FA00D34326892",
+          "receipt_minus_disbursement_days": -14
+        },
+        {
+          "disbursement_id": "fec:C00946111:2007147:22761034",
+          "receipt_id": "receipt:2026951:C00532465:AD74B48E00C3E4B3CA05",
+          "receipt_minus_disbursement_days": 15
+        }
+      ],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "S4SD00049"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-08-18",
+          "document_sha256": "c218914bd2d624208f73b474bd72ac4a639b4970063217fef5c5214a79eb9a83",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2007147",
+          "filing_line": 102,
+          "id": "fec:C00946111:2007147:22761034",
+          "recipient_as_reported": "Rounds For Senate",
+          "report_chain_root": 2007147,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2007147.fec",
+          "transaction_date": "2026-07-07",
+          "transaction_id": "22761034"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [
+        {
+          "candidate_ids": [
+            "S4SD00049"
+          ],
+          "cycle": 2026,
+          "document_sha256": "c6dc316332ae3ec6d0660061b7d7bcaac3ae50d2486335252262cfe55f853392",
+          "filing_id": "1997215",
+          "filing_line": 247,
+          "id": "receipt:1997215:C00532465:AF8EBB7FA00D34326892",
+          "retrieved_at": "2026-12-11T03:27:30.953253+00:00",
+          "schedule": "SA11C",
+          "source": "fec-receipts-anthropac-2026-1997215",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/1997215.fec",
+          "transaction_date": "2026-06-23",
+          "transaction_id": "AF8EBB7FA00D34326892"
+        },
+        {
+          "candidate_ids": [
+            "S4SD00049"
+          ],
+          "cycle": 2026,
+          "document_sha256": "4c9aedd1af2a1d56d67a14d0902d6656c883bcaff54852fb4695268a0e55ec8b",
+          "filing_id": "2026951",
+          "filing_line": 577,
+          "id": "receipt:2026951:C00532465:AD74B48E00C3E4B3CA05",
+          "retrieved_at": "2026-12-11T03:27:42.760134+00:00",
+          "schedule": "SA11C",
+          "source": "fec-receipts-anthropac-2026-2026951",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2026951.fec",
+          "transaction_date": "2026-07-22",
+          "transaction_id": "AD74B48E00C3E4B3CA05"
+        }
+      ],
+      "recipient_committee_id": "C00532465",
+      "status": "ambiguous"
+    },
+    {
+      "amount_cents": 350000,
+      "authorized_candidate_ids": [
+        "S4HI00136"
+      ],
+      "comparisons": [
+        {
+          "disbursement_id": "fec:C00946111:2013792:23134223",
+          "receipt_id": "receipt:2025087:C00540732:14777799",
+          "receipt_minus_disbursement_days": 12
+        }
+      ],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "S4HI00136"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-09-18",
+          "document_sha256": "921ff5554c70fc55d51944eb3da0532ab91368f02c0333f569e1807a7659c8da",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2013792",
+          "filing_line": 100,
+          "id": "fec:C00946111:2013792:23134223",
+          "recipient_as_reported": "Schatz For Senate",
+          "report_chain_root": 2013792,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2013792.fec",
+          "transaction_date": "2026-08-06",
+          "transaction_id": "23134223"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [
+        {
+          "candidate_ids": [
+            "S4HI00136"
+          ],
+          "cycle": 2026,
+          "document_sha256": "f194bc3b6e353adb4532d3bb9b1b61d76d838f6c068906b077598ded1dcb2de3",
+          "filing_id": "2025087",
+          "filing_line": 661,
+          "id": "receipt:2025087:C00540732:14777799",
+          "retrieved_at": "2026-12-11T03:27:39.422591+00:00",
+          "schedule": "SA11C",
+          "source": "fec-receipts-anthropac-2026-2025087",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2025087.fec",
+          "transaction_date": "2026-08-18",
+          "transaction_id": "14777799"
+        }
+      ],
+      "recipient_committee_id": "C00540732",
+      "status": "different_day_pair"
+    },
+    {
+      "amount_cents": -350000,
+      "authorized_candidate_ids": [
+        "H4MA05084"
+      ],
+      "comparisons": [],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "H4MA05084"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-12-03",
+          "document_sha256": "35667b3e198d5247f732025b46d3a21a798029eaf03b0594efeb16ec5b1955fd",
+          "documented_purpose": "Void - Katherine Clark For Congress",
+          "filing_id": "2055736",
+          "filing_line": 101,
+          "id": "fec:C00946111:2055736:23423367",
+          "recipient_as_reported": "Katherine Clark For Congress",
+          "report_chain_root": 2055736,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2055736.fec",
+          "transaction_date": "2026-10-21",
+          "transaction_id": "23423367"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [],
+      "recipient_committee_id": "C00541888",
+      "status": "disbursement_only"
+    },
+    {
+      "amount_cents": 350000,
+      "authorized_candidate_ids": [
+        "H4MA05084"
+      ],
+      "comparisons": [],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "H4MA05084"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-10-19",
+          "document_sha256": "4a528d87bc738470494d0e21a377848dc407f4e81ab2793776aee855f518307e",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2031402",
+          "filing_line": 116,
+          "id": "fec:C00946111:2031402:23345090",
+          "recipient_as_reported": "Katherine Clark For Congress",
+          "report_chain_root": 2031402,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2031402.fec",
+          "transaction_date": "2026-09-25",
+          "transaction_id": "23345090"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [],
+      "recipient_committee_id": "C00541888",
+      "status": "disbursement_only"
+    },
+    {
+      "amount_cents": 100000,
+      "authorized_candidate_ids": [
+        "H4MN06087"
+      ],
+      "comparisons": [],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "H4MN06087"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-09-18",
+          "document_sha256": "921ff5554c70fc55d51944eb3da0532ab91368f02c0333f569e1807a7659c8da",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2013792",
+          "filing_line": 92,
+          "id": "fec:C00946111:2013792:23134114",
+          "recipient_as_reported": "Emmer For Congress",
+          "report_chain_root": 2013792,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2013792.fec",
+          "transaction_date": "2026-08-06",
+          "transaction_id": "23134114"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [],
+      "recipient_committee_id": "C00545749",
+      "status": "disbursement_only"
+    },
+    {
+      "amount_cents": 250000,
+      "authorized_candidate_ids": [
+        "H4MN06087"
+      ],
+      "comparisons": [
+        {
+          "disbursement_id": "fec:C00946111:2031402:23345076",
+          "receipt_id": "receipt:2025469:C00545749:SA11C.1709867",
+          "receipt_minus_disbursement_days": 5
+        }
+      ],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "H4MN06087"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-10-19",
+          "document_sha256": "4a528d87bc738470494d0e21a377848dc407f4e81ab2793776aee855f518307e",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2031402",
+          "filing_line": 102,
+          "id": "fec:C00946111:2031402:23345076",
+          "recipient_as_reported": "Emmer For Congress",
+          "report_chain_root": 2031402,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2031402.fec",
+          "transaction_date": "2026-09-25",
+          "transaction_id": "23345076"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [
+        {
+          "candidate_ids": [
+            "H4MN06087"
+          ],
+          "cycle": 2026,
+          "document_sha256": "4cec6175f31194013636412d43795ccbfdb75be2c96253668380511f762f5d84",
+          "filing_id": "2025469",
+          "filing_line": 5184,
+          "id": "receipt:2025469:C00545749:SA11C.1709867",
+          "retrieved_at": "2026-12-11T03:27:40.346260+00:00",
+          "schedule": "SA11C",
+          "source": "fec-receipts-anthropac-2026-2025469",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2025469.fec",
+          "transaction_date": "2026-09-30",
+          "transaction_id": "SA11C.1709867"
+        }
+      ],
+      "recipient_committee_id": "C00545749",
+      "status": "different_day_pair"
+    },
+    {
+      "amount_cents": 350000,
+      "authorized_candidate_ids": [
+        "H4CA33119"
+      ],
+      "comparisons": [],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "H4CA33119"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-10-19",
+          "document_sha256": "4a528d87bc738470494d0e21a377848dc407f4e81ab2793776aee855f518307e",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2031402",
+          "filing_line": 118,
+          "id": "fec:C00946111:2031402:23345092",
+          "recipient_as_reported": "Ted Lieu For Congress",
+          "report_chain_root": 2031402,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2031402.fec",
+          "transaction_date": "2026-09-25",
+          "transaction_id": "23345092"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [],
+      "recipient_committee_id": "C00556506",
+      "status": "disbursement_only"
+    },
+    {
+      "amount_cents": 150000,
+      "authorized_candidate_ids": [
+        "H6IL18088"
+      ],
+      "comparisons": [
+        {
+          "disbursement_id": "fec:C00946111:2031402:23350808",
+          "receipt_id": "receipt:2025216:C00575050:AF54B41C891B64F04B38",
+          "receipt_minus_disbursement_days": 0
+        }
+      ],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "H6IL18088"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-10-19",
+          "document_sha256": "4a528d87bc738470494d0e21a377848dc407f4e81ab2793776aee855f518307e",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2031402",
+          "filing_line": 158,
+          "id": "fec:C00946111:2031402:23350808",
+          "recipient_as_reported": "Lahood For Congress",
+          "report_chain_root": 2031402,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2031402.fec",
+          "transaction_date": "2026-09-30",
+          "transaction_id": "23350808"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [
+        {
+          "candidate_ids": [
+            "H6IL18088"
+          ],
+          "cycle": 2026,
+          "document_sha256": "79b326afbe6fc4469675bcc1dc04b7b920ca55bded4d063b13c5ddb9977a203e",
+          "filing_id": "2025216",
+          "filing_line": 169,
+          "id": "receipt:2025216:C00575050:AF54B41C891B64F04B38",
+          "retrieved_at": "2026-12-11T03:27:39.716137+00:00",
+          "schedule": "SA11C",
+          "source": "fec-receipts-anthropac-2026-2025216",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2025216.fec",
+          "transaction_date": "2026-09-30",
+          "transaction_id": "AF54B41C891B64F04B38"
+        }
+      ],
+      "recipient_committee_id": "C00575050",
+      "status": "same_day_pair"
+    },
+    {
+      "amount_cents": 250000,
+      "authorized_candidate_ids": [
+        "S4IN00196"
+      ],
+      "comparisons": [
+        {
+          "disbursement_id": "fec:C00946111:2013792:23212543",
+          "receipt_id": "receipt:2025003:C00577999:A53DE97AD8D1A4D8F930",
+          "receipt_minus_disbursement_days": 10
+        }
+      ],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "S4IN00196"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-09-18",
+          "document_sha256": "921ff5554c70fc55d51944eb3da0532ab91368f02c0333f569e1807a7659c8da",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2013792",
+          "filing_line": 110,
+          "id": "fec:C00946111:2013792:23212543",
+          "recipient_as_reported": "Banks For Senate",
+          "report_chain_root": 2013792,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2013792.fec",
+          "transaction_date": "2026-08-25",
+          "transaction_id": "23212543"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [
+        {
+          "candidate_ids": [
+            "S4IN00196"
+          ],
+          "cycle": 2026,
+          "document_sha256": "e381dc58c0813c8f6bc24ec1fc958c6dc50c310d18984db5fd22f8abc0da5f43",
+          "filing_id": "2025003",
+          "filing_line": 960,
+          "id": "receipt:2025003:C00577999:A53DE97AD8D1A4D8F930",
+          "retrieved_at": "2026-12-11T03:27:39.138827+00:00",
+          "schedule": "SA11C",
+          "source": "fec-receipts-anthropac-2026-2025003",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2025003.fec",
+          "transaction_date": "2026-09-04",
+          "transaction_id": "A53DE97AD8D1A4D8F930"
+        }
+      ],
+      "recipient_committee_id": "C00577999",
+      "status": "different_day_pair"
+    },
+    {
+      "amount_cents": -150000,
+      "authorized_candidate_ids": [
+        "H6CA20152"
+      ],
+      "comparisons": [],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "H6CA20152"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-12-03",
+          "document_sha256": "35667b3e198d5247f732025b46d3a21a798029eaf03b0594efeb16ec5b1955fd",
+          "documented_purpose": "Void - Jimmy Panetta For Congress",
+          "filing_id": "2055736",
+          "filing_line": 107,
+          "id": "fec:C00946111:2055736:23423374",
+          "recipient_as_reported": "Jimmy Panetta For Congress",
+          "report_chain_root": 2055736,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2055736.fec",
+          "transaction_date": "2026-10-21",
+          "transaction_id": "23423374"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [],
+      "recipient_committee_id": "C00592154",
+      "status": "disbursement_only"
+    },
+    {
+      "amount_cents": 150000,
+      "authorized_candidate_ids": [
+        "H6CA20152"
+      ],
+      "comparisons": [],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "H6CA20152"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-10-19",
+          "document_sha256": "4a528d87bc738470494d0e21a377848dc407f4e81ab2793776aee855f518307e",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2031402",
+          "filing_line": 163,
+          "id": "fec:C00946111:2031402:23350813",
+          "recipient_as_reported": "Jimmy Panetta For Congress",
+          "report_chain_root": 2031402,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2031402.fec",
+          "transaction_date": "2026-09-30",
+          "transaction_id": "23350813"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [],
+      "recipient_committee_id": "C00592154",
+      "status": "disbursement_only"
+    },
+    {
+      "amount_cents": 150000,
+      "authorized_candidate_ids": [
+        "H6TX15162"
+      ],
+      "comparisons": [
+        {
+          "disbursement_id": "fec:C00946111:2031402:23350801",
+          "receipt_id": "receipt:2027443:C00592659:25861021",
+          "receipt_minus_disbursement_days": 0
+        }
+      ],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "H6TX15162"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-10-19",
+          "document_sha256": "4a528d87bc738470494d0e21a377848dc407f4e81ab2793776aee855f518307e",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2031402",
+          "filing_line": 153,
+          "id": "fec:C00946111:2031402:23350801",
+          "recipient_as_reported": "Vicente Gonzalez For Congress",
+          "report_chain_root": 2031402,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2031402.fec",
+          "transaction_date": "2026-09-30",
+          "transaction_id": "23350801"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [
+        {
+          "candidate_ids": [
+            "H6TX15162"
+          ],
+          "cycle": 2026,
+          "document_sha256": "9fb3428020869d17b2441232e727bf0560ff7b364e6b2780b31d1a6a814e59ae",
+          "filing_id": "2027443",
+          "filing_line": 1321,
+          "id": "receipt:2027443:C00592659:25861021",
+          "retrieved_at": "2026-12-11T03:27:43.368253+00:00",
+          "schedule": "SA11C",
+          "source": "fec-receipts-anthropac-2026-2027443",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2027443.fec",
+          "transaction_date": "2026-09-30",
+          "transaction_id": "25861021"
+        }
+      ],
+      "recipient_committee_id": "C00592659",
+      "status": "same_day_pair"
+    },
+    {
+      "amount_cents": 250000,
+      "authorized_candidate_ids": [
+        "S2NC00505"
+      ],
+      "comparisons": [
+        {
+          "disbursement_id": "fec:C00946111:2031402:23345096",
+          "receipt_id": "receipt:2024687:C00614776:AD07C183F5A104906A14",
+          "receipt_minus_disbursement_days": 5
+        }
+      ],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "S2NC00505"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-10-19",
+          "document_sha256": "4a528d87bc738470494d0e21a377848dc407f4e81ab2793776aee855f518307e",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2031402",
+          "filing_line": 122,
+          "id": "fec:C00946111:2031402:23345096",
+          "recipient_as_reported": "Ted Budd For Senate",
+          "report_chain_root": 2031402,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2031402.fec",
+          "transaction_date": "2026-09-25",
+          "transaction_id": "23345096"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [
+        {
+          "candidate_ids": [
+            "S2NC00505"
+          ],
+          "cycle": 2026,
+          "document_sha256": "56e3391a96654be5c467171720ef4e59f331d23fb901aa915d40d02536a4bf10",
+          "filing_id": "2024687",
+          "filing_line": 1615,
+          "id": "receipt:2024687:C00614776:AD07C183F5A104906A14",
+          "retrieved_at": "2026-12-11T03:27:36.444558+00:00",
+          "schedule": "SA11C",
+          "source": "fec-receipts-anthropac-2026-2024687",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2024687.fec",
+          "transaction_date": "2026-09-30",
+          "transaction_id": "AD07C183F5A104906A14"
+        }
+      ],
+      "recipient_committee_id": "C00614776",
+      "status": "different_day_pair"
+    },
+    {
+      "amount_cents": 150000,
+      "authorized_candidate_ids": [],
+      "comparisons": [],
+      "disbursements": [
+        {
+          "candidate_ids": [],
+          "cycle": 2026,
+          "disclosure_date": "2026-10-19",
+          "document_sha256": "4a528d87bc738470494d0e21a377848dc407f4e81ab2793776aee855f518307e",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2031402",
+          "filing_line": 155,
+          "id": "fec:C00946111:2031402:23350805",
+          "recipient_as_reported": "In the Arena PAC",
+          "report_chain_root": 2031402,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2031402.fec",
+          "transaction_date": "2026-09-30",
+          "transaction_id": "23350805"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [],
+      "recipient_committee_id": "C00623512",
+      "status": "disbursement_only"
+    },
+    {
+      "amount_cents": 250000,
+      "authorized_candidate_ids": [
+        "H6FL18097"
+      ],
+      "comparisons": [
+        {
+          "disbursement_id": "fec:C00946111:2007147:22785513",
+          "receipt_id": "receipt:2004593:C00632257:SA11C.693468",
+          "receipt_minus_disbursement_days": 22
+        }
+      ],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "H6FL18097"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-08-18",
+          "document_sha256": "c218914bd2d624208f73b474bd72ac4a639b4970063217fef5c5214a79eb9a83",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2007147",
+          "filing_line": 107,
+          "id": "fec:C00946111:2007147:22785513",
+          "recipient_as_reported": "Mast For Congress",
+          "report_chain_root": 2007147,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2007147.fec",
+          "transaction_date": "2026-07-07",
+          "transaction_id": "22785513"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [
+        {
+          "candidate_ids": [
+            "H6FL18097"
+          ],
+          "cycle": 2026,
+          "document_sha256": "5a96766612c5c5539164e7f5b7e17d3e4938c6d559b28101337d22ad3bb83fb0",
+          "filing_id": "2004593",
+          "filing_line": 956,
+          "id": "receipt:2004593:C00632257:SA11C.693468",
+          "retrieved_at": "2026-12-11T03:27:31.590491+00:00",
+          "schedule": "SA11C",
+          "source": "fec-receipts-anthropac-2026-2004593",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2004593.fec",
+          "transaction_date": "2026-07-29",
+          "transaction_id": "SA11C.693468"
+        }
+      ],
+      "recipient_committee_id": "C00632257",
+      "status": "different_day_pair"
+    },
+    {
+      "amount_cents": 125000,
+      "authorized_candidate_ids": [
+        "H6NV04020"
+      ],
+      "comparisons": [],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "H6NV04020"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-12-03",
+          "document_sha256": "35667b3e198d5247f732025b46d3a21a798029eaf03b0594efeb16ec5b1955fd",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2055736",
+          "filing_line": 109,
+          "id": "fec:C00946111:2055736:23423377",
+          "recipient_as_reported": "Susie Lee For Congress",
+          "report_chain_root": 2055736,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2055736.fec",
+          "transaction_date": "2026-10-21",
+          "transaction_id": "23423377"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [],
+      "recipient_committee_id": "C00655613",
+      "status": "disbursement_only"
+    },
+    {
+      "amount_cents": 350000,
+      "authorized_candidate_ids": [
+        "H8PA18199"
+      ],
+      "comparisons": [
+        {
+          "disbursement_id": "fec:C00946111:2031402:23345082",
+          "receipt_id": "receipt:2024730:C00657833:A674F809242474E9BAFF",
+          "receipt_minus_disbursement_days": 5
+        }
+      ],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "H8PA18199"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-10-19",
+          "document_sha256": "4a528d87bc738470494d0e21a377848dc407f4e81ab2793776aee855f518307e",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2031402",
+          "filing_line": 108,
+          "id": "fec:C00946111:2031402:23345082",
+          "recipient_as_reported": "Guy For Congress",
+          "report_chain_root": 2031402,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2031402.fec",
+          "transaction_date": "2026-09-25",
+          "transaction_id": "23345082"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [
+        {
+          "candidate_ids": [
+            "H8PA18199"
+          ],
+          "cycle": 2026,
+          "document_sha256": "7a152bad73f69bac2837869df38539fa82329384e53917059b9da2e0f1ca551f",
+          "filing_id": "2024730",
+          "filing_line": 15061,
+          "id": "receipt:2024730:C00657833:A674F809242474E9BAFF",
+          "retrieved_at": "2026-12-11T03:27:37.373770+00:00",
+          "schedule": "SA11C",
+          "source": "fec-receipts-anthropac-2026-2024730",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2024730.fec",
+          "transaction_date": "2026-09-30",
+          "transaction_id": "A674F809242474E9BAFF"
+        }
+      ],
+      "recipient_committee_id": "C00657833",
+      "status": "different_day_pair"
+    },
+    {
+      "amount_cents": 100000,
+      "authorized_candidate_ids": [
+        "H8TX05144"
+      ],
+      "comparisons": [
+        {
+          "disbursement_id": "fec:C00946111:2031402:23345112",
+          "receipt_id": "receipt:2024648:C00662601:AF0C3EB48B0DA42AE8E8",
+          "receipt_minus_disbursement_days": 5
+        }
+      ],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "H8TX05144"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-10-19",
+          "document_sha256": "4a528d87bc738470494d0e21a377848dc407f4e81ab2793776aee855f518307e",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2031402",
+          "filing_line": 136,
+          "id": "fec:C00946111:2031402:23345112",
+          "recipient_as_reported": "Lance Gooden For Congress Committee",
+          "report_chain_root": 2031402,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2031402.fec",
+          "transaction_date": "2026-09-25",
+          "transaction_id": "23345112"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [
+        {
+          "candidate_ids": [
+            "H8TX05144"
+          ],
+          "cycle": 2026,
+          "document_sha256": "5b1c76c3eb86d3ecd5d87fad26af60959f79981701ee43dee2bd4a4eea407034",
+          "filing_id": "2024648",
+          "filing_line": 49,
+          "id": "receipt:2024648:C00662601:AF0C3EB48B0DA42AE8E8",
+          "retrieved_at": "2026-12-11T03:27:36.152803+00:00",
+          "schedule": "SA11C",
+          "source": "fec-receipts-anthropac-2026-2024648",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2024648.fec",
+          "transaction_date": "2026-09-30",
+          "transaction_id": "AF0C3EB48B0DA42AE8E8"
+        }
+      ],
+      "recipient_committee_id": "C00662601",
+      "status": "different_day_pair"
+    },
+    {
+      "amount_cents": 100000,
+      "authorized_candidate_ids": [
+        "H8OH12180"
+      ],
+      "comparisons": [
+        {
+          "disbursement_id": "fec:C00946111:2013792:23212545",
+          "receipt_id": "receipt:2024705:C00662650:A66CD9E91770B4236B01",
+          "receipt_minus_disbursement_days": 9
+        }
+      ],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "H8OH12180"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-09-18",
+          "document_sha256": "921ff5554c70fc55d51944eb3da0532ab91368f02c0333f569e1807a7659c8da",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2013792",
+          "filing_line": 112,
+          "id": "fec:C00946111:2013792:23212545",
+          "recipient_as_reported": "Balderson For Congress",
+          "report_chain_root": 2013792,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2013792.fec",
+          "transaction_date": "2026-08-25",
+          "transaction_id": "23212545"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [
+        {
+          "candidate_ids": [
+            "H8OH12180"
+          ],
+          "cycle": 2026,
+          "document_sha256": "c61f988cd0587ab88de53a247bd06222f3b86dbc78129d0540fbb01759ee9fef",
+          "filing_id": "2024705",
+          "filing_line": 264,
+          "id": "receipt:2024705:C00662650:A66CD9E91770B4236B01",
+          "retrieved_at": "2026-12-11T03:27:37.024227+00:00",
+          "schedule": "SA11C",
+          "source": "fec-receipts-anthropac-2026-2024705",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2024705.fec",
+          "transaction_date": "2026-09-03",
+          "transaction_id": "A66CD9E91770B4236B01"
+        }
+      ],
+      "recipient_committee_id": "C00662650",
+      "status": "different_day_pair"
+    },
+    {
+      "amount_cents": 250000,
+      "authorized_candidate_ids": [
+        "H8OH12180"
+      ],
+      "comparisons": [
+        {
+          "disbursement_id": "fec:C00946111:2013792:23134219",
+          "receipt_id": "receipt:2024705:C00662650:A2188D2198BE74B658EC",
+          "receipt_minus_disbursement_days": 42
+        }
+      ],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "H8OH12180"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-09-18",
+          "document_sha256": "921ff5554c70fc55d51944eb3da0532ab91368f02c0333f569e1807a7659c8da",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2013792",
+          "filing_line": 98,
+          "id": "fec:C00946111:2013792:23134219",
+          "recipient_as_reported": "Balderson For Congress",
+          "report_chain_root": 2013792,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2013792.fec",
+          "transaction_date": "2026-08-06",
+          "transaction_id": "23134219"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [
+        {
+          "candidate_ids": [
+            "H8OH12180"
+          ],
+          "cycle": 2026,
+          "document_sha256": "c61f988cd0587ab88de53a247bd06222f3b86dbc78129d0540fbb01759ee9fef",
+          "filing_id": "2024705",
+          "filing_line": 259,
+          "id": "receipt:2024705:C00662650:A2188D2198BE74B658EC",
+          "retrieved_at": "2026-12-11T03:27:37.024227+00:00",
+          "schedule": "SA11C",
+          "source": "fec-receipts-anthropac-2026-2024705",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2024705.fec",
+          "transaction_date": "2026-09-17",
+          "transaction_id": "A2188D2198BE74B658EC"
+        }
+      ],
+      "recipient_committee_id": "C00662650",
+      "status": "different_day_pair"
+    },
+    {
+      "amount_cents": 250000,
+      "authorized_candidate_ids": [
+        "S8FL00273"
+      ],
+      "comparisons": [],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "S8FL00273"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-10-19",
+          "document_sha256": "4a528d87bc738470494d0e21a377848dc407f4e81ab2793776aee855f518307e",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2031402",
+          "filing_line": 121,
+          "id": "fec:C00946111:2031402:23345095",
+          "recipient_as_reported": "Rick Scott For Florida",
+          "report_chain_root": 2031402,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2031402.fec",
+          "transaction_date": "2026-09-25",
+          "transaction_id": "23345095"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [],
+      "recipient_committee_id": "C00676965",
+      "status": "disbursement_only"
+    },
+    {
+      "amount_cents": 150000,
+      "authorized_candidate_ids": [],
+      "comparisons": [],
+      "disbursements": [
+        {
+          "candidate_ids": [],
+          "cycle": 2026,
+          "disclosure_date": "2026-12-03",
+          "document_sha256": "35667b3e198d5247f732025b46d3a21a798029eaf03b0594efeb16ec5b1955fd",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2055736",
+          "filing_line": 108,
+          "id": "fec:C00946111:2055736:23423375",
+          "recipient_as_reported": "Tried-And-True PAC",
+          "report_chain_root": 2055736,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2055736.fec",
+          "transaction_date": "2026-10-21",
+          "transaction_id": "23423375"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [],
+      "recipient_committee_id": "C00680132",
+      "status": "disbursement_only"
+    },
+    {
+      "amount_cents": 500000,
+      "authorized_candidate_ids": [],
+      "comparisons": [],
+      "disbursements": [
+        {
+          "candidate_ids": [],
+          "cycle": 2026,
+          "disclosure_date": "2026-07-17",
+          "document_sha256": "3a736c2590e8c50f1840d484e4411e61fe7fd0c9e9d03512c6b9496cad1db2d1",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "1999114",
+          "filing_line": 90,
+          "id": "fec:C00946111:1999114:22735691",
+          "recipient_as_reported": "Elect Democratic Women",
+          "report_chain_root": 1999114,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/1999114.fec",
+          "transaction_date": "2026-06-29",
+          "transaction_id": "22735691"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [],
+      "recipient_committee_id": "C00685297",
+      "status": "disbursement_only"
+    },
+    {
+      "amount_cents": 350000,
+      "authorized_candidate_ids": [
+        "S0AZ00350"
+      ],
+      "comparisons": [],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "S0AZ00350"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-10-19",
+          "document_sha256": "4a528d87bc738470494d0e21a377848dc407f4e81ab2793776aee855f518307e",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2031402",
+          "filing_line": 128,
+          "id": "fec:C00946111:2031402:23345102",
+          "recipient_as_reported": "Mark Kelly For Senate",
+          "report_chain_root": 2031402,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2031402.fec",
+          "transaction_date": "2026-09-25",
+          "transaction_id": "23345102"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [],
+      "recipient_committee_id": "C00696526",
+      "status": "disbursement_only"
+    },
+    {
+      "amount_cents": 200000,
+      "authorized_candidate_ids": [
+        "S0TN00169"
+      ],
+      "comparisons": [
+        {
+          "disbursement_id": "fec:C00946111:2031402:23345097",
+          "receipt_id": "receipt:2024564:C00718627:SA11C.497311",
+          "receipt_minus_disbursement_days": 5
+        }
+      ],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "S0TN00169"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-10-19",
+          "document_sha256": "4a528d87bc738470494d0e21a377848dc407f4e81ab2793776aee855f518307e",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2031402",
+          "filing_line": 123,
+          "id": "fec:C00946111:2031402:23345097",
+          "recipient_as_reported": "Team Hagerty",
+          "report_chain_root": 2031402,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2031402.fec",
+          "transaction_date": "2026-09-25",
+          "transaction_id": "23345097"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [
+        {
+          "candidate_ids": [
+            "S0TN00169"
+          ],
+          "cycle": 2026,
+          "document_sha256": "4f0a0d3174e59a0033751397a6c6ed9d26a7a98e5af2aa2074ffa8b71dcba747",
+          "filing_id": "2024564",
+          "filing_line": 8418,
+          "id": "receipt:2024564:C00718627:SA11C.497311",
+          "retrieved_at": "2026-12-11T03:27:35.566899+00:00",
+          "schedule": "SA11C",
+          "source": "fec-receipts-anthropac-2026-2024564",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2024564.fec",
+          "transaction_date": "2026-09-30",
+          "transaction_id": "SA11C.497311"
+        }
+      ],
+      "recipient_committee_id": "C00718627",
+      "status": "different_day_pair"
+    },
+    {
+      "amount_cents": 250000,
+      "authorized_candidate_ids": [
+        "H0TX11230"
+      ],
+      "comparisons": [],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "H0TX11230"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-10-19",
+          "document_sha256": "4a528d87bc738470494d0e21a377848dc407f4e81ab2793776aee855f518307e",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2031402",
+          "filing_line": 111,
+          "id": "fec:C00946111:2031402:23345085",
+          "recipient_as_reported": "August Pfluger For Congress",
+          "report_chain_root": 2031402,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2031402.fec",
+          "transaction_date": "2026-09-25",
+          "transaction_id": "23345085"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [],
+      "recipient_committee_id": "C00719294",
+      "status": "disbursement_only"
+    },
+    {
+      "amount_cents": 350000,
+      "authorized_candidate_ids": [
+        "H0CA08135"
+      ],
+      "comparisons": [],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "H0CA08135"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-07-17",
+          "document_sha256": "3a736c2590e8c50f1840d484e4411e61fe7fd0c9e9d03512c6b9496cad1db2d1",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "1999114",
+          "filing_line": 85,
+          "id": "fec:C00946111:1999114:22735683",
+          "recipient_as_reported": "Jay Obernolte For Congress",
+          "report_chain_root": 1999114,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/1999114.fec",
+          "transaction_date": "2026-06-29",
+          "transaction_id": "22735683"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [],
+      "recipient_committee_id": "C00720078",
+      "status": "disbursement_only"
+    },
+    {
+      "amount_cents": 100000,
+      "authorized_candidate_ids": [
+        "H0MI10287"
+      ],
+      "comparisons": [
+        {
+          "disbursement_id": "fec:C00946111:2013792:23134192",
+          "receipt_id": "receipt:2024865:C00726042:SA11C.179194",
+          "receipt_minus_disbursement_days": 19
+        }
+      ],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "H0MI10287"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-09-18",
+          "document_sha256": "921ff5554c70fc55d51944eb3da0532ab91368f02c0333f569e1807a7659c8da",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2013792",
+          "filing_line": 94,
+          "id": "fec:C00946111:2013792:23134192",
+          "recipient_as_reported": "Lisa McClain For Congress",
+          "report_chain_root": 2013792,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2013792.fec",
+          "transaction_date": "2026-08-06",
+          "transaction_id": "23134192"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [
+        {
+          "candidate_ids": [
+            "H0MI10287"
+          ],
+          "cycle": 2026,
+          "document_sha256": "15d0b199110c5a33decdaa5fd114bb88bd91a2969d3ea891f2335f298a492e8b",
+          "filing_id": "2024865",
+          "filing_line": 8094,
+          "id": "receipt:2024865:C00726042:SA11C.179194",
+          "retrieved_at": "2026-12-11T03:27:38.256770+00:00",
+          "schedule": "SA11C",
+          "source": "fec-receipts-anthropac-2026-2024865",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2024865.fec",
+          "transaction_date": "2026-08-25",
+          "transaction_id": "SA11C.179194"
+        }
+      ],
+      "recipient_committee_id": "C00726042",
+      "status": "different_day_pair"
+    },
+    {
+      "amount_cents": 250000,
+      "authorized_candidate_ids": [
+        "S0GA00559"
+      ],
+      "comparisons": [],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "S0GA00559"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-10-19",
+          "document_sha256": "4a528d87bc738470494d0e21a377848dc407f4e81ab2793776aee855f518307e",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2031402",
+          "filing_line": 130,
+          "id": "fec:C00946111:2031402:23345104",
+          "recipient_as_reported": "Warnock For Georgia",
+          "report_chain_root": 2031402,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2031402.fec",
+          "transaction_date": "2026-09-25",
+          "transaction_id": "23345104"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [],
+      "recipient_committee_id": "C00736876",
+      "status": "disbursement_only"
+    },
+    {
+      "amount_cents": 250000,
+      "authorized_candidate_ids": [
+        "H0FL15104"
+      ],
+      "comparisons": [
+        {
+          "disbursement_id": "fec:C00946111:2031402:23345086",
+          "receipt_id": "receipt:2060235:C00742247:SA11C.179899188",
+          "receipt_minus_disbursement_days": 5
+        }
+      ],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "H0FL15104"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-10-19",
+          "document_sha256": "4a528d87bc738470494d0e21a377848dc407f4e81ab2793776aee855f518307e",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2031402",
+          "filing_line": 112,
+          "id": "fec:C00946111:2031402:23345086",
+          "recipient_as_reported": "Scott Franklin For Congress",
+          "report_chain_root": 2031402,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2031402.fec",
+          "transaction_date": "2026-09-25",
+          "transaction_id": "23345086"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [
+        {
+          "candidate_ids": [
+            "H0FL15104"
+          ],
+          "cycle": 2026,
+          "document_sha256": "f95dbb39f176288a3d05f0def1ccb1f40b11a5480468d84d5f47fb3d9293eb08",
+          "filing_id": "2060235",
+          "filing_line": 74,
+          "id": "receipt:2060235:C00742247:SA11C.179899188",
+          "retrieved_at": "2026-12-11T03:27:45.881311+00:00",
+          "schedule": "SA11C",
+          "source": "fec-receipts-anthropac-2026-2060235",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2060235.fec",
+          "transaction_date": "2026-09-30",
+          "transaction_id": "SA11C.179899188"
+        }
+      ],
+      "recipient_committee_id": "C00742247",
+      "status": "different_day_pair"
+    },
+    {
+      "amount_cents": 250000,
+      "authorized_candidate_ids": [],
+      "comparisons": [],
+      "disbursements": [
+        {
+          "candidate_ids": [],
+          "cycle": 2026,
+          "disclosure_date": "2026-07-17",
+          "document_sha256": "3a736c2590e8c50f1840d484e4411e61fe7fd0c9e9d03512c6b9496cad1db2d1",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "1999114",
+          "filing_line": 84,
+          "id": "fec:C00946111:1999114:22735640",
+          "recipient_as_reported": "Expect More Leadership PAC",
+          "report_chain_root": 1999114,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/1999114.fec",
+          "transaction_date": "2026-06-29",
+          "transaction_id": "22735640"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [],
+      "recipient_committee_id": "C00757922",
+      "status": "disbursement_only"
+    },
+    {
+      "amount_cents": 250000,
+      "authorized_candidate_ids": [
+        "H2LA02149"
+      ],
+      "comparisons": [
+        {
+          "disbursement_id": "fec:C00946111:2031402:23345089",
+          "receipt_id": "receipt:2026761:C00763649:11482987",
+          "receipt_minus_disbursement_days": 5
+        }
+      ],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "H2LA02149"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-10-19",
+          "document_sha256": "4a528d87bc738470494d0e21a377848dc407f4e81ab2793776aee855f518307e",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2031402",
+          "filing_line": 115,
+          "id": "fec:C00946111:2031402:23345089",
+          "recipient_as_reported": "Troy Carter For Congress",
+          "report_chain_root": 2031402,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2031402.fec",
+          "transaction_date": "2026-09-25",
+          "transaction_id": "23345089"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [
+        {
+          "candidate_ids": [
+            "H2LA02149"
+          ],
+          "cycle": 2026,
+          "document_sha256": "c994d1af8662debd866601d7e8c3d5081124d82e6043947a86971edb4859694d",
+          "filing_id": "2026761",
+          "filing_line": 247,
+          "id": "receipt:2026761:C00763649:11482987",
+          "retrieved_at": "2026-12-11T03:27:41.862207+00:00",
+          "schedule": "SA11C",
+          "source": "fec-receipts-anthropac-2026-2026761",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2026761.fec",
+          "transaction_date": "2026-09-30",
+          "transaction_id": "11482987"
+        }
+      ],
+      "recipient_committee_id": "C00763649",
+      "status": "different_day_pair"
+    },
+    {
+      "amount_cents": -350000,
+      "authorized_candidate_ids": [
+        "S2CA00955"
+      ],
+      "comparisons": [],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "S2CA00955"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-12-03",
+          "document_sha256": "35667b3e198d5247f732025b46d3a21a798029eaf03b0594efeb16ec5b1955fd",
+          "documented_purpose": "Void - Alex Padilla For Senate",
+          "filing_id": "2055736",
+          "filing_line": 104,
+          "id": "fec:C00946111:2055736:23423370",
+          "recipient_as_reported": "Alex Padilla For Senate",
+          "report_chain_root": 2055736,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2055736.fec",
+          "transaction_date": "2026-10-21",
+          "transaction_id": "23423370"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [],
+      "recipient_committee_id": "C00765164",
+      "status": "disbursement_only"
+    },
+    {
+      "amount_cents": 350000,
+      "authorized_candidate_ids": [
+        "S2CA00955"
+      ],
+      "comparisons": [],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "S2CA00955"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-10-19",
+          "document_sha256": "4a528d87bc738470494d0e21a377848dc407f4e81ab2793776aee855f518307e",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2031402",
+          "filing_line": 129,
+          "id": "fec:C00946111:2031402:23345103",
+          "recipient_as_reported": "Alex Padilla For Senate",
+          "report_chain_root": 2031402,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2031402.fec",
+          "transaction_date": "2026-09-25",
+          "transaction_id": "23345103"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [],
+      "recipient_committee_id": "C00765164",
+      "status": "disbursement_only"
+    },
+    {
+      "amount_cents": 100000,
+      "authorized_candidate_ids": [
+        "H2LA05126"
+      ],
+      "comparisons": [],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "H2LA05126"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-09-18",
+          "document_sha256": "921ff5554c70fc55d51944eb3da0532ab91368f02c0333f569e1807a7659c8da",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2013792",
+          "filing_line": 91,
+          "id": "fec:C00946111:2013792:23134111",
+          "recipient_as_reported": "Julia Letlow For Congress",
+          "report_chain_root": 2013792,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2013792.fec",
+          "transaction_date": "2026-08-06",
+          "transaction_id": "23134111"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [],
+      "recipient_committee_id": "C00766428",
+      "status": "disbursement_only"
+    },
+    {
+      "amount_cents": 350000,
+      "authorized_candidate_ids": [],
+      "comparisons": [],
+      "disbursements": [
+        {
+          "candidate_ids": [],
+          "cycle": 2026,
+          "disclosure_date": "2026-12-03",
+          "document_sha256": "35667b3e198d5247f732025b46d3a21a798029eaf03b0594efeb16ec5b1955fd",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2055736",
+          "filing_line": 105,
+          "id": "fec:C00946111:2055736:23423371",
+          "recipient_as_reported": "Defend the Dream",
+          "report_chain_root": 2055736,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2055736.fec",
+          "transaction_date": "2026-10-21",
+          "transaction_id": "23423371"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [],
+      "recipient_committee_id": "C00771238",
+      "status": "disbursement_only"
+    },
+    {
+      "amount_cents": 250000,
+      "authorized_candidate_ids": [
+        "H2IA03119"
+      ],
+      "comparisons": [],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "H2IA03119"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-10-19",
+          "document_sha256": "4a528d87bc738470494d0e21a377848dc407f4e81ab2793776aee855f518307e",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2031402",
+          "filing_line": 159,
+          "id": "fec:C00946111:2031402:23350809",
+          "recipient_as_reported": "Iowans For Zach Nunn",
+          "report_chain_root": 2031402,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2031402.fec",
+          "transaction_date": "2026-09-30",
+          "transaction_id": "23350809"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [],
+      "recipient_committee_id": "C00784389",
+      "status": "disbursement_only"
+    },
+    {
+      "amount_cents": 250000,
+      "authorized_candidate_ids": [
+        "H2SC07280"
+      ],
+      "comparisons": [],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "H2SC07280"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-10-19",
+          "document_sha256": "4a528d87bc738470494d0e21a377848dc407f4e81ab2793776aee855f518307e",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2031402",
+          "filing_line": 105,
+          "id": "fec:C00946111:2031402:23345079",
+          "recipient_as_reported": "Fry For Congress",
+          "report_chain_root": 2031402,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2031402.fec",
+          "transaction_date": "2026-09-25",
+          "transaction_id": "23345079"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [],
+      "recipient_committee_id": "C00786657",
+      "status": "disbursement_only"
+    },
+    {
+      "amount_cents": 350000,
+      "authorized_candidate_ids": [],
+      "comparisons": [],
+      "disbursements": [
+        {
+          "candidate_ids": [],
+          "cycle": 2026,
+          "disclosure_date": "2026-09-18",
+          "document_sha256": "921ff5554c70fc55d51944eb3da0532ab91368f02c0333f569e1807a7659c8da",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2013792",
+          "filing_line": 105,
+          "id": "fec:C00946111:2013792:23134228",
+          "recipient_as_reported": "Spike PAC",
+          "report_chain_root": 2013792,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2013792.fec",
+          "transaction_date": "2026-08-06",
+          "transaction_id": "23134228"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [],
+      "recipient_committee_id": "C00787317",
+      "status": "disbursement_only"
+    },
+    {
+      "amount_cents": -125000,
+      "authorized_candidate_ids": [
+        "H2NM02191"
+      ],
+      "comparisons": [],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "H2NM02191"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-12-03",
+          "document_sha256": "35667b3e198d5247f732025b46d3a21a798029eaf03b0594efeb16ec5b1955fd",
+          "documented_purpose": "Void - Gabe Vasquez For Congress",
+          "filing_id": "2055736",
+          "filing_line": 102,
+          "id": "fec:C00946111:2055736:23423368",
+          "recipient_as_reported": "Gabe Vasquez For Congress",
+          "report_chain_root": 2055736,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2055736.fec",
+          "transaction_date": "2026-10-21",
+          "transaction_id": "23423368"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [],
+      "recipient_committee_id": "C00789404",
+      "status": "disbursement_only"
+    },
+    {
+      "amount_cents": 125000,
+      "authorized_candidate_ids": [
+        "H2NM02191"
+      ],
+      "comparisons": [],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "H2NM02191"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-10-19",
+          "document_sha256": "4a528d87bc738470494d0e21a377848dc407f4e81ab2793776aee855f518307e",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2031402",
+          "filing_line": 146,
+          "id": "fec:C00946111:2031402:23345125",
+          "recipient_as_reported": "Gabe Vasquez For Congress",
+          "report_chain_root": 2031402,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2031402.fec",
+          "transaction_date": "2026-09-25",
+          "transaction_id": "23345125"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [],
+      "recipient_committee_id": "C00789404",
+      "status": "disbursement_only"
+    },
+    {
+      "amount_cents": 250000,
+      "authorized_candidate_ids": [
+        "H2MI07123"
+      ],
+      "comparisons": [
+        {
+          "disbursement_id": "fec:C00946111:1999114:22735688",
+          "receipt_id": "receipt:2010169:C00793976:AA79682B97D8A4608825",
+          "receipt_minus_disbursement_days": 1
+        }
+      ],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "H2MI07123"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-07-17",
+          "document_sha256": "3a736c2590e8c50f1840d484e4411e61fe7fd0c9e9d03512c6b9496cad1db2d1",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "1999114",
+          "filing_line": 89,
+          "id": "fec:C00946111:1999114:22735688",
+          "recipient_as_reported": "Tom Barrett For Congress",
+          "report_chain_root": 1999114,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/1999114.fec",
+          "transaction_date": "2026-06-29",
+          "transaction_id": "22735688"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [
+        {
+          "candidate_ids": [
+            "H2MI07123"
+          ],
+          "cycle": 2026,
+          "document_sha256": "fe8b3bc92071befe136341fcb34def1067b2f78e8890438deafd6c5a43de5827",
+          "filing_id": "2010169",
+          "filing_line": 3134,
+          "id": "receipt:2010169:C00793976:AA79682B97D8A4608825",
+          "retrieved_at": "2026-12-11T03:27:31.949343+00:00",
+          "schedule": "SA11C",
+          "source": "fec-receipts-anthropac-2026-2010169",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2010169.fec",
+          "transaction_date": "2026-06-30",
+          "transaction_id": "AA79682B97D8A4608825"
+        }
+      ],
+      "recipient_committee_id": "C00793976",
+      "status": "different_day_pair"
+    },
+    {
+      "amount_cents": 200000,
+      "authorized_candidate_ids": [
+        "H2CA14162"
+      ],
+      "comparisons": [],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "H2CA14162"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-10-19",
+          "document_sha256": "4a528d87bc738470494d0e21a377848dc407f4e81ab2793776aee855f518307e",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2031402",
+          "filing_line": 151,
+          "id": "fec:C00946111:2031402:23350799",
+          "recipient_as_reported": "Kevin Mullin For Congress",
+          "report_chain_root": 2031402,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2031402.fec",
+          "transaction_date": "2026-09-30",
+          "transaction_id": "23350799"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [],
+      "recipient_committee_id": "C00795005",
+      "status": "disbursement_only"
+    },
+    {
+      "amount_cents": 125000,
+      "authorized_candidate_ids": [
+        "H2NC02287"
+      ],
+      "comparisons": [
+        {
+          "disbursement_id": "fec:C00946111:2031402:23345123",
+          "receipt_id": "receipt:2027833:C00795211:11164247",
+          "receipt_minus_disbursement_days": 5
+        }
+      ],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "H2NC02287"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-10-19",
+          "document_sha256": "4a528d87bc738470494d0e21a377848dc407f4e81ab2793776aee855f518307e",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2031402",
+          "filing_line": 144,
+          "id": "fec:C00946111:2031402:23345123",
+          "recipient_as_reported": "Don Davis For NC",
+          "report_chain_root": 2031402,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2031402.fec",
+          "transaction_date": "2026-09-25",
+          "transaction_id": "23345123"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [
+        {
+          "candidate_ids": [
+            "H2NC02287"
+          ],
+          "cycle": 2026,
+          "document_sha256": "599538ed403dba377f740cc0a069a81b9e7f017c7c7981e8807b3275501ff44a",
+          "filing_id": "2027833",
+          "filing_line": 2813,
+          "id": "receipt:2027833:C00795211:11164247",
+          "retrieved_at": "2026-12-11T03:27:45.140079+00:00",
+          "schedule": "SA11C",
+          "source": "fec-receipts-anthropac-2026-2027833",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2027833.fec",
+          "transaction_date": "2026-09-30",
+          "transaction_id": "11164247"
+        }
+      ],
+      "recipient_committee_id": "C00795211",
+      "status": "different_day_pair"
+    },
+    {
+      "amount_cents": 250000,
+      "authorized_candidate_ids": [
+        "H2TX01112"
+      ],
+      "comparisons": [
+        {
+          "disbursement_id": "fec:C00946111:2031402:23350797",
+          "receipt_id": "receipt:2023958:C00796086:A4DC2AB67608B48BD8AC",
+          "receipt_minus_disbursement_days": 0
+        }
+      ],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "H2TX01112"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-10-19",
+          "document_sha256": "4a528d87bc738470494d0e21a377848dc407f4e81ab2793776aee855f518307e",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2031402",
+          "filing_line": 149,
+          "id": "fec:C00946111:2031402:23350797",
+          "recipient_as_reported": "Nathaniel Moran For Congress",
+          "report_chain_root": 2031402,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2031402.fec",
+          "transaction_date": "2026-09-30",
+          "transaction_id": "23350797"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [
+        {
+          "candidate_ids": [
+            "H2TX01112"
+          ],
+          "cycle": 2026,
+          "document_sha256": "a2291b7522a68f06f12265d5b45b35c5dd57c8f7ef5b07f325bf452abd1af8e9",
+          "filing_id": "2023958",
+          "filing_line": 3531,
+          "id": "receipt:2023958:C00796086:A4DC2AB67608B48BD8AC",
+          "retrieved_at": "2026-12-11T03:27:33.941589+00:00",
+          "schedule": "SA11C",
+          "source": "fec-receipts-anthropac-2026-2023958",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2023958.fec",
+          "transaction_date": "2026-09-30",
+          "transaction_id": "A4DC2AB67608B48BD8AC"
+        }
+      ],
+      "recipient_committee_id": "C00796086",
+      "status": "same_day_pair"
+    },
+    {
+      "amount_cents": 150000,
+      "authorized_candidate_ids": [
+        "H2NJ08232",
+        "H2NJ13075"
+      ],
+      "comparisons": [],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "H2NJ08232"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-10-19",
+          "document_sha256": "4a528d87bc738470494d0e21a377848dc407f4e81ab2793776aee855f518307e",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2031402",
+          "filing_line": 154,
+          "id": "fec:C00946111:2031402:23350804",
+          "recipient_as_reported": "Menendez For Congress",
+          "report_chain_root": 2031402,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2031402.fec",
+          "transaction_date": "2026-09-30",
+          "transaction_id": "23350804"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [],
+      "recipient_committee_id": "C00799767",
+      "status": "disbursement_only"
+    },
+    {
+      "amount_cents": 100000,
+      "authorized_candidate_ids": [
+        "H6IN09143"
+      ],
+      "comparisons": [
+        {
+          "disbursement_id": "fec:C00946111:2013792:23134115",
+          "receipt_id": "receipt:2025290:C00800649:A159D811037CA40DF8B7",
+          "receipt_minus_disbursement_days": 35
+        }
+      ],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "H6IN09143"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-09-18",
+          "document_sha256": "921ff5554c70fc55d51944eb3da0532ab91368f02c0333f569e1807a7659c8da",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2013792",
+          "filing_line": 93,
+          "id": "fec:C00946111:2013792:23134115",
+          "recipient_as_reported": "Houchin For Congress",
+          "report_chain_root": 2013792,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2013792.fec",
+          "transaction_date": "2026-08-06",
+          "transaction_id": "23134115"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [
+        {
+          "candidate_ids": [
+            "H6IN09143"
+          ],
+          "cycle": 2026,
+          "document_sha256": "8180c570824ae5d6d3c5b610c42f98465b4ccc0063c60090d2e154123af62b58",
+          "filing_id": "2025290",
+          "filing_line": 128,
+          "id": "receipt:2025290:C00800649:A159D811037CA40DF8B7",
+          "retrieved_at": "2026-12-11T03:27:40.013956+00:00",
+          "schedule": "SA11C",
+          "source": "fec-receipts-anthropac-2026-2025290",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2025290.fec",
+          "transaction_date": "2026-09-10",
+          "transaction_id": "A159D811037CA40DF8B7"
+        }
+      ],
+      "recipient_committee_id": "C00800649",
+      "status": "different_day_pair"
+    },
+    {
+      "amount_cents": 250000,
+      "authorized_candidate_ids": [
+        "H2NC13243"
+      ],
+      "comparisons": [
+        {
+          "disbursement_id": "fec:C00946111:2031402:23345126",
+          "receipt_id": "receipt:2024995:C00802298:AC02EC0A4C6664CBF8EB",
+          "receipt_minus_disbursement_days": 5
+        }
+      ],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "H2NC13243"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-10-19",
+          "document_sha256": "4a528d87bc738470494d0e21a377848dc407f4e81ab2793776aee855f518307e",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2031402",
+          "filing_line": 147,
+          "id": "fec:C00946111:2031402:23345126",
+          "recipient_as_reported": "The Pat Harrigan Committee",
+          "report_chain_root": 2031402,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2031402.fec",
+          "transaction_date": "2026-09-25",
+          "transaction_id": "23345126"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [
+        {
+          "candidate_ids": [
+            "H2NC13243"
+          ],
+          "cycle": 2026,
+          "document_sha256": "d563ca52d4ca82d7b59378ad0aba27fd5a7b7ea8c5a712bc005a8502fb0b730a",
+          "filing_id": "2024995",
+          "filing_line": 501,
+          "id": "receipt:2024995:C00802298:AC02EC0A4C6664CBF8EB",
+          "retrieved_at": "2026-12-11T03:27:38.838264+00:00",
+          "schedule": "SA11C",
+          "source": "fec-receipts-anthropac-2026-2024995",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2024995.fec",
+          "transaction_date": "2026-09-30",
+          "transaction_id": "AC02EC0A4C6664CBF8EB"
+        }
+      ],
+      "recipient_committee_id": "C00802298",
+      "status": "different_day_pair"
+    },
+    {
+      "amount_cents": 350000,
+      "authorized_candidate_ids": [],
+      "comparisons": [],
+      "disbursements": [
+        {
+          "candidate_ids": [],
+          "cycle": 2026,
+          "disclosure_date": "2026-10-19",
+          "document_sha256": "4a528d87bc738470494d0e21a377848dc407f4e81ab2793776aee855f518307e",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2031402",
+          "filing_line": 138,
+          "id": "fec:C00946111:2031402:23345115",
+          "recipient_as_reported": "Alabama First PAC",
+          "report_chain_root": 2031402,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2031402.fec",
+          "transaction_date": "2026-09-25",
+          "transaction_id": "23345115"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [],
+      "recipient_committee_id": "C00821058",
+      "status": "disbursement_only"
+    },
+    {
+      "amount_cents": 100000,
+      "authorized_candidate_ids": [
+        "H2IN02295"
+      ],
+      "comparisons": [
+        {
+          "disbursement_id": "fec:C00946111:1999114:22735686",
+          "receipt_id": "receipt:1995497:C00822767:SA11C.389187",
+          "receipt_minus_disbursement_days": 1
+        },
+        {
+          "disbursement_id": "fec:C00946111:1999114:22735686",
+          "receipt_id": "receipt:1995497:C00822767:SA11C.389188",
+          "receipt_minus_disbursement_days": 1
+        }
+      ],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "H2IN02295"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-07-17",
+          "document_sha256": "3a736c2590e8c50f1840d484e4411e61fe7fd0c9e9d03512c6b9496cad1db2d1",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "1999114",
+          "filing_line": 88,
+          "id": "fec:C00946111:1999114:22735686",
+          "recipient_as_reported": "Rudy For Indiana",
+          "report_chain_root": 1999114,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/1999114.fec",
+          "transaction_date": "2026-06-29",
+          "transaction_id": "22735686"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [
+        {
+          "candidate_ids": [
+            "H2IN02295"
+          ],
+          "cycle": 2026,
+          "document_sha256": "8ede4818ea54946a4fa951767048966a55975954424357996d9e371370940c78",
+          "filing_id": "1995497",
+          "filing_line": 18914,
+          "id": "receipt:1995497:C00822767:SA11C.389187",
+          "retrieved_at": "2026-12-11T03:27:30.331292+00:00",
+          "schedule": "SA11C",
+          "source": "fec-receipts-anthropac-2026-1995497",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/1995497.fec",
+          "transaction_date": "2026-06-30",
+          "transaction_id": "SA11C.389187"
+        },
+        {
+          "candidate_ids": [
+            "H2IN02295"
+          ],
+          "cycle": 2026,
+          "document_sha256": "8ede4818ea54946a4fa951767048966a55975954424357996d9e371370940c78",
+          "filing_id": "1995497",
+          "filing_line": 18915,
+          "id": "receipt:1995497:C00822767:SA11C.389188",
+          "retrieved_at": "2026-12-11T03:27:30.331292+00:00",
+          "schedule": "SA11C",
+          "source": "fec-receipts-anthropac-2026-1995497",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/1995497.fec",
+          "transaction_date": "2026-06-30",
+          "transaction_id": "SA11C.389188"
+        }
+      ],
+      "recipient_committee_id": "C00822767",
+      "status": "ambiguous"
+    },
+    {
+      "amount_cents": 350000,
+      "authorized_candidate_ids": [],
+      "comparisons": [],
+      "disbursements": [
+        {
+          "candidate_ids": [],
+          "cycle": 2026,
+          "disclosure_date": "2026-09-18",
+          "document_sha256": "921ff5554c70fc55d51944eb3da0532ab91368f02c0333f569e1807a7659c8da",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2013792",
+          "filing_line": 106,
+          "id": "fec:C00946111:2013792:23136881",
+          "recipient_as_reported": "Laurel Lee Victory Fund",
+          "report_chain_root": 2013792,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2013792.fec",
+          "transaction_date": "2026-08-06",
+          "transaction_id": "23136881"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [],
+      "recipient_committee_id": "C00826230",
+      "status": "disbursement_only"
+    },
+    {
+      "amount_cents": 100000,
+      "authorized_candidate_ids": [],
+      "comparisons": [],
+      "disbursements": [
+        {
+          "candidate_ids": [],
+          "cycle": 2026,
+          "disclosure_date": "2026-10-19",
+          "document_sha256": "4a528d87bc738470494d0e21a377848dc407f4e81ab2793776aee855f518307e",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2031402",
+          "filing_line": 109,
+          "id": "fec:C00946111:2031402:23345083",
+          "recipient_as_reported": "Winning For America PAC",
+          "report_chain_root": 2031402,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2031402.fec",
+          "transaction_date": "2026-09-25",
+          "transaction_id": "23345083"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [],
+      "recipient_committee_id": "C00826362",
+      "status": "disbursement_only"
+    },
+    {
+      "amount_cents": 200000,
+      "authorized_candidate_ids": [
+        "S6NE00129"
+      ],
+      "comparisons": [],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "S6NE00129"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-10-19",
+          "document_sha256": "4a528d87bc738470494d0e21a377848dc407f4e81ab2793776aee855f518307e",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2031402",
+          "filing_line": 103,
+          "id": "fec:C00946111:2031402:23345077",
+          "recipient_as_reported": "Pete Ricketts For Senate",
+          "report_chain_root": 2031402,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2031402.fec",
+          "transaction_date": "2026-09-25",
+          "transaction_id": "23345077"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [],
+      "recipient_committee_id": "C00832436",
+      "status": "disbursement_only"
+    },
+    {
+      "amount_cents": 350000,
+      "authorized_candidate_ids": [
+        "S4OH00192"
+      ],
+      "comparisons": [
+        {
+          "disbursement_id": "fec:C00946111:2031402:23345081",
+          "receipt_id": "receipt:2025593:C00837484:SA11C.488139",
+          "receipt_minus_disbursement_days": 5
+        }
+      ],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "S4OH00192"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-10-19",
+          "document_sha256": "4a528d87bc738470494d0e21a377848dc407f4e81ab2793776aee855f518307e",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2031402",
+          "filing_line": 107,
+          "id": "fec:C00946111:2031402:23345081",
+          "recipient_as_reported": "Bernie Moreno For Senate",
+          "report_chain_root": 2031402,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2031402.fec",
+          "transaction_date": "2026-09-25",
+          "transaction_id": "23345081"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [
+        {
+          "candidate_ids": [
+            "S4OH00192"
+          ],
+          "cycle": 2026,
+          "document_sha256": "889c9220e6a28a6ba72510fd3c309716edaed329919d4f764c45a70f343b2011",
+          "filing_id": "2025593",
+          "filing_line": 1506,
+          "id": "receipt:2025593:C00837484:SA11C.488139",
+          "retrieved_at": "2026-12-11T03:27:40.946349+00:00",
+          "schedule": "SA11C",
+          "source": "fec-receipts-anthropac-2026-2025593",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2025593.fec",
+          "transaction_date": "2026-09-30",
+          "transaction_id": "SA11C.488139"
+        }
+      ],
+      "recipient_committee_id": "C00837484",
+      "status": "different_day_pair"
+    },
+    {
+      "amount_cents": -350000,
+      "authorized_candidate_ids": [
+        "S4DE00060"
+      ],
+      "comparisons": [],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "S4DE00060"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-12-03",
+          "document_sha256": "35667b3e198d5247f732025b46d3a21a798029eaf03b0594efeb16ec5b1955fd",
+          "documented_purpose": "Void - Lisa Blunt Rochester For Senate",
+          "filing_id": "2055736",
+          "filing_line": 103,
+          "id": "fec:C00946111:2055736:23423369",
+          "recipient_as_reported": "Lisa Blunt Rochester For Senate",
+          "report_chain_root": 2055736,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2055736.fec",
+          "transaction_date": "2026-10-21",
+          "transaction_id": "23423369"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [],
+      "recipient_committee_id": "C00843391",
+      "status": "disbursement_only"
+    },
+    {
+      "amount_cents": 350000,
+      "authorized_candidate_ids": [
+        "S4DE00060"
+      ],
+      "comparisons": [],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "S4DE00060"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-09-18",
+          "document_sha256": "921ff5554c70fc55d51944eb3da0532ab91368f02c0333f569e1807a7659c8da",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2013792",
+          "filing_line": 102,
+          "id": "fec:C00946111:2013792:23134225",
+          "recipient_as_reported": "Lisa Blunt Rochester For Senate",
+          "report_chain_root": 2013792,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2013792.fec",
+          "transaction_date": "2026-08-06",
+          "transaction_id": "23134225"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [],
+      "recipient_committee_id": "C00843391",
+      "status": "disbursement_only"
+    },
+    {
+      "amount_cents": 350000,
+      "authorized_candidate_ids": [
+        "S4MT00183"
+      ],
+      "comparisons": [
+        {
+          "disbursement_id": "fec:C00946111:2031402:23345080",
+          "receipt_id": "receipt:2027205:C00844159:A-9734988",
+          "receipt_minus_disbursement_days": 5
+        }
+      ],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "S4MT00183"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-10-19",
+          "document_sha256": "4a528d87bc738470494d0e21a377848dc407f4e81ab2793776aee855f518307e",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2031402",
+          "filing_line": 106,
+          "id": "fec:C00946111:2031402:23345080",
+          "recipient_as_reported": "Tim Sheehy For Montana",
+          "report_chain_root": 2031402,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2031402.fec",
+          "transaction_date": "2026-09-25",
+          "transaction_id": "23345080"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [
+        {
+          "candidate_ids": [
+            "S4MT00183"
+          ],
+          "cycle": 2026,
+          "document_sha256": "55e9024a9f9701c32af42e85eeef9ff28595969ce0c073fdffd321d0bc0911b2",
+          "filing_id": "2027205",
+          "filing_line": 1708,
+          "id": "receipt:2027205:C00844159:A-9734988",
+          "retrieved_at": "2026-12-11T03:27:43.079086+00:00",
+          "schedule": "SA11C",
+          "source": "fec-receipts-anthropac-2026-2027205",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2027205.fec",
+          "transaction_date": "2026-09-30",
+          "transaction_id": "A-9734988"
+        }
+      ],
+      "recipient_committee_id": "C00844159",
+      "status": "different_day_pair"
+    },
+    {
+      "amount_cents": 150000,
+      "authorized_candidate_ids": [
+        "H4CA45170"
+      ],
+      "comparisons": [
+        {
+          "disbursement_id": "fec:C00946111:2031402:23345107",
+          "receipt_id": "receipt:2027761:C00851790:12232294",
+          "receipt_minus_disbursement_days": 5
+        }
+      ],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "H4CA45170"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-10-19",
+          "document_sha256": "4a528d87bc738470494d0e21a377848dc407f4e81ab2793776aee855f518307e",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2031402",
+          "filing_line": 133,
+          "id": "fec:C00946111:2031402:23345107",
+          "recipient_as_reported": "Derek Tran For Congress",
+          "report_chain_root": 2031402,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2031402.fec",
+          "transaction_date": "2026-09-25",
+          "transaction_id": "23345107"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [
+        {
+          "candidate_ids": [
+            "H4CA45170"
+          ],
+          "cycle": 2026,
+          "document_sha256": "27a3f8a67c2300797408cb8c0c3be1c8ddd2b9fe90bc67187d011c408212b09a",
+          "filing_id": "2027761",
+          "filing_line": 3331,
+          "id": "receipt:2027761:C00851790:12232294",
+          "retrieved_at": "2026-12-11T03:27:44.547994+00:00",
+          "schedule": "SA11C",
+          "source": "fec-receipts-anthropac-2026-2027761",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2027761.fec",
+          "transaction_date": "2026-09-30",
+          "transaction_id": "12232294"
+        }
+      ],
+      "recipient_committee_id": "C00851790",
+      "status": "different_day_pair"
+    },
+    {
+      "amount_cents": 200000,
+      "authorized_candidate_ids": [
+        "S2PA00661"
+      ],
+      "comparisons": [
+        {
+          "disbursement_id": "fec:C00946111:2031402:23345094",
+          "receipt_id": "receipt:2023986:C00851980:SA11C.774694",
+          "receipt_minus_disbursement_days": 5
+        }
+      ],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "S2PA00661"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-10-19",
+          "document_sha256": "4a528d87bc738470494d0e21a377848dc407f4e81ab2793776aee855f518307e",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2031402",
+          "filing_line": 120,
+          "id": "fec:C00946111:2031402:23345094",
+          "recipient_as_reported": "Friends Of Dave McCormick",
+          "report_chain_root": 2031402,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2031402.fec",
+          "transaction_date": "2026-09-25",
+          "transaction_id": "23345094"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [
+        {
+          "candidate_ids": [
+            "S2PA00661"
+          ],
+          "cycle": 2026,
+          "document_sha256": "d97c2e5e712e796262bfea2749998575b83a30f463edbd1bd515d3b50115a1bf",
+          "filing_id": "2023986",
+          "filing_line": 1980,
+          "id": "receipt:2023986:C00851980:SA11C.774694",
+          "retrieved_at": "2026-12-11T03:27:34.279534+00:00",
+          "schedule": "SA11C",
+          "source": "fec-receipts-anthropac-2026-2023986",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2023986.fec",
+          "transaction_date": "2026-09-30",
+          "transaction_id": "SA11C.774694"
+        }
+      ],
+      "recipient_committee_id": "C00851980",
+      "status": "different_day_pair"
+    },
+    {
+      "amount_cents": 100000,
+      "authorized_candidate_ids": [
+        "H4NC13116"
+      ],
+      "comparisons": [
+        {
+          "disbursement_id": "fec:C00946111:2031402:23345114",
+          "receipt_id": "receipt:2024946:C00855361:AD177E4BDD27F4DA9A46",
+          "receipt_minus_disbursement_days": 5
+        }
+      ],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "H4NC13116"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-10-19",
+          "document_sha256": "4a528d87bc738470494d0e21a377848dc407f4e81ab2793776aee855f518307e",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2031402",
+          "filing_line": 137,
+          "id": "fec:C00946111:2031402:23345114",
+          "recipient_as_reported": "Brad Knott For Congress",
+          "report_chain_root": 2031402,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2031402.fec",
+          "transaction_date": "2026-09-25",
+          "transaction_id": "23345114"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [
+        {
+          "candidate_ids": [
+            "H4NC13116"
+          ],
+          "cycle": 2026,
+          "document_sha256": "d29a1f263ba162ad6a552a0fce92c54f32a038c486757a108143eed920190a43",
+          "filing_id": "2024946",
+          "filing_line": 181,
+          "id": "receipt:2024946:C00855361:AD177E4BDD27F4DA9A46",
+          "retrieved_at": "2026-12-11T03:27:38.542309+00:00",
+          "schedule": "SA11C",
+          "source": "fec-receipts-anthropac-2026-2024946",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2024946.fec",
+          "transaction_date": "2026-09-30",
+          "transaction_id": "AD177E4BDD27F4DA9A46"
+        }
+      ],
+      "recipient_committee_id": "C00855361",
+      "status": "different_day_pair"
+    },
+    {
+      "amount_cents": 200000,
+      "authorized_candidate_ids": [
+        "H4CA16197"
+      ],
+      "comparisons": [],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "H4CA16197"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-10-19",
+          "document_sha256": "4a528d87bc738470494d0e21a377848dc407f4e81ab2793776aee855f518307e",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2031402",
+          "filing_line": 134,
+          "id": "fec:C00946111:2031402:23345110",
+          "recipient_as_reported": "Liccardo For Congress",
+          "report_chain_root": 2031402,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2031402.fec",
+          "transaction_date": "2026-09-25",
+          "transaction_id": "23345110"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [],
+      "recipient_committee_id": "C00858688",
+      "status": "disbursement_only"
+    },
+    {
+      "amount_cents": 125000,
+      "authorized_candidate_ids": [
+        "H4NJ03080"
+      ],
+      "comparisons": [
+        {
+          "disbursement_id": "fec:C00946111:2031402:23345122",
+          "receipt_id": "receipt:2024733:C00859496:12434012",
+          "receipt_minus_disbursement_days": 5
+        }
+      ],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "H4NJ03080"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-10-19",
+          "document_sha256": "4a528d87bc738470494d0e21a377848dc407f4e81ab2793776aee855f518307e",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2031402",
+          "filing_line": 143,
+          "id": "fec:C00946111:2031402:23345122",
+          "recipient_as_reported": "Herb Conaway For Congress",
+          "report_chain_root": 2031402,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2031402.fec",
+          "transaction_date": "2026-09-25",
+          "transaction_id": "23345122"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [
+        {
+          "candidate_ids": [
+            "H4NJ03080"
+          ],
+          "cycle": 2026,
+          "document_sha256": "756988b428a4ebb7dc1a0961e14eebd135d3f15a4234462fb635922bdf4a713a",
+          "filing_id": "2024733",
+          "filing_line": 547,
+          "id": "receipt:2024733:C00859496:12434012",
+          "retrieved_at": "2026-12-11T03:27:37.655089+00:00",
+          "schedule": "SA11C",
+          "source": "fec-receipts-anthropac-2026-2024733",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2024733.fec",
+          "transaction_date": "2026-09-30",
+          "transaction_id": "12434012"
+        }
+      ],
+      "recipient_committee_id": "C00859496",
+      "status": "different_day_pair"
+    },
+    {
+      "amount_cents": 150000,
+      "authorized_candidate_ids": [
+        "H4MI08218"
+      ],
+      "comparisons": [],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "H4MI08218"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-10-19",
+          "document_sha256": "4a528d87bc738470494d0e21a377848dc407f4e81ab2793776aee855f518307e",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2031402",
+          "filing_line": 162,
+          "id": "fec:C00946111:2031402:23350812",
+          "recipient_as_reported": "Kristen For Michigan",
+          "report_chain_root": 2031402,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2031402.fec",
+          "transaction_date": "2026-09-30",
+          "transaction_id": "23350812"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [],
+      "recipient_committee_id": "C00864207",
+      "status": "disbursement_only"
+    },
+    {
+      "amount_cents": 350000,
+      "authorized_candidate_ids": [],
+      "comparisons": [],
+      "disbursements": [
+        {
+          "candidate_ids": [],
+          "cycle": 2026,
+          "disclosure_date": "2026-09-18",
+          "document_sha256": "921ff5554c70fc55d51944eb3da0532ab91368f02c0333f569e1807a7659c8da",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2013792",
+          "filing_line": 111,
+          "id": "fec:C00946111:2013792:23212544",
+          "recipient_as_reported": "Americans Making Opportunities PAC",
+          "report_chain_root": 2013792,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2013792.fec",
+          "transaction_date": "2026-08-25",
+          "transaction_id": "23212544"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [],
+      "recipient_committee_id": "C00866111",
+      "status": "disbursement_only"
+    },
+    {
+      "amount_cents": 250000,
+      "authorized_candidate_ids": [
+        "H4MO03221",
+        "H8MO09146"
+      ],
+      "comparisons": [
+        {
+          "disbursement_id": "fec:C00946111:2031402:23350811",
+          "receipt_id": "receipt:2023060:C00870238:A99EF62AE4A524E80B5C",
+          "receipt_minus_disbursement_days": 0
+        }
+      ],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "H4MO03221"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-10-19",
+          "document_sha256": "4a528d87bc738470494d0e21a377848dc407f4e81ab2793776aee855f518307e",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2031402",
+          "filing_line": 161,
+          "id": "fec:C00946111:2031402:23350811",
+          "recipient_as_reported": "Onder For Congress",
+          "report_chain_root": 2031402,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2031402.fec",
+          "transaction_date": "2026-09-30",
+          "transaction_id": "23350811"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [
+        {
+          "candidate_ids": [
+            "H4MO03221",
+            "H8MO09146"
+          ],
+          "cycle": 2026,
+          "document_sha256": "5ddb34f09241896db3753687ba72ab2a06308694f19e741c8a73e73be4e49627",
+          "filing_id": "2023060",
+          "filing_line": 295,
+          "id": "receipt:2023060:C00870238:A99EF62AE4A524E80B5C",
+          "retrieved_at": "2026-12-11T03:27:32.616491+00:00",
+          "schedule": "SA11C",
+          "source": "fec-receipts-anthropac-2026-2023060",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2023060.fec",
+          "transaction_date": "2026-09-30",
+          "transaction_id": "A99EF62AE4A524E80B5C"
+        }
+      ],
+      "recipient_committee_id": "C00870238",
+      "status": "same_day_pair"
+    },
+    {
+      "amount_cents": 150000,
+      "authorized_candidate_ids": [
+        "H4WA05234"
+      ],
+      "comparisons": [
+        {
+          "disbursement_id": "fec:C00946111:2031402:23350807",
+          "receipt_id": "receipt:2024278:C00870758:AA5EE02A806994179BCB",
+          "receipt_minus_disbursement_days": 0
+        }
+      ],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "H4WA05234"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-10-19",
+          "document_sha256": "4a528d87bc738470494d0e21a377848dc407f4e81ab2793776aee855f518307e",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2031402",
+          "filing_line": 157,
+          "id": "fec:C00946111:2031402:23350807",
+          "recipient_as_reported": "Vote Baumgartner For Congress",
+          "report_chain_root": 2031402,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2031402.fec",
+          "transaction_date": "2026-09-30",
+          "transaction_id": "23350807"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [
+        {
+          "candidate_ids": [
+            "H4WA05234"
+          ],
+          "cycle": 2026,
+          "document_sha256": "ea4347878f3835d8e70e7191ee21fee02eb4a352fc6e31d76255e928da34bd1b",
+          "filing_id": "2024278",
+          "filing_line": 578,
+          "id": "receipt:2024278:C00870758:AA5EE02A806994179BCB",
+          "retrieved_at": "2026-12-11T03:27:34.896254+00:00",
+          "schedule": "SA11C",
+          "source": "fec-receipts-anthropac-2026-2024278",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2024278.fec",
+          "transaction_date": "2026-09-30",
+          "transaction_id": "AA5EE02A806994179BCB"
+        }
+      ],
+      "recipient_committee_id": "C00870758",
+      "status": "same_day_pair"
+    },
+    {
+      "amount_cents": -350000,
+      "authorized_candidate_ids": [],
+      "comparisons": [],
+      "disbursements": [
+        {
+          "candidate_ids": [],
+          "cycle": 2026,
+          "disclosure_date": "2026-10-19",
+          "document_sha256": "4a528d87bc738470494d0e21a377848dc407f4e81ab2793776aee855f518307e",
+          "documented_purpose": "Void check issued 8/25/26. to Fongress PAC",
+          "filing_id": "2031402",
+          "filing_line": 166,
+          "id": "fec:C00946111:2031402:23412029",
+          "recipient_as_reported": "FONGRESS PAC",
+          "report_chain_root": 2031402,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2031402.fec",
+          "transaction_date": "2026-09-14",
+          "transaction_id": "23412029"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [],
+      "recipient_committee_id": "C00881490",
+      "status": "disbursement_only"
+    },
+    {
+      "amount_cents": 350000,
+      "authorized_candidate_ids": [],
+      "comparisons": [],
+      "disbursements": [
+        {
+          "candidate_ids": [],
+          "cycle": 2026,
+          "disclosure_date": "2026-09-18",
+          "document_sha256": "921ff5554c70fc55d51944eb3da0532ab91368f02c0333f569e1807a7659c8da",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2013792",
+          "filing_line": 109,
+          "id": "fec:C00946111:2013792:23212539",
+          "recipient_as_reported": "FONGRESS PAC",
+          "report_chain_root": 2013792,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2013792.fec",
+          "transaction_date": "2026-08-25",
+          "transaction_id": "23212539"
+        },
+        {
+          "candidate_ids": [],
+          "cycle": 2026,
+          "disclosure_date": "2026-10-19",
+          "document_sha256": "4a528d87bc738470494d0e21a377848dc407f4e81ab2793776aee855f518307e",
+          "documented_purpose": "Direct Contribution - ReIssue of Check Dated 8/25/26",
+          "filing_id": "2031402",
+          "filing_line": 101,
+          "id": "fec:C00946111:2031402:23265055",
+          "recipient_as_reported": "FONGRESS PAC",
+          "report_chain_root": 2031402,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2031402.fec",
+          "transaction_date": "2026-09-18",
+          "transaction_id": "23265055"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [],
+      "recipient_committee_id": "C00881490",
+      "status": "disbursement_only"
+    },
+    {
+      "amount_cents": 200000,
+      "authorized_candidate_ids": [
+        "S6FL00640"
+      ],
+      "comparisons": [
+        {
+          "disbursement_id": "fec:C00946111:2013792:23212604",
+          "receipt_id": "receipt:2026655:C00895763:SA11C.115161",
+          "receipt_minus_disbursement_days": 21
+        }
+      ],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "S6FL00640"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-09-18",
+          "document_sha256": "921ff5554c70fc55d51944eb3da0532ab91368f02c0333f569e1807a7659c8da",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2013792",
+          "filing_line": 113,
+          "id": "fec:C00946111:2013792:23212604",
+          "recipient_as_reported": "Moody For Florida",
+          "report_chain_root": 2013792,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2013792.fec",
+          "transaction_date": "2026-08-25",
+          "transaction_id": "23212604"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [
+        {
+          "candidate_ids": [
+            "S6FL00640"
+          ],
+          "cycle": 2026,
+          "document_sha256": "eff72b4e8a796670ef0bc2e848b9971b3c75330c76abb031f3c8c33f6706991b",
+          "filing_id": "2026655",
+          "filing_line": 11501,
+          "id": "receipt:2026655:C00895763:SA11C.115161",
+          "retrieved_at": "2026-12-11T03:27:41.583441+00:00",
+          "schedule": "SA11C",
+          "source": "fec-receipts-anthropac-2026-2026655",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2026655.fec",
+          "transaction_date": "2026-09-15",
+          "transaction_id": "SA11C.115161"
+        }
+      ],
+      "recipient_committee_id": "C00895763",
+      "status": "different_day_pair"
+    },
+    {
+      "amount_cents": 250000,
+      "authorized_candidate_ids": [
+        "S6OH00304"
+      ],
+      "comparisons": [
+        {
+          "disbursement_id": "fec:C00946111:2013792:23134221",
+          "receipt_id": "receipt:2023761:C00896019:SA11C.1569050",
+          "receipt_minus_disbursement_days": 25
+        }
+      ],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "S6OH00304"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-09-18",
+          "document_sha256": "921ff5554c70fc55d51944eb3da0532ab91368f02c0333f569e1807a7659c8da",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2013792",
+          "filing_line": 99,
+          "id": "fec:C00946111:2013792:23134221",
+          "recipient_as_reported": "Husted For Senate",
+          "report_chain_root": 2013792,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2013792.fec",
+          "transaction_date": "2026-08-06",
+          "transaction_id": "23134221"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [
+        {
+          "candidate_ids": [
+            "S6OH00304"
+          ],
+          "cycle": 2026,
+          "document_sha256": "eb353a61c483129486e36b3cf7fc92f7e41754b98f475304b8498b805ff38031",
+          "filing_id": "2023761",
+          "filing_line": 20897,
+          "id": "receipt:2023761:C00896019:SA11C.1569050",
+          "retrieved_at": "2026-12-11T03:27:33.068053+00:00",
+          "schedule": "SA11C",
+          "source": "fec-receipts-anthropac-2026-2023761",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2023761.fec",
+          "transaction_date": "2026-08-31",
+          "transaction_id": "SA11C.1569050"
+        }
+      ],
+      "recipient_committee_id": "C00896019",
+      "status": "different_day_pair"
+    },
+    {
+      "amount_cents": 100000,
+      "authorized_candidate_ids": [
+        "S6OK04247"
+      ],
+      "comparisons": [
+        {
+          "disbursement_id": "fec:C00946111:2013792:23134218",
+          "receipt_id": "receipt:2024771:C00943142:A82ECA3F40DA8450BB19",
+          "receipt_minus_disbursement_days": 22
+        }
+      ],
+      "disbursements": [
+        {
+          "candidate_ids": [
+            "S6OK04247"
+          ],
+          "cycle": 2026,
+          "disclosure_date": "2026-09-18",
+          "document_sha256": "921ff5554c70fc55d51944eb3da0532ab91368f02c0333f569e1807a7659c8da",
+          "documented_purpose": "Direct Contribution",
+          "filing_id": "2013792",
+          "filing_line": 97,
+          "id": "fec:C00946111:2013792:23134218",
+          "recipient_as_reported": "Hern For Senate",
+          "report_chain_root": 2013792,
+          "retrieved_at": "2026-12-11T03:03:06Z",
+          "schedule": "SB23",
+          "source": "fec",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2013792.fec",
+          "transaction_date": "2026-08-06",
+          "transaction_id": "23134218"
+        }
+      ],
+      "payer_committee_id": "C00946111",
+      "receipts": [
+        {
+          "candidate_ids": [
+            "S6OK04247"
+          ],
+          "cycle": 2026,
+          "document_sha256": "48d7ce134c501095e184be18637be2a2c93ec6a8c3aff4c780995a03af50685c",
+          "filing_id": "2024771",
+          "filing_line": 1541,
+          "id": "receipt:2024771:C00943142:A82ECA3F40DA8450BB19",
+          "retrieved_at": "2026-12-11T03:27:37.951804+00:00",
+          "schedule": "SA11C",
+          "source": "fec-receipts-anthropac-2026-2024771",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/2024771.fec",
+          "transaction_date": "2026-08-28",
+          "transaction_id": "A82ECA3F40DA8450BB19"
+        }
+      ],
+      "recipient_committee_id": "C00943142",
+      "status": "different_day_pair"
+    }
+  ],
+  "inputs": [
+    {
+      "path": "audit/pac_checks/receipts.ndjson",
+      "sha256": "3223dae38da5fb447fe4d952599ffba8c51e3432bbae6baf3389d638c010d1a2"
+    },
+    {
+      "path": "research/fec/seed.json",
+      "sha256": "d7cdbf6d019c667210dcdd8a01007adc0763886e3b11d0e651c24981dc7189d5"
+    },
+    {
+      "path": "audit/fec/reference/ccl26.zip",
+      "sha256": "9a2d4513178a584a56a391f9b4d23ffa8a9869252fa37ff4816762ac7c130e5f"
+    }
+  ],
+  "receipt_count": 53,
+  "receipt_status_counts": {
+    "ambiguous": 8,
+    "different_day_pair": 37,
+    "receipt_only": 1,
+    "same_day_pair": 7
+  }
+}

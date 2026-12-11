@@ -1,0 +1,30 @@
+# Blind annotation and evaluation
+
+Build a packet from the verified release's current statement records. A new private study directory holds the source-to-PID map and a separate reader directory. Copy only `reader/packet.json` into two fresh isolated workspaces. The packer retains source text, quoted text, statement kind and an opaque random ID. The packet contains the full instructions and versioned policy vocabulary. Metadata about authorship, money and source organizations is withheld. A conservative financial-language filter holds rows for review in the private key. Indirect financial references and identifying words inside statements require a human blinding check before assignment.
+
+```sh
+python -m ratcheck.classification pack release/data.ndjson study
+```
+
+Readers see the same packet independently. For local AI passes, use two already installed, versioned Ollama models in workspaces with no finance records or access to another reader's files. Supply the exact installed model digest for each pass. The runner sends a fresh conversation per item to the loopback runtime, with tools disabled. It never downloads models or calls a billing endpoint. The worker saves each validated result before continuing. An incompatible response halts the pass for review.
+
+```sh
+python -m ratcheck.local_reader packet.json runs/a --reader A --model "$MODEL_A" --digest "$DIGEST_A" --seed 1101
+python -m ratcheck.local_reader packet.json runs/b --reader B --model "$MODEL_B" --digest "$DIGEST_B" --seed 2213
+python -m ratcheck.classification compare packet.json runs/a/pass.json runs/b/pass.json
+```
+
+For external readers, record one JSON object per input PID in UTF-8 NDJSON. All label names, vocabulary and output constraints are in the packet prompt. Run `seal` with reader identity or pseudonym, exact model version or adjudication protocol version, actual completion time and reader kind. Preserve the sealed files and packet with a versioned data release. Changed inputs, prompts, models or adjudications get a new study/run directory. Categorical disagreements stay visible.
+
+```sh
+python -m ratcheck.classification seal packet.json human.ndjson runs/human.json --reader H1 --kind human --version manual-v1 --finished-at "$COMPLETED_AT"
+python -m ratcheck.classification compare packet.json runs/a/pass.json runs/human.json --human-reference
+```
+
+For the evaluation set, draw records independently of financial exposure and include replies, quotes, pure reposts and poorly represented topics. Retain each annotator's first pass and any adjudicated reference separately. Require exact supporting spans, explicit policy scope, separate organization/official fields and separate target and judgment labels. A pure repost carries no author position in the new codebook. Run a second blind read for repeatability. Compare outputs with exact agreement and unweighted Cohen's kappa, using complete sets for multi-label agreement. Human-reference comparisons also report per-class precision, recall and their support. Empty denominators serialize as null. Report the sampling frame, per-stratum counts, abstentions and uncertainty alongside each metric.
+
+The [version 1 manual evaluation sample](evaluation/README.md) provides 29 speech excerpts, an offline annotation form and a separate coordinator source key. Independent human reference labels and classifier accuracy estimates are pending.
+
+The initial [three-record pilot packet](pilot/packet.json) and [source index](pilot/key.json) exercise the new schema. Only the packet belongs in a reader's workspace. This convenience sample is too small for estimating classifier validity across platforms or policy domains.
+
+On December 11, 2026, two separately started GPT-6 readers classified the pilot packet with no prior project conversation or access to financial data. The service did not expose the exact model build. The sealed passes agree on all eight categorical fields for these three records. These are same-family reader agreements on selected items. Human reference labels, per-class precision and recall remain outstanding. [Pass A](pilot/pass-a.json) · [Pass B](pilot/pass-b.json) · [Field agreement](pilot/agreement.json)

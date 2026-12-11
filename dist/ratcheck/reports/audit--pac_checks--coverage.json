@@ -1,0 +1,54 @@
+{
+  "as_of": "2026-12-11T03:27:45.881905+00:00",
+  "candidate_receipt_check": {
+    "checked_at": "2026-12-11T03:27:45.881905+00:00",
+    "checkpoint": null,
+    "detail": "74 Schedule A rows for contributor C00946111 in cycle 2026; 53 nonmemo line 11C rows for CCL-authorized congressional committees; 53 lines matched their primary filings. 0 unresolved. Exclude recipient-side evidence from disbursement totals. https://www.fec.gov/files/bulk-downloads/2026/ccl26.zip",
+    "records": [],
+    "source": "fec-receipts-anthropac-2026",
+    "status": "ok"
+  },
+  "cycle": 2026,
+  "distinct_campaign_committees": 47,
+  "distinct_primary_filings": 49,
+  "independent_expenditure_check": {
+    "checked_at": "2026-12-11T03:27:29.201022+00:00",
+    "checkpoint": "d444b4a08b0c9e7097ab25e11132c8b37f7a48bdb2413eddb5e735f4d37cdcd0",
+    "detail": "FEC bulk IE census for C00946111, cycle 2026: 0 exact spender ID rows in 51966 filing-version rows. Superseded filings are retained in the source. SHA-256 d444b4a08b0c9e7097ab25e11132c8b37f7a48bdb2413eddb5e735f4d37cdcd0. https://www.fec.gov/files/bulk-downloads/2026/independent_expenditure_2026.csv",
+    "records": [],
+    "source": "fec-ie-anthropac-2026",
+    "status": "ok"
+  },
+  "openfec_page": {
+    "retrieved_at": "2026-12-11T03:24:20.720781+00:00",
+    "rows": 74,
+    "sha256": "7464c70d6a8437fc56199ca2ce83cb22d1832cfbee85b67138e164aa2ebaa3bc",
+    "source_url": "https://api.open.fec.gov/v1/schedules/schedule_a/?contributor_id=C00946111&two_year_transaction_period=2026&per_page=100&sort=contribution_receipt_date"
+  },
+  "output": {
+    "file": "receipts.ndjson",
+    "sha256": "3223dae38da5fb447fe4d952599ffba8c51e3432bbae6baf3389d638c010d1a2"
+  },
+  "registration": {
+    "document_sha256": "76004302f4cc8e95152676141ccc4ffc31bc310b8035a4ab986345f4018706bd",
+    "filing_id": "1957481",
+    "id": "1957481",
+    "kind": "disclosure",
+    "payload": {
+      "category": "original_fec_registration",
+      "committee_id": "C00946111",
+      "committee_name": "Anthropic PBC Political Action Committee (AnthroPAC)",
+      "connected_organization": "Anthropic PBC",
+      "ecosystems": [
+        "anthropic"
+      ],
+      "member_ids": [],
+      "registration_date": "2026-04-03"
+    },
+    "retrieved_at": "2026-12-11T03:27:27.648430+00:00",
+    "source_url": "https://docquery.fec.gov/dcdev/posted/1957481.fec",
+    "verification": "reported"
+  },
+  "spender_committee_id": "C00946111",
+  "verified_receipts": 53
+}

@@ -23,7 +23,7 @@ python -m ratcheck.classification compare packet.json runs/a/pass.json runs/huma
 
 For the evaluation set, draw records independently of financial exposure and include replies, quotes, pure reposts and poorly represented topics. Retain each annotator's first pass and any adjudicated reference separately. Require exact supporting spans, explicit policy scope, separate organization/official fields and separate target and judgment labels. A pure repost carries no author position in the new codebook. Run a second blind read for repeatability. Compare outputs with exact agreement and unweighted Cohen's kappa, using complete sets for multi-label agreement. Human-reference comparisons also report per-class precision, recall and their support. Empty denominators serialize as null. Report the sampling frame, per-stratum counts, abstentions and uncertainty alongside each metric.
 
-The pilot exposes a repeatable evaluation interface. An independent human reference corpus is still pending. No new human annotations or classification accuracy estimates have been claimed.
+The [version 1 manual evaluation sample](evaluation/README.md) provides 29 speech excerpts, an offline annotation form and a separate coordinator source key. Independent human reference labels and classifier accuracy estimates are pending.
 
 The initial [three-record pilot packet](pilot/packet.json) and [source index](pilot/key.json) exercise the new schema. Only the packet belongs in a reader's workspace. This convenience sample is too small for estimating classifier validity across platforms or policy domains.
 
