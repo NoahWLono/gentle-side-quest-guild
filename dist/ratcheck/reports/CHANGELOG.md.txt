@@ -2,6 +2,8 @@
 
 ## 2026-12-11
 
+The fifth edition retains two consecutive live collection runs. Four amendment-level rolls on H.R. 4346 add 1,060 recorded member choices. Legislative versions, amendments and chamber questions now link to their original documents. The calendar coverage view distinguishes records observed during a reporting period from dated activity identified afterward. House disclosure review preserves prior lines when a replacement PDF is unreadable. [Legislative audit](research/congress-legislation/README.md) · [Period definitions](docs/evidence.md)
+
 The fourth edition adds four fully audited FEC filings and 312 range checks, plus seven LD-203 headers and four separately verified contribution lines. The graph now distinguishes activities on quarterly LD-2 reports from prospective or current issues on LD-1 registrations. The SEC audit documents where RatCheck searched for Anthropic’s Form D identity. The public December research proposal has a verified pre-observation timestamp. [FEC supplement](audit/fec/followup/EDITION-02.md) · [LD-203 filings](research/ld203/README.md) · [SEC search](audit/sec-issuer/README.md) · [Protocol publication](research/protocols/RC-2027-01/README.md)
 
 The third public edition adds 53 recipient-side FEC filing observations across 47 congressional profiles and the PAC's registration. The [filing comparison](audit/pac_checks/CROSSVIEW.md) identifies possible counterparts, competing claims and an unmatched stop payment. Each member profile links the two disclosures separately. The [blinded evaluation packet](audit/social/evaluation/README.md) supplies 29 real excerpts for independent annotation. Human accuracy estimates are pending.

@@ -45,3 +45,13 @@ python -m ratcheck.classification seal audit/social/evaluation/v1/reader/packet.
 ```
 
 The sealing command validates evidence spans, label vocabulary, authorial-stance rules and presence of exactly one record per PID. It refuses to replace a conflicting pass. This packaging release contains no human reference and no measure of population accuracy. [Metric definitions and blinded model procedure](../classification.md)
+
+## Scheduled evaluation replay
+
+Monthly, quarterly and annual research runs recheck the [evaluation registry](registry.json). The registry pins the exact bytes of each blind packet, coordinator key, sampling manifest and approved sealed return. Version 1 contains 29 items, including two prior-model calibration items. Its 27 remaining items are eligible for a new-item evaluation. The current registry has zero human first passes, adjudicated references or classifier passes.
+
+For an approved return, store the sealed JSON under `<id>/coordinator/passes/` and add an entry to that study’s `passes` array. Use the fields `file` (JSON basename), `sha256` (file-byte SHA-256) and `role`. The three roles are `human_first`, `adjudicated_reference` and `classifier`. Register one reference per evaluation version. Every registered pass must cover every packet PID, including calibration items. The scorer checks the packet and prompt digests, version, completion timestamp, evidence spans and label rules on each pass. It compares reader pseudonyms across all roles. Coordinators are responsible for verifying independence, preserving the actual returns, and reviewing artifacts for release before registration.
+
+The replay records agreement for each pair of independent human first passes. A classifier comparison requires two human first passes completed by the time of adjudication, one separately identified human adjudicator and a model pass. New-item metrics exclude every PID flagged `prior_model_pilot` in the pinned key. Each comparison reports sample size, exact agreement and Cohen’s kappa overall and by source/interaction stratum. Classifier comparisons also report class support, precision and recall. Empty strata remain visible, and undefined statistics use JSON null. The review file records uncertainty and unclear labels by reader. These selected excerpts support a sample-specific comparison.
+
+Run the replay offline from the repository root with `python -m ratcheck.classification_review audit/social/evaluation --out <fresh-directory>`. The detailed result is written under `review/classification/<id>.json`. Use a new output directory for a changed registry. The public collection report gives reviewed return counts, calibration exclusions and evaluation status. Detailed scores require separate review before publication.

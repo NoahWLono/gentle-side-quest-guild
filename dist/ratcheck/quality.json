@@ -1,14 +1,15 @@
 {
   "by_verification": {
-    "reported": 2185
+    "reported": 2189,
+    "unresolved": 26
   },
   "collection_sources_latest_status": {
-    "blocked": 2,
-    "ok": 135,
+    "blocked": 3,
+    "ok": 161,
     "partial": 7
   },
   "counts": {
-    "current_records": 2185,
+    "current_records": 2215,
     "financial_records": 728,
     "unknown_amount": 0,
     "unknown_disclosure_date": 608,
@@ -17,21 +18,25 @@
   },
   "current_records_by_source": {
     "bluesky": 3,
+    "congress-0575009f6b95dc09": 1,
     "congress-06cb48fae1479fce": 1,
     "congress-19ae31feebe7d79c": 1,
     "congress-1e7e82ecc9850db5": 1,
     "congress-24193db3aca81fd6": 1,
     "congress-265aae582cf47933": 1,
     "congress-2e2b2a8ae93e6329": 1,
+    "congress-3529b9c588c1261a": 1,
     "congress-35bac06026e8b4cd": 1,
     "congress-36d69b0e6cd29892": 7,
     "congress-383b44a38564523c": 264,
     "congress-4df6a38b05c05261": 1,
     "congress-4e4eb34a7433cd62": 1,
     "congress-4ee5f5979a5776cf": 1,
+    "congress-52473a9e9c5e30bc": 1,
     "congress-826ff0a0d9d79272": 1,
     "congress-831f04822d4d9f27": 5,
     "congress-89206daea807615d": 1,
+    "congress-933a100b7d583347": 1,
     "congress-99edd01243b6fb8c": 438,
     "congress-a8809badb0952956": 1,
     "congress-b67cd4bc1edbe7ec": 1,
@@ -119,6 +124,7 @@
     "lda-anthropic": 80,
     "lda-ld203": 11,
     "lda-nvidia": 60,
+    "openfec_employee_anthropic": 26,
     "registry-cea-identities": 1,
     "registry-coefficient-good-ventures": 1,
     "registry-coefficient-history": 1,
@@ -146,243 +152,2492 @@
     "sec-nvidia-0001045810-26-000021": 1,
     "sec-nvidia-0001045810-26-000036": 1
   },
-  "history_records": 2185,
+  "history_records": 3909,
   "interpretation": "Smallest SHA-256 draws per stratum under a public month seed. Byte matches, field comparisons and pending reviews have separate statuses. Coverage refers only to ingested records and checked sources.",
-  "manifest_sha256": "54613fd3c5cd8fa2a4c845eddf95ecbd6a75beec71941b1aea202ffc09bde974",
+  "manifest_sha256": "7d56664028c0e8a0796ff62ecececbcdd2d252e04a2b9502a8150c010ec165d2",
   "method": "ratcheck-audit-v1",
   "period": "2026-12",
+  "period_reports": {
+    "as_of": "2026-12-11",
+    "first_check_day": "2026-12-11",
+    "manifest_sha256": "7d56664028c0e8a0796ff62ecececbcdd2d252e04a2b9502a8150c010ec165d2",
+    "periods": [
+      {
+        "cadence": "weekly",
+        "end": "2026-12-06",
+        "financial_dates": {},
+        "first_seen_records": 0,
+        "observation_revisions": 0,
+        "source_checks": {
+          "blocked": 0,
+          "ok": 0,
+          "partial": 0
+        },
+        "sources_checked": 0,
+        "start": "2026-11-30",
+        "withdrawal_revisions": 0
+      },
+      {
+        "cadence": "monthly",
+        "end": "2026-11-30",
+        "financial_dates": {
+          "sampled_personal_receipts_gross": {
+            "evidence": [
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-11-03",
+                "id": "employee-sample:2057252:anthropic:2026-11-03:C00416594:J000289",
+                "retrieved_at": "2026-12-11T03:01:52.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              }
+            ],
+            "identified_later": 1,
+            "known_by_close": 0
+          }
+        },
+        "first_seen_records": 0,
+        "observation_revisions": 0,
+        "source_checks": {
+          "blocked": 0,
+          "ok": 0,
+          "partial": 0
+        },
+        "sources_checked": 0,
+        "start": "2026-11-01",
+        "withdrawal_revisions": 0
+      },
+      {
+        "cadence": "quarterly",
+        "end": "2026-09-30",
+        "financial_dates": {
+          "pac_contribution": {
+            "evidence": [
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-07-07",
+                "id": "fec:C00946111:2007147:22761031",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-07-07",
+                "id": "fec:C00946111:2007147:22761033",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-07-07",
+                "id": "fec:C00946111:2007147:22761034",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-07-07",
+                "id": "fec:C00946111:2007147:22761035",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-07-07",
+                "id": "fec:C00946111:2007147:22761041",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-07-07",
+                "id": "fec:C00946111:2007147:22761044",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-07-07",
+                "id": "fec:C00946111:2007147:22761047",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-07-07",
+                "id": "fec:C00946111:2007147:22785513",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-08-06",
+                "id": "fec:C00946111:2013792:23134111",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-08-06",
+                "id": "fec:C00946111:2013792:23134114",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-08-06",
+                "id": "fec:C00946111:2013792:23134115",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-08-06",
+                "id": "fec:C00946111:2013792:23134192",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-08-06",
+                "id": "fec:C00946111:2013792:23134193",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-08-06",
+                "id": "fec:C00946111:2013792:23134194",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-08-06",
+                "id": "fec:C00946111:2013792:23134218",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-08-06",
+                "id": "fec:C00946111:2013792:23134219",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-08-06",
+                "id": "fec:C00946111:2013792:23134221",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-08-06",
+                "id": "fec:C00946111:2013792:23134223",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-08-06",
+                "id": "fec:C00946111:2013792:23134224",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-08-06",
+                "id": "fec:C00946111:2013792:23134225",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-08-06",
+                "id": "fec:C00946111:2013792:23134226",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-08-06",
+                "id": "fec:C00946111:2013792:23134227",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-08-06",
+                "id": "fec:C00946111:2013792:23134228",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-08-06",
+                "id": "fec:C00946111:2013792:23136881",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-08-06",
+                "id": "fec:C00946111:2013792:23136885",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-08-25",
+                "id": "fec:C00946111:2013792:23212538",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-08-25",
+                "id": "fec:C00946111:2013792:23212539",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-08-25",
+                "id": "fec:C00946111:2013792:23212543",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-08-25",
+                "id": "fec:C00946111:2013792:23212544",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-08-25",
+                "id": "fec:C00946111:2013792:23212545",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-08-25",
+                "id": "fec:C00946111:2013792:23212604",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-08-27",
+                "id": "fec:C00946111:2013792:23213614",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-18",
+                "id": "fec:C00946111:2031402:23265055",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-25",
+                "id": "fec:C00946111:2031402:23345076",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-25",
+                "id": "fec:C00946111:2031402:23345077",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-25",
+                "id": "fec:C00946111:2031402:23345078",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-25",
+                "id": "fec:C00946111:2031402:23345079",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-25",
+                "id": "fec:C00946111:2031402:23345080",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-25",
+                "id": "fec:C00946111:2031402:23345081",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-25",
+                "id": "fec:C00946111:2031402:23345082",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-25",
+                "id": "fec:C00946111:2031402:23345083",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-25",
+                "id": "fec:C00946111:2031402:23345084",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-25",
+                "id": "fec:C00946111:2031402:23345085",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-25",
+                "id": "fec:C00946111:2031402:23345086",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-25",
+                "id": "fec:C00946111:2031402:23345087",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-25",
+                "id": "fec:C00946111:2031402:23345088",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-25",
+                "id": "fec:C00946111:2031402:23345089",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-25",
+                "id": "fec:C00946111:2031402:23345090",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-25",
+                "id": "fec:C00946111:2031402:23345091",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-25",
+                "id": "fec:C00946111:2031402:23345092",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-25",
+                "id": "fec:C00946111:2031402:23345093",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-25",
+                "id": "fec:C00946111:2031402:23345094",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-25",
+                "id": "fec:C00946111:2031402:23345095",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-25",
+                "id": "fec:C00946111:2031402:23345096",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-25",
+                "id": "fec:C00946111:2031402:23345097",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-25",
+                "id": "fec:C00946111:2031402:23345098",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-25",
+                "id": "fec:C00946111:2031402:23345099",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-25",
+                "id": "fec:C00946111:2031402:23345100",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-25",
+                "id": "fec:C00946111:2031402:23345101",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-25",
+                "id": "fec:C00946111:2031402:23345102",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-25",
+                "id": "fec:C00946111:2031402:23345103",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-25",
+                "id": "fec:C00946111:2031402:23345104",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-25",
+                "id": "fec:C00946111:2031402:23345105",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-25",
+                "id": "fec:C00946111:2031402:23345106",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-25",
+                "id": "fec:C00946111:2031402:23345107",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-25",
+                "id": "fec:C00946111:2031402:23345110",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-25",
+                "id": "fec:C00946111:2031402:23345111",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-25",
+                "id": "fec:C00946111:2031402:23345112",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-25",
+                "id": "fec:C00946111:2031402:23345114",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-25",
+                "id": "fec:C00946111:2031402:23345115",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-25",
+                "id": "fec:C00946111:2031402:23345116",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-25",
+                "id": "fec:C00946111:2031402:23345117",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-25",
+                "id": "fec:C00946111:2031402:23345119",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-25",
+                "id": "fec:C00946111:2031402:23345121",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-25",
+                "id": "fec:C00946111:2031402:23345122",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-25",
+                "id": "fec:C00946111:2031402:23345123",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-25",
+                "id": "fec:C00946111:2031402:23345124",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-25",
+                "id": "fec:C00946111:2031402:23345125",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-25",
+                "id": "fec:C00946111:2031402:23345126",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-30",
+                "id": "fec:C00946111:2031402:23350796",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-30",
+                "id": "fec:C00946111:2031402:23350797",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-30",
+                "id": "fec:C00946111:2031402:23350798",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-30",
+                "id": "fec:C00946111:2031402:23350799",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-30",
+                "id": "fec:C00946111:2031402:23350800",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-30",
+                "id": "fec:C00946111:2031402:23350801",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-30",
+                "id": "fec:C00946111:2031402:23350804",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-30",
+                "id": "fec:C00946111:2031402:23350805",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-30",
+                "id": "fec:C00946111:2031402:23350806",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-30",
+                "id": "fec:C00946111:2031402:23350807",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-30",
+                "id": "fec:C00946111:2031402:23350808",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-30",
+                "id": "fec:C00946111:2031402:23350809",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-30",
+                "id": "fec:C00946111:2031402:23350810",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-30",
+                "id": "fec:C00946111:2031402:23350811",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-30",
+                "id": "fec:C00946111:2031402:23350812",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-30",
+                "id": "fec:C00946111:2031402:23350813",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-30",
+                "id": "fec:C00946111:2031402:23411995",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              }
+            ],
+            "identified_later": 96,
+            "known_by_close": 0
+          },
+          "pac_disbursement_reversal": {
+            "evidence": [
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-08-27",
+                "id": "fec:C00946111:2013792:23213613",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-14",
+                "id": "fec:C00946111:2031402:23412029",
+                "retrieved_at": "2026-12-11T03:03:06.000000Z",
+                "source": "fec",
+                "timing": "identified_later"
+              }
+            ],
+            "identified_later": 2,
+            "known_by_close": 0
+          },
+          "sampled_personal_receipts_gross": {
+            "evidence": [
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-08-09",
+                "id": "employee-sample:2009227:anthropic:2026-08-09:C00547240:M001196",
+                "retrieved_at": "2026-12-11T03:00:45.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-07-27",
+                "id": "employee-sample:2011697:anthropic:2026-07-27:C00933036:W000832",
+                "retrieved_at": "2026-12-11T03:01:32.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-08-09",
+                "id": "employee-sample:2012697:nvidia:2026-08-09:C00933036:W000832",
+                "retrieved_at": "2026-12-11T03:03:15.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-30",
+                "id": "employee-sample:2022291:anthropic:2026-09-30:C00592154:P000613",
+                "retrieved_at": "2026-12-11T03:00:55.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-07-16",
+                "id": "employee-sample:2022531:anthropic:2026-07-16:C00308676:W000779",
+                "retrieved_at": "2026-12-11T03:01:38.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-07-23",
+                "id": "employee-sample:2022531:anthropic:2026-07-23:C00308676:W000779",
+                "retrieved_at": "2026-12-11T03:01:38.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-25",
+                "id": "employee-sample:2022660:anthropic:2026-09-25:C00870949:S001229",
+                "retrieved_at": "2026-12-11T03:01:16.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-07",
+                "id": "employee-sample:2022926:anthropic:2026-09-07:C00671891:S001214",
+                "retrieved_at": "2026-12-11T03:01:19.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-08-06",
+                "id": "employee-sample:2022975:anthropic:2026-08-06:C00492991:B001277",
+                "retrieved_at": "2026-12-11T02:59:11.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-07-01",
+                "id": "employee-sample:2023487:nvidia:2026-07-01:C00558627:G000574",
+                "retrieved_at": "2026-12-11T03:02:24.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-30",
+                "id": "employee-sample:2023538:anthropic:2026-09-30:C00605592:J000298",
+                "retrieved_at": "2026-12-11T03:00:06.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-08-06",
+                "id": "employee-sample:2023640:anthropic:2026-08-06:C00588772:H001076",
+                "retrieved_at": "2026-12-11T02:59:56.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-08-13",
+                "id": "employee-sample:2023640:anthropic:2026-08-13:C00588772:H001076",
+                "retrieved_at": "2026-12-11T02:59:56.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-10",
+                "id": "employee-sample:2023640:anthropic:2026-09-10:C00588772:H001076",
+                "retrieved_at": "2026-12-11T02:59:56.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-17",
+                "id": "employee-sample:2023640:anthropic:2026-09-17:C00588772:H001076",
+                "retrieved_at": "2026-12-11T02:59:56.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-30",
+                "id": "employee-sample:2023931:nvidia:2026-09-30:C00574889:D000622",
+                "retrieved_at": "2026-12-11T03:02:21.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-08-13",
+                "id": "employee-sample:2023958:anthropic:2026-08-13:C00796086:M001224",
+                "retrieved_at": "2026-12-11T03:00:42.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-08-27",
+                "id": "employee-sample:2024133:nvidia:2026-08-27:C00437277:M001176",
+                "retrieved_at": "2026-12-11T03:02:44.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-24",
+                "id": "employee-sample:2024133:nvidia:2026-09-24:C00437277:M001176",
+                "retrieved_at": "2026-12-11T03:02:44.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-30",
+                "id": "employee-sample:2024580:anthropic:2026-09-30:C00510164:P000605",
+                "retrieved_at": "2026-12-11T03:00:58.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-09",
+                "id": "employee-sample:2024582:anthropic:2026-09-09:C00838060:A000380",
+                "retrieved_at": "2026-12-11T02:59:02.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-22",
+                "id": "employee-sample:2024582:anthropic:2026-09-22:C00838060:A000380",
+                "retrieved_at": "2026-12-11T02:59:02.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-25",
+                "id": "employee-sample:2024853:anthropic:2026-09-25:C00477240:G000568",
+                "retrieved_at": "2026-12-11T02:59:52.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-07-16",
+                "id": "employee-sample:2024960:anthropic:2026-07-16:C00606939:R000608",
+                "retrieved_at": "2026-12-11T03:01:07.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-08-26",
+                "id": "employee-sample:2024960:nvidia:2026-08-26:C00606939:R000608",
+                "retrieved_at": "2026-12-11T03:01:07.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-08-31",
+                "id": "employee-sample:2025006:anthropic:2026-08-31:C00718239:L000596",
+                "retrieved_at": "2026-12-11T03:00:26.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-08",
+                "id": "employee-sample:2025074:nvidia:2026-09-08:C00933036:W000832",
+                "retrieved_at": "2026-12-11T03:03:15.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-11",
+                "id": "employee-sample:2025074:nvidia:2026-09-11:C00933036:W000832",
+                "retrieved_at": "2026-12-11T03:03:15.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-07-08",
+                "id": "employee-sample:2025087:anthropic:2026-07-08:C00540732:S001194",
+                "retrieved_at": "2026-12-11T03:01:13.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-08-23",
+                "id": "employee-sample:2025400:anthropic:2026-08-23:C00499988:C001095",
+                "retrieved_at": "2026-12-11T02:59:27.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-08-10",
+                "id": "employee-sample:2025404:anthropic:2026-08-10:C00797175:B001318",
+                "retrieved_at": "2026-12-11T02:59:06.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-15",
+                "id": "employee-sample:2025404:anthropic:2026-09-15:C00797175:B001318",
+                "retrieved_at": "2026-12-11T02:59:06.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-10",
+                "id": "employee-sample:2025419:anthropic:2026-09-10:C00581074:S001200",
+                "retrieved_at": "2026-12-11T03:01:18.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-08-19",
+                "id": "employee-sample:2025567:anthropic:2026-08-19:C00503185:K000389",
+                "retrieved_at": "2026-12-11T03:00:11.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-07-29",
+                "id": "employee-sample:2025567:nvidia:2026-07-29:C00503185:K000389",
+                "retrieved_at": "2026-12-11T03:00:11.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-08-29",
+                "id": "employee-sample:2025567:nvidia:2026-08-29:C00503185:K000389",
+                "retrieved_at": "2026-12-11T03:00:11.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-20",
+                "id": "employee-sample:2025567:nvidia:2026-09-20:C00503185:K000389",
+                "retrieved_at": "2026-12-11T03:00:11.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-27",
+                "id": "employee-sample:2025567:nvidia:2026-09-27:C00503185:K000389",
+                "retrieved_at": "2026-12-11T03:00:11.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-28",
+                "id": "employee-sample:2025567:nvidia:2026-09-28:C00503185:K000389",
+                "retrieved_at": "2026-12-11T03:00:11.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-29",
+                "id": "employee-sample:2025567:nvidia:2026-09-29:C00503185:K000389",
+                "retrieved_at": "2026-12-11T03:00:11.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-07-23",
+                "id": "employee-sample:2025759:anthropic:2026-07-23:C00443218:W000437",
+                "retrieved_at": "2026-12-11T03:01:35.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-30",
+                "id": "employee-sample:2025931:anthropic:2026-09-30:C00794727:F000477",
+                "retrieved_at": "2026-12-11T02:59:44.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-07-08",
+                "id": "employee-sample:2026014:nvidia:2026-07-08:C00343871:S001150",
+                "retrieved_at": "2026-12-11T03:01:14.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-28",
+                "id": "employee-sample:2026014:nvidia:2026-09-28:C00343871:S001150",
+                "retrieved_at": "2026-12-11T03:01:14.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-07-04",
+                "id": "employee-sample:2026221:anthropic:2026-07-04:C00558825:M001215",
+                "retrieved_at": "2026-12-11T03:00:38.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-08-13",
+                "id": "employee-sample:2026221:anthropic:2026-08-13:C00558825:M001215",
+                "retrieved_at": "2026-12-11T03:00:38.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-08-13",
+                "id": "employee-sample:2026761:anthropic:2026-08-13:C00763649:C001125",
+                "retrieved_at": "2026-12-11T02:59:17.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-08-19",
+                "id": "employee-sample:2026761:anthropic:2026-08-19:C00763649:C001125",
+                "retrieved_at": "2026-12-11T02:59:17.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-10",
+                "id": "employee-sample:2026761:anthropic:2026-09-10:C00763649:C001125",
+                "retrieved_at": "2026-12-11T02:59:17.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-08-06",
+                "id": "employee-sample:2026770:anthropic:2026-08-06:C00438713:W000805",
+                "retrieved_at": "2026-12-11T03:02:03.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-08-26",
+                "id": "employee-sample:2026770:nvidia:2026-08-26:C00438713:W000805",
+                "retrieved_at": "2026-12-11T03:02:03.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-07-15",
+                "id": "employee-sample:2026921:nvidia:2026-07-15:C00736876:W000790",
+                "retrieved_at": "2026-12-11T03:03:17.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-08-25",
+                "id": "employee-sample:2026921:nvidia:2026-08-25:C00736876:W000790",
+                "retrieved_at": "2026-12-11T03:03:17.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-07-23",
+                "id": "employee-sample:2026949:anthropic:2026-07-23:C00367862:R000575",
+                "retrieved_at": "2026-12-11T03:01:06.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-07-29",
+                "id": "employee-sample:2026949:anthropic:2026-07-29:C00367862:R000575",
+                "retrieved_at": "2026-12-11T03:01:06.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-08-06",
+                "id": "employee-sample:2026949:anthropic:2026-08-06:C00367862:R000575",
+                "retrieved_at": "2026-12-11T03:01:06.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-08-13",
+                "id": "employee-sample:2026949:anthropic:2026-08-13:C00367862:R000575",
+                "retrieved_at": "2026-12-11T03:01:06.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-08-27",
+                "id": "employee-sample:2026949:anthropic:2026-08-27:C00367862:R000575",
+                "retrieved_at": "2026-12-11T03:01:06.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-21",
+                "id": "employee-sample:2026949:anthropic:2026-09-21:C00367862:R000575",
+                "retrieved_at": "2026-12-11T03:01:06.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-08-28",
+                "id": "employee-sample:2027025:nvidia:2026-08-28:C00801985:K000401",
+                "retrieved_at": "2026-12-11T03:02:35.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-23",
+                "id": "employee-sample:2027053:nvidia:2026-09-23:C00660464:P000614",
+                "retrieved_at": "2026-12-11T03:00:56.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-08-27",
+                "id": "employee-sample:2027329:anthropic:2026-08-27:C00443689:L000570",
+                "retrieved_at": "2026-12-11T03:00:24.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-10",
+                "id": "employee-sample:2027329:anthropic:2026-09-10:C00443689:L000570",
+                "retrieved_at": "2026-12-11T03:00:24.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-25",
+                "id": "employee-sample:2027329:anthropic:2026-09-25:C00443689:L000570",
+                "retrieved_at": "2026-12-11T03:00:24.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-08-26",
+                "id": "employee-sample:2027342:anthropic:2026-08-26:C00815290:R000579",
+                "retrieved_at": "2026-12-11T03:01:10.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-08-10",
+                "id": "employee-sample:2027623:anthropic:2026-08-10:C00445023:G000558",
+                "retrieved_at": "2026-12-11T02:59:53.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-08-23",
+                "id": "employee-sample:2027623:anthropic:2026-08-23:C00445023:G000558",
+                "retrieved_at": "2026-12-11T02:59:53.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-01",
+                "id": "employee-sample:2027623:anthropic:2026-09-01:C00445023:G000558",
+                "retrieved_at": "2026-12-11T02:59:53.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-28",
+                "id": "employee-sample:2027653:anthropic:2026-09-28:C00440362:R000584",
+                "retrieved_at": "2026-12-11T03:01:04.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-07-22",
+                "id": "employee-sample:2027833:anthropic:2026-07-22:C00795211:D000230",
+                "retrieved_at": "2026-12-11T02:59:33.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-08-29",
+                "id": "employee-sample:2028079:anthropic:2026-08-29:C00395848:C001061",
+                "retrieved_at": "2026-12-11T02:59:22.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-08-26",
+                "id": "employee-sample:2030043:anthropic:2026-08-26:C00416594:J000289",
+                "retrieved_at": "2026-12-11T03:00:07.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-30",
+                "id": "employee-sample:2030043:anthropic:2026-09-30:C00416594:J000289",
+                "retrieved_at": "2026-12-11T03:00:07.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-08-05",
+                "id": "employee-sample:2038641:anthropic:2026-08-05:C00670844:D000631",
+                "retrieved_at": "2026-12-11T02:59:34.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-08-19",
+                "id": "employee-sample:2038641:anthropic:2026-08-19:C00670844:D000631",
+                "retrieved_at": "2026-12-11T02:59:34.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-07-31",
+                "id": "employee-sample:2045976:anthropic:2026-07-31:C00795005:M001225",
+                "retrieved_at": "2026-12-11T03:00:46.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-08-02",
+                "id": "employee-sample:2045976:anthropic:2026-08-02:C00795005:M001225",
+                "retrieved_at": "2026-12-11T03:00:46.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-08-28",
+                "id": "employee-sample:2045976:anthropic:2026-08-28:C00795005:M001225",
+                "retrieved_at": "2026-12-11T03:00:46.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-08-30",
+                "id": "employee-sample:2045976:anthropic:2026-08-30:C00795005:M001225",
+                "retrieved_at": "2026-12-11T03:00:46.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-07-16",
+                "id": "employee-sample:2046400:anthropic:2026-07-16:C00720078:O000019",
+                "retrieved_at": "2026-12-11T03:00:48.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-07-17",
+                "id": "employee-sample:2046400:anthropic:2026-07-17:C00720078:O000019",
+                "retrieved_at": "2026-12-11T03:00:48.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-08-10",
+                "id": "employee-sample:2046400:anthropic:2026-08-10:C00720078:O000019",
+                "retrieved_at": "2026-12-11T03:00:48.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-08-11",
+                "id": "employee-sample:2046400:anthropic:2026-08-11:C00720078:O000019",
+                "retrieved_at": "2026-12-11T03:00:48.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-08-13",
+                "id": "employee-sample:2046400:anthropic:2026-08-13:C00720078:O000019",
+                "retrieved_at": "2026-12-11T03:00:48.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-11",
+                "id": "employee-sample:2046400:anthropic:2026-09-11:C00720078:O000019",
+                "retrieved_at": "2026-12-11T03:00:48.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-14",
+                "id": "employee-sample:2046400:anthropic:2026-09-14:C00720078:O000019",
+                "retrieved_at": "2026-12-11T03:00:48.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-08-10",
+                "id": "employee-sample:2046941:anthropic:2026-08-10:C00435974:H001052",
+                "retrieved_at": "2026-12-11T02:59:55.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-08-19",
+                "id": "employee-sample:2046941:anthropic:2026-08-19:C00435974:H001052",
+                "retrieved_at": "2026-12-11T02:59:55.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-30",
+                "id": "employee-sample:2047032:anthropic:2026-09-30:C00661561:C001118",
+                "retrieved_at": "2026-12-11T02:59:23.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-07-01",
+                "id": "employee-sample:2051408:anthropic:2026-07-01:C00729954:G000597",
+                "retrieved_at": "2026-12-11T03:01:47.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-07-16",
+                "id": "employee-sample:2051787:anthropic:2026-07-16:C00492785:C001098",
+                "retrieved_at": "2026-12-11T03:01:43.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-08-04",
+                "id": "employee-sample:2052240:nvidia:2026-08-04:C00719294:P000048",
+                "retrieved_at": "2026-12-11T03:03:00.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2026-09-04",
+                "id": "employee-sample:2052240:nvidia:2026-09-04:C00719294:P000048",
+                "retrieved_at": "2026-12-11T03:03:00.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              }
+            ],
+            "identified_later": 93,
+            "known_by_close": 0
+          }
+        },
+        "first_seen_records": 0,
+        "observation_revisions": 0,
+        "source_checks": {
+          "blocked": 0,
+          "ok": 0,
+          "partial": 0
+        },
+        "sources_checked": 0,
+        "start": "2026-07-01",
+        "withdrawal_revisions": 0
+      },
+      {
+        "cadence": "annual",
+        "end": "2025-12-31",
+        "financial_dates": {
+          "sampled_personal_receipts_gross": {
+            "evidence": [
+              {
+                "closing_retrieved_at": null,
+                "date": "2025-03-05",
+                "id": "employee-sample:1886959:anthropic:2025-03-05:C00503185:K000389",
+                "retrieved_at": "2026-12-11T03:00:10.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2025-03-20",
+                "id": "employee-sample:1887097:nvidia:2025-03-20:C00437277:M001176",
+                "retrieved_at": "2026-12-11T03:02:41.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2025-03-20",
+                "id": "employee-sample:1887566:nvidia:2025-03-20:C00257642:M001111",
+                "retrieved_at": "2026-12-11T03:02:45.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2025-05-08",
+                "id": "employee-sample:1901853:nvidia:2025-05-08:C00608398:K000393",
+                "retrieved_at": "2026-12-11T03:02:32.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2025-06-30",
+                "id": "employee-sample:1901934:anthropic:2025-06-30:C00503185:K000389",
+                "retrieved_at": "2026-12-11T03:00:10.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2025-06-17",
+                "id": "employee-sample:1902026:nvidia:2025-06-17:C00196774:M000133",
+                "retrieved_at": "2026-12-11T03:02:38.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2025-06-30",
+                "id": "employee-sample:1902118:nvidia:2025-06-30:C00858688:L000607",
+                "retrieved_at": "2026-12-11T03:02:36.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2025-06-12",
+                "id": "employee-sample:1902526:nvidia:2025-06-12:C00765800:F000479",
+                "retrieved_at": "2026-12-11T03:02:22.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2025-06-30",
+                "id": "employee-sample:1902579:nvidia:2025-06-30:C00840017:A000382",
+                "retrieved_at": "2026-12-11T03:02:06.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2025-04-02",
+                "id": "employee-sample:1906219:nvidia:2025-04-02:C00558627:G000574",
+                "retrieved_at": "2026-12-11T03:02:23.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2025-06-24",
+                "id": "employee-sample:1906219:nvidia:2025-06-24:C00558627:G000574",
+                "retrieved_at": "2026-12-11T03:02:23.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2025-09-11",
+                "id": "employee-sample:1919777:anthropic:2025-09-11:C00462374:C001087",
+                "retrieved_at": "2026-12-11T02:59:29.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2025-07-09",
+                "id": "employee-sample:1920112:nvidia:2025-07-09:C00574889:D000622",
+                "retrieved_at": "2026-12-11T03:02:20.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2025-09-19",
+                "id": "employee-sample:1920271:nvidia:2025-09-19:C00438713:W000805",
+                "retrieved_at": "2026-12-11T03:03:16.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2025-09-30",
+                "id": "employee-sample:1920271:nvidia:2025-09-30:C00438713:W000805",
+                "retrieved_at": "2026-12-11T03:03:16.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2025-09-04",
+                "id": "employee-sample:1920284:anthropic:2025-09-04:C00577999:B001299",
+                "retrieved_at": "2026-12-11T02:59:06.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2025-08-21",
+                "id": "employee-sample:1920370:nvidia:2025-08-21:C00437277:M001176",
+                "retrieved_at": "2026-12-11T03:02:42.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2025-09-30",
+                "id": "employee-sample:1920370:nvidia:2025-09-30:C00437277:M001176",
+                "retrieved_at": "2026-12-11T03:02:42.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2025-09-25",
+                "id": "employee-sample:1920467:nvidia:2025-09-25:C00904466:K000391",
+                "retrieved_at": "2026-12-11T03:00:13.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2025-09-15",
+                "id": "employee-sample:1920491:anthropic:2025-09-15:C00503185:K000389",
+                "retrieved_at": "2026-12-11T03:00:11.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2025-09-16",
+                "id": "employee-sample:1920491:anthropic:2025-09-16:C00503185:K000389",
+                "retrieved_at": "2026-12-11T03:00:11.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2025-09-30",
+                "id": "employee-sample:1920491:nvidia:2025-09-30:C00503185:K000389",
+                "retrieved_at": "2026-12-11T03:00:11.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2025-09-29",
+                "id": "employee-sample:1920520:anthropic:2025-09-29:C00561530:M001194",
+                "retrieved_at": "2026-12-11T03:00:40.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2025-07-08",
+                "id": "employee-sample:1920965:nvidia:2025-07-08:C00606939:R000608",
+                "retrieved_at": "2026-12-11T03:03:03.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2025-07-02",
+                "id": "employee-sample:1920997:nvidia:2025-07-02:C00696526:K000377",
+                "retrieved_at": "2026-12-11T03:02:30.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2025-09-29",
+                "id": "employee-sample:1920997:nvidia:2025-09-29:C00696526:K000377",
+                "retrieved_at": "2026-12-11T03:02:30.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2025-09-29",
+                "id": "employee-sample:1921015:nvidia:2025-09-29:C00639146:H001090",
+                "retrieved_at": "2026-12-11T03:02:27.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2025-09-24",
+                "id": "employee-sample:1921099:nvidia:2025-09-24:C00558627:G000574",
+                "retrieved_at": "2026-12-11T03:02:23.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2025-07-26",
+                "id": "employee-sample:1921124:anthropic:2025-07-26:C00532465:R000605",
+                "retrieved_at": "2026-12-11T03:01:07.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2025-09-25",
+                "id": "employee-sample:1921322:nvidia:2025-09-25:C00540500:B001288",
+                "retrieved_at": "2026-12-11T03:02:07.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2025-03-10",
+                "id": "employee-sample:1923282:nvidia:2025-03-10:C00540500:B001288",
+                "retrieved_at": "2026-12-11T03:02:08.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2025-04-21",
+                "id": "employee-sample:1923283:nvidia:2025-04-21:C00540500:B001288",
+                "retrieved_at": "2026-12-11T03:02:08.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2025-09-30",
+                "id": "employee-sample:1923977:nvidia:2025-09-30:C00858688:L000607",
+                "retrieved_at": "2026-12-11T03:02:36.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2025-09-30",
+                "id": "employee-sample:1924345:nvidia:2025-09-30:C00196774:M000133",
+                "retrieved_at": "2026-12-11T03:02:38.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2025-10-06",
+                "id": "employee-sample:1932456:anthropic:2025-10-06:C00632257:M001199",
+                "retrieved_at": "2026-12-11T03:00:30.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2025-11-26",
+                "id": "employee-sample:1937362:nvidia:2025-11-26:C00608398:K000393",
+                "retrieved_at": "2026-12-11T03:02:32.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2025-12-23",
+                "id": "employee-sample:1938625:nvidia:2025-12-23:C00558627:G000574",
+                "retrieved_at": "2026-12-11T03:02:24.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2025-10-23",
+                "id": "employee-sample:1938737:anthropic:2025-10-23:C00657833:R000610",
+                "retrieved_at": "2026-12-11T03:01:58.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2025-10-20",
+                "id": "employee-sample:1939484:nvidia:2025-10-20:C00574889:D000622",
+                "retrieved_at": "2026-12-11T03:02:20.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2025-12-31",
+                "id": "employee-sample:1939484:nvidia:2025-12-31:C00574889:D000622",
+                "retrieved_at": "2026-12-11T03:02:20.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2025-12-29",
+                "id": "employee-sample:1939583:nvidia:2025-12-29:C00437277:M001176",
+                "retrieved_at": "2026-12-11T03:02:42.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2025-12-15",
+                "id": "employee-sample:1940216:nvidia:2025-12-15:C00503185:K000389",
+                "retrieved_at": "2026-12-11T03:02:33.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2025-12-29",
+                "id": "employee-sample:1940328:nvidia:2025-12-29:C00575126:R000606",
+                "retrieved_at": "2026-12-11T03:03:01.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2025-12-31",
+                "id": "employee-sample:1940714:nvidia:2025-12-31:C00420760:H001042",
+                "retrieved_at": "2026-12-11T03:02:28.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2025-10-20",
+                "id": "employee-sample:1941892:nvidia:2025-10-20:C00257642:M001111",
+                "retrieved_at": "2026-12-11T03:00:46.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2025-12-11",
+                "id": "employee-sample:1941937:anthropic:2025-12-11:C00555888:B001292",
+                "retrieved_at": "2026-12-11T02:59:09.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2025-09-30",
+                "id": "employee-sample:1942256:nvidia:2025-09-30:C00660464:P000614",
+                "retrieved_at": "2026-12-11T03:02:56.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2025-10-29",
+                "id": "employee-sample:1942712:nvidia:2025-10-29:C00606939:R000608",
+                "retrieved_at": "2026-12-11T03:03:03.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2025-12-23",
+                "id": "employee-sample:1943228:nvidia:2025-12-23:C00343871:S001150",
+                "retrieved_at": "2026-12-11T03:03:07.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2025-12-08",
+                "id": "employee-sample:1944128:anthropic:2025-12-08:C00445023:G000558",
+                "retrieved_at": "2026-12-11T03:01:48.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2025-11-03",
+                "id": "employee-sample:1945887:anthropic:2025-11-03:C00720078:O000019",
+                "retrieved_at": "2026-12-11T03:00:47.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2025-03-19",
+                "id": "employee-sample:1959643:nvidia:2025-03-19:C00575548:C001113",
+                "retrieved_at": "2026-12-11T03:02:40.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2025-06-18",
+                "id": "employee-sample:1959692:nvidia:2025-06-18:C00575548:C001113",
+                "retrieved_at": "2026-12-11T03:02:40.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2025-10-07",
+                "id": "employee-sample:1961457:anthropic:2025-10-07:C00703058:K000398",
+                "retrieved_at": "2026-12-11T03:01:53.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2025-03-31",
+                "id": "employee-sample:1964671:nvidia:2025-03-31:C00858688:L000607",
+                "retrieved_at": "2026-12-11T03:02:37.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2025-12-22",
+                "id": "employee-sample:1965606:nvidia:2025-12-22:C00438713:W000805",
+                "retrieved_at": "2026-12-11T03:01:32.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              },
+              {
+                "closing_retrieved_at": null,
+                "date": "2025-12-23",
+                "id": "employee-sample:1997320:nvidia:2025-12-23:C00660464:P000614",
+                "retrieved_at": "2026-12-11T03:02:56.000000Z",
+                "source": "fec_employee_audit",
+                "timing": "identified_later"
+              }
+            ],
+            "identified_later": 57,
+            "known_by_close": 0
+          }
+        },
+        "first_seen_records": 0,
+        "observation_revisions": 0,
+        "source_checks": {
+          "blocked": 0,
+          "ok": 0,
+          "partial": 0
+        },
+        "sources_checked": 0,
+        "start": "2025-01-01",
+        "withdrawal_revisions": 0
+      }
+    ],
+    "undated_financial_records": 91
+  },
   "review_alerts": 0,
   "sample_results": {
-    "receipt_review_pending": 59
+    "receipt_review_pending": 61
   },
   "source_health": {
     "bluesky": {
-      "checked_at": "2026-12-11T03:02:52.729585Z",
-      "detail": "Reached the end of the visible feed for wyden.senate.gov over 29 pages. Found 3 candidates. Other accounts and deleted material are outside this source's current coverage.",
-      "latest_ok": "2026-12-11T03:02:52.729585Z",
+      "checked_at": "2026-12-11T03:56:35.658821Z",
+      "detail": "One official account (wyden.senate.gov). Examined one feed page of 100 items. 0 in-scope candidate records. Reached prior head or end of visible feed.",
+      "latest_ok": "2026-12-11T03:56:35.658821Z",
+      "status": "ok"
+    },
+    "congress-02064e7de72e9b9d": {
+      "checked_at": "2026-12-11T03:56:23.000000Z",
+      "detail": "Fetched and parsed this resource",
+      "latest_ok": "2026-12-11T03:56:23.000000Z",
+      "status": "ok"
+    },
+    "congress-0575009f6b95dc09": {
+      "checked_at": "2026-12-11T03:56:26.000000Z",
+      "detail": "Fetched and parsed this resource",
+      "latest_ok": "2026-12-11T03:56:26.000000Z",
       "status": "ok"
     },
     "congress-06cb48fae1479fce": {
-      "checked_at": "2026-12-11T03:01:05.000000Z",
+      "checked_at": "2026-12-11T03:56:28.000000Z",
       "detail": "Fetched and parsed this resource",
-      "latest_ok": "2026-12-11T03:01:05.000000Z",
+      "latest_ok": "2026-12-11T03:56:28.000000Z",
+      "status": "ok"
+    },
+    "congress-0d1469de7890eb16": {
+      "checked_at": "2026-12-11T03:56:25.000000Z",
+      "detail": "Fetched and parsed this resource",
+      "latest_ok": "2026-12-11T03:56:25.000000Z",
+      "status": "ok"
+    },
+    "congress-0fdeae3ee4ef90d2": {
+      "checked_at": "2026-12-11T03:56:21.000000Z",
+      "detail": "Fetched and parsed this resource",
+      "latest_ok": "2026-12-11T03:56:21.000000Z",
       "status": "ok"
     },
     "congress-17dca6a5e6b9fb13": {
-      "checked_at": "2026-12-11T03:02:59.000000Z",
+      "checked_at": "2026-12-11T03:56:29.000000Z",
       "detail": "Fetched and parsed this resource",
-      "latest_ok": "2026-12-11T03:02:59.000000Z",
+      "latest_ok": "2026-12-11T03:56:29.000000Z",
       "status": "ok"
     },
     "congress-19ae31feebe7d79c": {
-      "checked_at": "2026-12-11T03:01:03.000000Z",
+      "checked_at": "2026-12-11T03:56:25.000000Z",
       "detail": "Fetched and parsed this resource",
-      "latest_ok": "2026-12-11T03:01:03.000000Z",
+      "latest_ok": "2026-12-11T03:56:25.000000Z",
       "status": "ok"
     },
     "congress-1e6980b46e1a6acb": {
-      "checked_at": "2026-12-11T03:02:59.000000Z",
+      "checked_at": "2026-12-11T03:56:30.000000Z",
       "detail": "Fetched and parsed this resource",
-      "latest_ok": "2026-12-11T03:02:59.000000Z",
+      "latest_ok": "2026-12-11T03:56:30.000000Z",
       "status": "ok"
     },
     "congress-1e7e82ecc9850db5": {
-      "checked_at": "2026-12-11T03:01:02.000000Z",
+      "checked_at": "2026-12-11T03:56:25.000000Z",
       "detail": "Fetched and parsed this resource",
-      "latest_ok": "2026-12-11T03:01:02.000000Z",
+      "latest_ok": "2026-12-11T03:56:25.000000Z",
+      "status": "ok"
+    },
+    "congress-22e759937eaab950": {
+      "checked_at": "2026-12-11T03:56:21.000000Z",
+      "detail": "Fetched and parsed this resource",
+      "latest_ok": "2026-12-11T03:56:21.000000Z",
       "status": "ok"
     },
     "congress-24193db3aca81fd6": {
-      "checked_at": "2026-12-11T03:01:04.000000Z",
+      "checked_at": "2026-12-11T03:56:27.000000Z",
       "detail": "Fetched and parsed this resource",
-      "latest_ok": "2026-12-11T03:01:04.000000Z",
+      "latest_ok": "2026-12-11T03:56:27.000000Z",
       "status": "ok"
     },
     "congress-265aae582cf47933": {
-      "checked_at": "2026-12-11T03:01:03.000000Z",
+      "checked_at": "2026-12-11T03:56:26.000000Z",
       "detail": "Fetched and parsed this resource",
-      "latest_ok": "2026-12-11T03:01:03.000000Z",
+      "latest_ok": "2026-12-11T03:56:26.000000Z",
       "status": "ok"
     },
     "congress-2e2b2a8ae93e6329": {
-      "checked_at": "2026-12-11T03:01:02.000000Z",
+      "checked_at": "2026-12-11T03:56:24.000000Z",
       "detail": "Fetched and parsed this resource",
-      "latest_ok": "2026-12-11T03:01:02.000000Z",
+      "latest_ok": "2026-12-11T03:56:24.000000Z",
       "status": "ok"
     },
     "congress-2eb4533815ca3cef": {
-      "checked_at": "2026-12-11T03:02:43.000000Z",
+      "checked_at": "2026-12-11T03:56:29.000000Z",
       "detail": "Fetched and parsed this resource",
-      "latest_ok": "2026-12-11T03:02:43.000000Z",
+      "latest_ok": "2026-12-11T03:56:29.000000Z",
       "status": "ok"
     },
     "congress-2f08551ee86c0fa4": {
-      "checked_at": "2026-12-11T03:02:58.000000Z",
+      "checked_at": "2026-12-11T03:56:29.000000Z",
       "detail": "Fetched and parsed this resource",
-      "latest_ok": "2026-12-11T03:02:58.000000Z",
+      "latest_ok": "2026-12-11T03:56:29.000000Z",
+      "status": "ok"
+    },
+    "congress-3529b9c588c1261a": {
+      "checked_at": "2026-12-11T03:56:28.000000Z",
+      "detail": "Fetched and parsed this resource",
+      "latest_ok": "2026-12-11T03:56:28.000000Z",
       "status": "ok"
     },
     "congress-35bac06026e8b4cd": {
-      "checked_at": "2026-12-11T03:01:04.000000Z",
+      "checked_at": "2026-12-11T03:56:27.000000Z",
       "detail": "Fetched and parsed this resource",
-      "latest_ok": "2026-12-11T03:01:04.000000Z",
+      "latest_ok": "2026-12-11T03:56:27.000000Z",
+      "status": "ok"
+    },
+    "congress-36af5011353a5cdc": {
+      "checked_at": "2026-12-11T03:56:22.000000Z",
+      "detail": "Fetched and parsed this resource",
+      "latest_ok": "2026-12-11T03:56:22.000000Z",
       "status": "ok"
     },
     "congress-36d69b0e6cd29892": {
-      "checked_at": "2026-12-11T03:01:05.000000Z",
+      "checked_at": "2026-12-11T03:56:28.000000Z",
       "detail": "Fetched and parsed this resource",
-      "latest_ok": "2026-12-11T03:01:05.000000Z",
+      "latest_ok": "2026-12-11T03:56:28.000000Z",
       "status": "ok"
     },
     "congress-383b44a38564523c": {
-      "checked_at": "2026-12-11T03:01:00.000000Z",
+      "checked_at": "2026-12-11T03:56:17.000000Z",
       "detail": "Fetched and parsed this resource",
-      "latest_ok": "2026-12-11T03:01:00.000000Z",
+      "latest_ok": "2026-12-11T03:56:17.000000Z",
+      "status": "ok"
+    },
+    "congress-406a6bddd3eb87e4": {
+      "checked_at": "2026-12-11T03:56:24.000000Z",
+      "detail": "Fetched and parsed this resource",
+      "latest_ok": "2026-12-11T03:56:24.000000Z",
+      "status": "ok"
+    },
+    "congress-46aca8812aea23f2": {
+      "checked_at": "2026-12-11T03:56:24.000000Z",
+      "detail": "Fetched and parsed this resource",
+      "latest_ok": "2026-12-11T03:56:24.000000Z",
       "status": "ok"
     },
     "congress-4df6a38b05c05261": {
-      "checked_at": "2026-12-11T03:01:03.000000Z",
+      "checked_at": "2026-12-11T03:56:26.000000Z",
       "detail": "Fetched and parsed this resource",
-      "latest_ok": "2026-12-11T03:01:03.000000Z",
+      "latest_ok": "2026-12-11T03:56:26.000000Z",
       "status": "ok"
     },
     "congress-4e4eb34a7433cd62": {
-      "checked_at": "2026-12-11T03:03:00.000000Z",
+      "checked_at": "2026-12-11T03:56:30.000000Z",
       "detail": "Fetched and parsed this resource",
-      "latest_ok": "2026-12-11T03:03:00.000000Z",
+      "latest_ok": "2026-12-11T03:56:30.000000Z",
       "status": "ok"
     },
     "congress-4ee5f5979a5776cf": {
-      "checked_at": "2026-12-11T03:01:03.000000Z",
+      "checked_at": "2026-12-11T03:56:27.000000Z",
       "detail": "Fetched and parsed this resource",
-      "latest_ok": "2026-12-11T03:01:03.000000Z",
+      "latest_ok": "2026-12-11T03:56:27.000000Z",
+      "status": "ok"
+    },
+    "congress-5080e82d141a18dc": {
+      "checked_at": "2026-12-11T03:56:22.000000Z",
+      "detail": "Fetched and parsed this resource",
+      "latest_ok": "2026-12-11T03:56:22.000000Z",
+      "status": "ok"
+    },
+    "congress-52473a9e9c5e30bc": {
+      "checked_at": "2026-12-11T03:56:26.000000Z",
+      "detail": "Fetched and parsed this resource",
+      "latest_ok": "2026-12-11T03:56:26.000000Z",
+      "status": "ok"
+    },
+    "congress-595b0f0899b547c7": {
+      "checked_at": "2026-12-11T03:56:25.000000Z",
+      "detail": "Fetched and parsed this resource",
+      "latest_ok": "2026-12-11T03:56:25.000000Z",
+      "status": "ok"
+    },
+    "congress-5a632b9c180cbba0": {
+      "checked_at": "2026-12-11T03:56:23.000000Z",
+      "detail": "Fetched and parsed this resource",
+      "latest_ok": "2026-12-11T03:56:23.000000Z",
+      "status": "ok"
+    },
+    "congress-6656014c7ed5d473": {
+      "checked_at": "2026-12-11T03:56:24.000000Z",
+      "detail": "Fetched and parsed this resource",
+      "latest_ok": "2026-12-11T03:56:24.000000Z",
+      "status": "ok"
+    },
+    "congress-7bb50023646ef9b5": {
+      "checked_at": "2026-12-11T03:56:26.000000Z",
+      "detail": "Fetched and parsed this resource",
+      "latest_ok": "2026-12-11T03:56:26.000000Z",
       "status": "ok"
     },
     "congress-826ff0a0d9d79272": {
-      "checked_at": "2026-12-11T03:02:59.000000Z",
+      "checked_at": "2026-12-11T03:56:30.000000Z",
       "detail": "Fetched and parsed this resource",
-      "latest_ok": "2026-12-11T03:02:59.000000Z",
+      "latest_ok": "2026-12-11T03:56:30.000000Z",
       "status": "ok"
     },
     "congress-83009b26cacdd0af": {
-      "checked_at": "2026-12-11T03:02:59.000000Z",
+      "checked_at": "2026-12-11T03:56:29.000000Z",
       "detail": "Fetched and parsed this resource",
-      "latest_ok": "2026-12-11T03:02:59.000000Z",
+      "latest_ok": "2026-12-11T03:56:29.000000Z",
       "status": "ok"
     },
     "congress-831f04822d4d9f27": {
-      "checked_at": "2026-12-11T03:01:05.000000Z",
+      "checked_at": "2026-12-11T03:56:29.000000Z",
       "detail": "Fetched and parsed this resource",
-      "latest_ok": "2026-12-11T03:01:05.000000Z",
+      "latest_ok": "2026-12-11T03:56:29.000000Z",
       "status": "ok"
     },
     "congress-89206daea807615d": {
-      "checked_at": "2026-12-11T03:01:04.000000Z",
+      "checked_at": "2026-12-11T03:56:27.000000Z",
       "detail": "Fetched and parsed this resource",
-      "latest_ok": "2026-12-11T03:01:04.000000Z",
+      "latest_ok": "2026-12-11T03:56:27.000000Z",
+      "status": "ok"
+    },
+    "congress-8cd8df8e754736c7": {
+      "checked_at": "2026-12-11T03:56:23.000000Z",
+      "detail": "Fetched and parsed this resource",
+      "latest_ok": "2026-12-11T03:56:23.000000Z",
+      "status": "ok"
+    },
+    "congress-933a100b7d583347": {
+      "checked_at": "2026-12-11T03:56:28.000000Z",
+      "detail": "Fetched and parsed this resource",
+      "latest_ok": "2026-12-11T03:56:28.000000Z",
+      "status": "ok"
+    },
+    "congress-942d2d2c0753118a": {
+      "checked_at": "2026-12-11T03:56:25.000000Z",
+      "detail": "Fetched and parsed this resource",
+      "latest_ok": "2026-12-11T03:56:25.000000Z",
       "status": "ok"
     },
     "congress-99edd01243b6fb8c": {
-      "checked_at": "2026-12-11T03:01:01.000000Z",
+      "checked_at": "2026-12-11T03:56:20.000000Z",
       "detail": "Fetched and parsed this resource",
-      "latest_ok": "2026-12-11T03:01:01.000000Z",
+      "latest_ok": "2026-12-11T03:56:20.000000Z",
       "status": "ok"
     },
     "congress-9bed974c2569d471": {
-      "checked_at": "2026-12-11T03:02:44.000000Z",
+      "checked_at": "2026-12-11T03:56:29.000000Z",
       "detail": "Fetched and parsed this resource",
-      "latest_ok": "2026-12-11T03:02:44.000000Z",
+      "latest_ok": "2026-12-11T03:56:29.000000Z",
+      "status": "ok"
+    },
+    "congress-a4be442d5764cb7f": {
+      "checked_at": "2026-12-11T03:56:24.000000Z",
+      "detail": "Fetched and parsed this resource",
+      "latest_ok": "2026-12-11T03:56:24.000000Z",
       "status": "ok"
     },
     "congress-a8809badb0952956": {
-      "checked_at": "2026-12-11T03:01:03.000000Z",
+      "checked_at": "2026-12-11T03:56:27.000000Z",
       "detail": "Fetched and parsed this resource",
-      "latest_ok": "2026-12-11T03:01:03.000000Z",
+      "latest_ok": "2026-12-11T03:56:27.000000Z",
+      "status": "ok"
+    },
+    "congress-b01e50e7ad54408e": {
+      "checked_at": "2026-12-11T03:56:22.000000Z",
+      "detail": "Fetched and parsed this resource",
+      "latest_ok": "2026-12-11T03:56:22.000000Z",
       "status": "ok"
     },
     "congress-b67cd4bc1edbe7ec": {
-      "checked_at": "2026-12-11T03:01:04.000000Z",
+      "checked_at": "2026-12-11T03:56:28.000000Z",
       "detail": "Fetched and parsed this resource",
-      "latest_ok": "2026-12-11T03:01:04.000000Z",
+      "latest_ok": "2026-12-11T03:56:28.000000Z",
       "status": "ok"
     },
     "congress-b7ca308200874fd9": {
-      "checked_at": "2026-12-11T03:01:02.000000Z",
+      "checked_at": "2026-12-11T03:56:21.000000Z",
       "detail": "Fetched and parsed this resource",
-      "latest_ok": "2026-12-11T03:01:02.000000Z",
+      "latest_ok": "2026-12-11T03:56:21.000000Z",
+      "status": "ok"
+    },
+    "congress-c5e90f29deaa36a7": {
+      "checked_at": "2026-12-11T03:56:24.000000Z",
+      "detail": "Fetched and parsed this resource",
+      "latest_ok": "2026-12-11T03:56:24.000000Z",
       "status": "ok"
     },
     "congress-c788e70bd08db05a": {
-      "checked_at": "2026-12-11T03:01:02.000000Z",
+      "checked_at": "2026-12-11T03:56:21.000000Z",
       "detail": "Fetched and parsed this resource",
-      "latest_ok": "2026-12-11T03:01:02.000000Z",
+      "latest_ok": "2026-12-11T03:56:21.000000Z",
+      "status": "ok"
+    },
+    "congress-cd30224a1e060005": {
+      "checked_at": "2026-12-11T03:56:25.000000Z",
+      "detail": "Fetched and parsed this resource",
+      "latest_ok": "2026-12-11T03:56:25.000000Z",
+      "status": "ok"
+    },
+    "congress-cee06454300fcbdc": {
+      "checked_at": "2026-12-11T03:56:25.000000Z",
+      "detail": "Fetched and parsed this resource",
+      "latest_ok": "2026-12-11T03:56:25.000000Z",
       "status": "ok"
     },
     "congress-cf60e9e3d7f8060b": {
-      "checked_at": "2026-12-11T03:01:01.000000Z",
+      "checked_at": "2026-12-11T03:56:19.000000Z",
       "detail": "Fetched and parsed this resource",
-      "latest_ok": "2026-12-11T03:01:01.000000Z",
+      "latest_ok": "2026-12-11T03:56:19.000000Z",
       "status": "ok"
     },
     "congress-d6d3c3d935f5c44f": {
-      "checked_at": "2026-12-11T03:01:02.000000Z",
+      "checked_at": "2026-12-11T03:56:20.000000Z",
       "detail": "Fetched and parsed this resource",
-      "latest_ok": "2026-12-11T03:01:02.000000Z",
+      "latest_ok": "2026-12-11T03:56:20.000000Z",
       "status": "ok"
     },
     "congress-ddc2b0211dbc6258": {
-      "checked_at": "2026-12-11T03:01:02.000000Z",
+      "checked_at": "2026-12-11T03:56:24.000000Z",
       "detail": "Fetched and parsed this resource",
-      "latest_ok": "2026-12-11T03:01:02.000000Z",
+      "latest_ok": "2026-12-11T03:56:24.000000Z",
+      "status": "ok"
+    },
+    "congress-df512ac8fd3e9c2e": {
+      "checked_at": "2026-12-11T03:56:26.000000Z",
+      "detail": "Fetched and parsed this resource",
+      "latest_ok": "2026-12-11T03:56:26.000000Z",
       "status": "ok"
     },
     "congress-ebe8971245e18c53": {
-      "checked_at": "2026-12-11T03:01:04.000000Z",
+      "checked_at": "2026-12-11T03:56:28.000000Z",
       "detail": "Fetched and parsed this resource",
-      "latest_ok": "2026-12-11T03:01:04.000000Z",
+      "latest_ok": "2026-12-11T03:56:28.000000Z",
       "status": "ok"
     },
     "congress-eff5ead9ef6641a3": {
-      "checked_at": "2026-12-11T03:01:02.000000Z",
+      "checked_at": "2026-12-11T03:56:24.000000Z",
       "detail": "Fetched and parsed this resource",
-      "latest_ok": "2026-12-11T03:01:02.000000Z",
+      "latest_ok": "2026-12-11T03:56:24.000000Z",
       "status": "ok"
     },
     "congress-f2cd8ee2f913e119": {
-      "checked_at": "2026-12-11T03:02:43.000000Z",
+      "checked_at": "2026-12-11T03:56:29.000000Z",
       "detail": "Fetched and parsed this resource",
-      "latest_ok": "2026-12-11T03:02:43.000000Z",
+      "latest_ok": "2026-12-11T03:56:29.000000Z",
       "status": "ok"
     },
     "congress-f459d1b45d553992": {
-      "checked_at": "2026-12-11T03:01:02.000000Z",
+      "checked_at": "2026-12-11T03:56:20.000000Z",
       "detail": "Fetched and parsed this resource",
-      "latest_ok": "2026-12-11T03:01:02.000000Z",
+      "latest_ok": "2026-12-11T03:56:20.000000Z",
       "status": "ok"
     },
     "congress-f6c482b5512b381e": {
-      "checked_at": "2026-12-11T03:01:02.000000Z",
+      "checked_at": "2026-12-11T03:56:24.000000Z",
       "detail": "Fetched and parsed this resource",
-      "latest_ok": "2026-12-11T03:01:02.000000Z",
+      "latest_ok": "2026-12-11T03:56:24.000000Z",
+      "status": "ok"
+    },
+    "congress-fc0098cc20b296fa": {
+      "checked_at": "2026-12-11T03:56:25.000000Z",
+      "detail": "Fetched and parsed this resource",
+      "latest_ok": "2026-12-11T03:56:25.000000Z",
       "status": "ok"
     },
     "congress-fca8a1cf10d3a1ee": {
-      "checked_at": "2026-12-11T03:02:43.000000Z",
+      "checked_at": "2026-12-11T03:56:29.000000Z",
       "detail": "Fetched and parsed this resource",
-      "latest_ok": "2026-12-11T03:02:43.000000Z",
+      "latest_ok": "2026-12-11T03:56:29.000000Z",
       "status": "ok"
     },
     "congress-ff58982cd9e455b8": {
-      "checked_at": "2026-12-11T03:03:00.000000Z",
+      "checked_at": "2026-12-11T03:56:30.000000Z",
       "detail": "Fetched and parsed this resource",
-      "latest_ok": "2026-12-11T03:03:00.000000Z",
+      "latest_ok": "2026-12-11T03:56:30.000000Z",
+      "status": "ok"
+    },
+    "congress-ffe265aff41917e7": {
+      "checked_at": "2026-12-11T03:56:23.000000Z",
+      "detail": "Fetched and parsed this resource",
+      "latest_ok": "2026-12-11T03:56:23.000000Z",
       "status": "ok"
     },
     "fec": {
-      "checked_at": "2026-12-11T03:03:06.000000Z",
-      "detail": "Checked 8 F3X reports for AnthroPAC Schedule B line 23. Recipient-reported refunds and employee contributions have separate coverage.",
+      "checked_at": "2026-12-11T03:56:34.000000Z",
+      "detail": "FEC filing refresh incomplete (HTTP 429). Prior records retained.",
       "latest_ok": "2026-12-11T03:03:06.000000Z",
-      "status": "ok"
+      "status": "blocked"
     },
     "fec-anthropac-registration": {
       "checked_at": "2026-12-11T03:27:27.648478Z",
@@ -811,7 +3066,7 @@
       "status": "ok"
     },
     "house-stock-disclosures": {
-      "checked_at": "2026-12-11T03:06:28.000000Z",
+      "checked_at": "2026-12-11T03:56:33.000000Z",
       "detail": "Partial direct NVDA security search. Opaque scans, unresolved filings, amendments and unsampled PDFs require separate review. 43/3972 indexed reports checked.",
       "latest_ok": null,
       "status": "partial"
@@ -840,14 +3095,20 @@
       "latest_ok": null,
       "status": "partial"
     },
+    "maintenance-calendar-start": {
+      "checked_at": "2026-12-11T03:54:23.987345Z",
+      "detail": "First calendar observation or migration from a legacy release.",
+      "latest_ok": "2026-12-11T03:54:23.987345Z",
+      "status": "ok"
+    },
     "openfec_employee_anthropic": {
-      "checked_at": "2026-12-11T03:13:29.069534Z",
+      "checked_at": "2026-12-11T03:56:34.610570Z",
       "detail": "OpenFEC discovery failed (HTTP 429). Last successful cursor retained.",
       "latest_ok": null,
       "status": "blocked"
     },
     "openfec_employee_nvidia": {
-      "checked_at": "2026-12-11T03:13:29.074347Z",
+      "checked_at": "2026-12-11T03:56:34.617346Z",
       "detail": "Deferred after OpenFEC service block. Existing cursors retained.",
       "latest_ok": null,
       "status": "blocked"
@@ -1320,6 +3581,43 @@
         }
       ],
       "verification": "reported"
+    },
+    {
+      "category": "schedule_a_receipt_discovery",
+      "ecosystems": [
+        "anthropic"
+      ],
+      "kind": "disclosure",
+      "population": 26,
+      "sample": [
+        {
+          "audit": {
+            "status": "receipt_review_pending"
+          },
+          "document_sha256": "33fd60524798e662bd7746bc819e54accda38715fc3cb2cea9da61e2b2c47db1",
+          "draw": "05c5da7d2ea570a589961d5f2044a12b9825641e799d7217f3dd4e3ea7315bf1",
+          "filing_id": "2058177",
+          "id": "schedule-a:C00075820:2058177:2026-10-05",
+          "retrieved_at": "2026-12-11T03:54:23.063004Z",
+          "source": "openfec_employee_anthropic",
+          "source_url": "https://api.open.fec.gov/v1/schedules/schedule_a/?contributor_employer=anthropic&min_date=2020-01-01&per_page=100&sort=contribution_receipt_date&min_load_date=2026-12-08&max_load_date=2026-12-10",
+          "verification": "unresolved"
+        },
+        {
+          "audit": {
+            "status": "receipt_review_pending"
+          },
+          "document_sha256": "33fd60524798e662bd7746bc819e54accda38715fc3cb2cea9da61e2b2c47db1",
+          "draw": "0fcca385e31405318070168366da8e111de98219a712360aba4a8bdff9ae1032",
+          "filing_id": "2032746",
+          "id": "schedule-a:C00459099:2032746:2026-09-06",
+          "retrieved_at": "2026-12-11T03:54:23.063004Z",
+          "source": "openfec_employee_anthropic",
+          "source_url": "https://api.open.fec.gov/v1/schedules/schedule_a/?contributor_employer=anthropic&min_date=2020-01-01&per_page=100&sort=contribution_receipt_date&min_load_date=2026-12-08&max_load_date=2026-12-10",
+          "verification": "unresolved"
+        }
+      ],
+      "verification": "unresolved"
     },
     {
       "category": "charity_registration",
@@ -1912,7 +4210,7 @@
           "draw": "04cf402b0b432b4e23227e73782d0b8ede0c1a73e4c841c67c1a51fc14b233a3",
           "filing_id": null,
           "id": "119hr7757",
-          "retrieved_at": "2026-12-11T03:01:02.000000Z",
+          "retrieved_at": "2026-12-11T03:56:24.000000Z",
           "source": "congress-f6c482b5512b381e",
           "source_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7757.xml",
           "verification": "reported"
@@ -1925,7 +4223,7 @@
           "draw": "44311fab3fa99c53f0c1bc198de0a8f3826451df5ccd285c935fcb6f2870dfb9",
           "filing_id": null,
           "id": "116hr6216",
-          "retrieved_at": "2026-12-11T03:01:02.000000Z",
+          "retrieved_at": "2026-12-11T03:56:21.000000Z",
           "source": "congress-c788e70bd08db05a",
           "source_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/116/hr/BILLSTATUS-116hr6216.xml",
           "verification": "reported"
@@ -1947,7 +4245,7 @@
           "draw": "00183ed7b0f52959725feef5d98a3618056d86bdb9ef0ecd1c62bed86e64cb02",
           "filing_id": null,
           "id": "H001083",
-          "retrieved_at": "2026-12-11T03:01:00.000000Z",
+          "retrieved_at": "2026-12-11T03:56:17.000000Z",
           "source": "congress-383b44a38564523c",
           "source_url": "https://unitedstates.github.io/congress-legislators/legislators-historical.json",
           "verification": "reported"
@@ -1960,7 +4258,7 @@
           "draw": "0062d5e49567c7af5ea86f3f5a3843f61f62548aee9e3c15b823f89c604fe272",
           "filing_id": null,
           "id": "M001196",
-          "retrieved_at": "2026-12-11T03:01:01.000000Z",
+          "retrieved_at": "2026-12-11T03:56:20.000000Z",
           "source": "congress-99edd01243b6fb8c",
           "source_url": "https://clerk.house.gov/xml/lists/MemberData.xml",
           "verification": "reported"
@@ -2054,7 +4352,7 @@
           "draw": "132008f9dfa2187a2281db7a5d8c801a5935e5463348877884586bb746e0a3be",
           "filing_id": null,
           "id": "9bed974c2569d4718247b022",
-          "retrieved_at": "2026-12-11T03:01:05.000000Z",
+          "retrieved_at": "2026-12-11T03:56:28.000000Z",
           "source": "congress-36d69b0e6cd29892",
           "source_url": "https://science.house.gov/?a=rss.feed",
           "verification": "reported"
@@ -2067,7 +4365,7 @@
           "draw": "13db57c11fd3c10a960465cad58162184423c3e5a5721091aa17596b4a917554",
           "filing_id": null,
           "id": "fca8a1cf10d3a1eecb1aa535",
-          "retrieved_at": "2026-12-11T03:01:05.000000Z",
+          "retrieved_at": "2026-12-11T03:56:28.000000Z",
           "source": "congress-36d69b0e6cd29892",
           "source_url": "https://science.house.gov/?a=rss.feed",
           "verification": "reported"
@@ -2116,7 +4414,7 @@
       "category": "",
       "ecosystems": [],
       "kind": "vote",
-      "population": 9,
+      "population": 13,
       "sample": [
         {
           "audit": {
@@ -2126,7 +4424,7 @@
           "draw": "00b2100afd08004d9245427e29ce9a91c846a45530d5c8a2cff3eaeca1b77220",
           "filing_id": null,
           "id": "vote1172-vote_117_2_00271",
-          "retrieved_at": "2026-12-11T03:01:04.000000Z",
+          "retrieved_at": "2026-12-11T03:56:28.000000Z",
           "source": "congress-b67cd4bc1edbe7ec",
           "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00271.xml",
           "verification": "reported"
@@ -2139,7 +4437,7 @@
           "draw": "2795b38afb4cafadac8e8f0788935b5d472ea682f4831cd1f82ff5c9884f5252",
           "filing_id": null,
           "id": "vote1172-vote_117_2_00268",
-          "retrieved_at": "2026-12-11T03:01:04.000000Z",
+          "retrieved_at": "2026-12-11T03:56:28.000000Z",
           "source": "congress-ebe8971245e18c53",
           "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00268.xml",
           "verification": "reported"

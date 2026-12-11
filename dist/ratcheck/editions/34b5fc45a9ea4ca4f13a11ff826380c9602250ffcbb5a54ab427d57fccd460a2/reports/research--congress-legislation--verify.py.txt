@@ -1,0 +1,88 @@
+"""Independently check the scoped panel against chamber XML and version bytes."""
+import argparse
+from collections import Counter
+import gzip
+import hashlib
+import json
+from pathlib import Path
+from urllib.request import Request, urlopen
+from urllib.parse import urlsplit
+import xml.etree.ElementTree as E
+
+ROOT = Path(__file__).resolve().parents[2]
+HOSTS = {'clerk.house.gov','www.senate.gov','www.govinfo.gov'}
+
+
+def check(value, message):
+    if not value:
+        raise ValueError(message)
+
+
+def verify(bundle,cache,fetch):
+    receipts = {row['source_url']:row for row in bundle['coverage']}
+    def source(row):
+        url=row['source_url']
+        digest=row['document_sha256']
+        check(receipts[url]['document_sha256']==digest,'source receipt mismatch')
+        check(urlsplit(url).scheme=='https' and urlsplit(url).netloc in HOSTS,'unexpected source URL')
+        if fetch:
+            with urlopen(Request(url,headers={'User-Agent':'RatCheck independent receipt check/1'}),timeout=25) as response:
+                raw=response.read(24*1024*1024+1)
+        else:
+            raw=gzip.decompress((cache/'raw'/(digest+'.gz')).read_bytes())
+        check(hashlib.sha256(raw).hexdigest()==digest,'changed source '+url)
+        return raw
+    versions=amendments=ballots=0
+    expected_rolls=set()
+    for bill in bundle['bills']:
+        root=E.fromstring(source(bill)).find('bill')
+        official=root.findall('amendments/amendment')
+        check(len(official)==len(bill['amendments']),'amendment count mismatch')
+        amendments+=len(official)
+        actions=root.findall('actions/item')
+        for a in official:
+            actions+=a.findall('actions/actions/item')
+        expected_rolls.update(v.text for a in actions for v in a.findall('recordedVotes/recordedVote/url'))
+        official_versions={n.text for n in root.findall('textVersions/item/formats/item/url')}
+        captured=set()
+        for v in bill['versions']:
+            for d in v['documents']:
+                check(d['source_url'] in official_versions,'unlisted version')
+                check(len(source(d))==d['bytes'],'version size mismatch')
+                captured.add(d['source_url'])
+                versions+=1
+        check(captured==official_versions,'incomplete version coverage for sample bill')
+    check({r['source_url'] for r in bundle['votes']}==expected_rolls,'missing or extra roll call')
+    keys=set()
+    for vote in bundle['votes']:
+        doc=E.fromstring(source(vote))
+        if vote['chamber']=='House':
+            meta=doc.find('vote-metadata')
+            congress=meta.findtext('congress');session=meta.findtext('session')[0];number=meta.findtext('rollcall-num')
+            reported=[(v.find('legislator').get('name-id'),v.findtext('vote')) for v in doc.findall('vote-data/recorded-vote')]
+            observed=[(v['bioguide'],v['vote']) for v in vote['votes']]
+            count_tag={'Yea':'yea-total','Nay':'nay-total','Present':'present-total','Not Voting':'not-voting-total'}
+            tally=meta.find('vote-totals/totals-by-vote')
+        else:
+            congress=doc.findtext('congress');session=doc.findtext('session');number=doc.findtext('vote_number')
+            reported=[(v.findtext('lis_member_id'),v.findtext('vote_cast')) for v in doc.findall('members/member')]
+            observed=[(v['lis_id'],v['vote']) for v in vote['votes']]
+            count_tag={'Yea':'yeas','Nay':'nays','Present':'present','Not Voting':'absent'}
+            tally=doc.find('count')
+        key=f"{int(congress)}-{vote['chamber'].lower()}-{int(session)}-{int(number)}"
+        check(key==vote['roll_call_id'] and key not in keys,'incorrect or duplicate roll identity')
+        keys.add(key)
+        check(Counter(reported)==Counter(observed),'member ballot mismatch for '+key)
+        counts=Counter(value for _,value in reported)
+        for name,tag in count_tag.items():
+            check(counts[name]==int(tally.findtext(tag) or 0),'ballot total mismatch for '+key)
+        ballots+=len(observed)
+    return dict(bills=len(bundle['bills']),version_documents=versions,amendments=amendments,roll_calls=len(keys),ballots=ballots)
+
+
+if __name__=='__main__':
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--cache',type=Path,default=ROOT/'.ratcheck/congress-v2')
+    parser.add_argument('--fetch',action='store_true',help='Re-fetch the 44 primary documents and compare the published digests')
+    args=parser.parse_args()
+    print(json.dumps(verify(json.loads((Path(__file__).parent/'observations.json').read_bytes()),args.cache,args.fetch)))

@@ -6,6 +6,8 @@ Congressional coverage from 2020 starts with nine selected bills and their actio
 
 The initial collection has ten House Science Committee publications and five GovInfo hearing listings. Six items have an explicit speaker or letter-author credit supported by the source text. Senate, individual press offices, newsletters and other committee feeds require additional sources. The committee publications are records of what the publisher said. Allegations and questions embedded in them require independent evidence. Several House feed dates have day numbers above 31. The collector keeps the as-filed string and, when available, verifies the publication date against the linked page. A hearing listing date is its feed publication date. [Publications](statements.json) · [Attribution decisions](../../taxonomy/statement-credits.json)
 
+The later legislative supplement recovered four additional amendment rolls, linked 22 version documents to their source hashes, and reconciled 3,614 member choices against official chamber records. [Legislative recheck](../congress-legislation/README.md)
+
 ## Collection
 
 Run from repository root using Python 3.11 or newer.
@@ -16,7 +18,7 @@ python -m unittest discover -s tests -p test_congress.py
 python audit/congress/check_roster.py
 ```
 
-The collector uses standard-library HTTPS requests with a finite timeout and byte limit. Original documents are compressed by SHA-256 under `.ratcheck/congress/raw`. The per-day receipt index assigns URLs to the retrieved bytes and timestamps. A same-day retry reuses completed fetches. The index and source objects can be archived together outside Git. Replay against a new empty output directory for the initial snapshot. For later snapshots, begin with the prior snapshot and its pending bill queue. The following command performs an offline replay using the cache from the initial collection.
+The collector uses standard-library HTTPS requests with a finite timeout and byte limit. New legislative collections compress original documents by SHA-256 under `.ratcheck/congress-v2/raw`. The initial collector used `.ratcheck/congress/raw`. The per-day receipt index assigns URLs to the retrieved bytes and timestamps. A same-day retry reuses completed fetches. The index and source objects can be archived together outside Git. Replay against a new empty output directory for the initial snapshot. For later snapshots, begin with the prior snapshot and its pending bill queue. To reproduce the original nine-roll extraction exactly, use the collector at commit `ba5292d` with its initial cache. The current collector also requests amendment rolls and individual version documents.
 
 ```sh
 python -m ratcheck.congress --cache .ratcheck/congress --replay-day 2026-12-11 --output /tmp/congress-replay

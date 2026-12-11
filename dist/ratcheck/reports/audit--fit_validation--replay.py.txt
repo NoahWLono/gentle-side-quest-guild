@@ -1,0 +1,292 @@
+#!/usr/bin/env python3
+"""Replay the published models on jointly permuted member rows from a pinned checkout."""
+import argparse
+from collections import Counter, defaultdict
+from contextlib import ExitStack
+import csv
+import hashlib
+import importlib
+import json
+import math
+import multiprocessing
+import os
+from pathlib import Path
+import platform
+import subprocess
+import sys
+import tempfile
+from unittest.mock import patch
+
+for variable in ("OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS", "OMP_NUM_THREADS"):
+    os.environ[variable] = "1"
+sys.dont_write_bytecode = True
+import numpy as np
+
+REVISION = "21b28d83765dc225e925a9ecd3c5376c863866f4"
+SEED = 865107
+NUMERIC = ("log_coefficient", "ratio", "odds_ratio", "ci_low", "ci_high", "wald_p",
+           "dispersion_alpha", "log_likelihood")
+CATEGORICAL = ("method", "status", "omitted_covariates", "omitted_terms", "sparsity_note")
+WINDOWS = ("w1", "w2", "both")
+
+
+def read_rows(path):
+    with path.open(newline="", encoding="utf-8") as stream:
+        yield from csv.DictReader(stream, delimiter="\t")
+
+
+def load_modules(root):
+    global analyze, joint, controls, reproduce, compare
+    subprocess.run(["git", "diff", "--quiet", REVISION, "--", "data", "expected", "src/analysis",
+                    "src/controls", "src/figures/numeric_compare.py", "reproduce.py"], cwd=root, check=True)
+    sys.path[:0] = [str(root), str(root / "src/analysis"), str(root / "src/controls")]
+    analyze = importlib.import_module("analyze")
+    joint = importlib.import_module("joint")
+    controls = importlib.import_module("analyse")
+    reproduce = importlib.import_module("reproduce")
+    compare = importlib.import_module("numeric_compare")
+    # The control script usually loads its own byte-identical copy of methods.py.
+    if (root / "src/analysis/methods.py").read_bytes() != (root / "src/controls/methods.py").read_bytes():
+        raise ValueError("control and main numerical methods differ")
+
+
+def core_cases(out):
+    """Use the real input loader and model selectors, intercepting just before a fit."""
+    cases = {}
+    class WindowsCaptured(Exception):
+        pass
+
+    def window_inputs(folder, plan, base, roster, coverage, committees, provenance, checks, agreements):
+        window = folder.name.removeprefix("analysis-")
+        if any(status != "PASS" or control != "PASS" for status, _, _, control in checks):
+            raise ValueError(f"{window}: upstream input check failed")
+        for variant, sample in plan.items():
+            members = sample.members
+            posts, _ = analyze.source.dataset(members, sample.key, sample.coders)
+            expos, descriptions, dollars, mirror = analyze.exposure_specs(members)
+            context = expos, descriptions, dollars
+            def collect(mode, label, members, dollars, metrics, committees, keep, specs, outcome=analyze.PRIMARY_CASE):
+                table = "models" if label == variant else "robust"
+                for spec in specs:
+                    columns = analyze.model_design(members, dollars, committees, spec)
+                    key = (table, window, mode, analyze.outcome_variant(label, outcome), spec)
+                    if key in cases:
+                        raise ValueError(f"duplicate model {key}")
+                    column_data = {k: v[keep] for k, v in columns.items()}
+                    cases[key] = (column_data, metrics[analyze.CASES[outcome][0]][keep], (label, outcome))
+                return ()
+            with ExitStack() as stack:
+                stack.enter_context(patch.object(analyze, "model_results", collect))
+                for unrelated in ("odds_results", "dose_results", "corr_results", "decomposition"):
+                    stack.enter_context(patch.object(analyze, unrelated, lambda *args: ()))
+                for mode, coded in posts.items():
+                    summary = analyze.source.tally(members, coded)
+                    metrics = analyze.add_results(defaultdict(list), context, sample, summary, mode,
+                                                  variant, mirror, committees, {})
+                    if variant == analyze.FULL:
+                        analyze.robustness([], context, members, summary, metrics, coded, mode, committees, {})
+        if window == "both":
+            raise WindowsCaptured
+
+    args = analyze.parse_args(reproduce.analyzer_args(out))
+    with patch.object(analyze, "window_analysis", window_inputs):
+        try:
+            analyze.run(args)
+        except WindowsCaptured:
+            return cases
+    raise RuntimeError("did not collect all three windows")
+
+
+def collect_cases(root, temp):
+    cases = core_cases(temp)
+    for window in WINDOWS:
+        primary = root / "expected" / ("analysis_" + window) / "member_table.tsv"
+        directory = temp / ("analysis-" + window)
+        directory.mkdir()
+        (directory / "member_table.tsv").symlink_to(primary)
+        variant_dir = root / "expected/sensitivity_members" / directory.name
+        for variant, path in [(analyze.FULL, primary), *((p.stem, p) for p in sorted(variant_dir.glob("*.tsv")))]:
+            original = joint.joint_results
+            def collect_joint(key, *args):
+                labels = [joint.MODEL_D]
+                if key["outcome"] in joint.OUTCOMES[:2]:
+                    labels = [joint.MODEL_A, joint.MODEL_B, joint.MODEL_C, joint.MODEL_D]
+                specs = iter(labels)
+                def collect(columns, outcome, contrasts=()):
+                    model = ("joint", window, key["variant"], key["basis"], key["coding"], key["outcome"], next(specs))
+                    if model in cases:
+                        raise ValueError(f"duplicate model {model}")
+                    cases[model] = (columns, outcome, contrasts)
+                    return ()
+                with patch.object(joint, "logistic_rows", collect):
+                    yield from original(key, *args)
+                if next(specs, None) is not None:
+                    raise ValueError("missing joint specification")
+            with patch.object(joint, "joint_results", collect_joint):
+                joint.cohort_rows(path, window, variant)
+        people = {r["bioguide"]: r for r in read_rows(root / "data/controls/controls_by_member.tsv")}
+        members = list(read_rows(primary))
+        cohort = controls.cohort(temp, window, people, len(members))
+        def collect_control(window, outcome, specification, columns, y, limits=""):
+            key = ("controls", window, outcome, specification)
+            if key in cases:
+                raise ValueError(f"duplicate model {key}")
+            cases[key] = (columns, y, limits)
+            return ()
+        with patch.object(controls, "logistic_rows", collect_control):
+            list(controls.model_rows(window, *cohort))
+    return cases
+
+
+def reference(root):
+    result = defaultdict(dict)
+    def add(key, term, row):
+        if term in result[key]:
+            raise ValueError(f"repeated reference term: {key} {term}")
+        result[key][term] = row
+    for window in WINDOWS:
+        for name in ("models", "robust", "joint"):
+            for row in read_rows(root / f"expected/analysis_{window}/results_{name}.tsv"):
+                if name == "joint":
+                    if row["term_type"] == "unadjusted_table":
+                        continue
+                    key = (name, window, row["variant"], row["basis"], row["coding"], row["outcome"], row["model"])
+                    add(key, ("logistic", row["term"]), row)
+                elif name == "models" or row["analysis"] == "model":
+                    key = (name, window, row["coding"], row["variant"], row["specification"])
+                    add(key, (row["family"], row["term"]), row)
+    for row in read_rows(root / "expected/controls/results_controls_models.tsv"):
+        key = ("controls", row["window"], row["outcome"], row["model"])
+        add(key, ("logistic", row["term"]), row)
+    return result
+
+
+def row_order(size, order):
+    # Assign the same row order to every fit with this many members, independent of scheduling.
+    rng = np.random.Generator(np.random.PCG64([SEED, size, order]))
+    return rng.permutation(size)
+
+
+def evaluate(key, order):
+    columns, response, extra = CASES[key]
+    if order:
+        idx = row_order(len(response), order)
+        columns = {name: np.asarray(values)[idx] for name, values in columns.items()}
+        response = response[idx]
+    table, window, *spec = key
+    if table == "joint":
+        records = joint.logistic_rows(columns, response, extra)
+    elif table == "controls":
+        records = controls.logistic_rows(window, *spec, columns, response, extra)
+    else:
+        label, outcome = extra
+        metrics = {analyze.CASES[outcome][0]: response}
+        keep = np.ones(len(response), dtype=bool)
+        with patch.object(analyze, "model_design", lambda *_: columns):
+            records = list(analyze.model_results(spec[0], label, {}, {}, metrics, [], keep, [spec[-1]], outcome))
+    return {(r.get("family", "logistic"), r["term"]): r for r in records}
+
+
+def compare_rows(ref, actual, stability):
+    if ref.keys() != actual.keys():
+        raise ValueError("different output terms")
+    failures, counts = {}, Counter()
+    for (family, term), candidate in actual.items():
+        pinned = ref[family, term]
+        for field in CATEGORICAL + NUMERIC:
+            x, y = pinned.get(field), candidate.get(field)
+            if x in ("", None) and y in ("", None):
+                continue
+            counts[family] += 1
+            if field in NUMERIC and x not in ("", None) and y not in ("", None):
+                a, b = float(x), float(y)
+                ok = (math.isfinite(a) and math.isfinite(b) and math.isclose(a, b, rel_tol=1e-6, abs_tol=0.0)
+                      if stability else compare.same_number(x, y))
+            else:
+                ok = x == y
+            if not ok:
+                failures.setdefault(family, {}).setdefault(field, {"term": term, "reference": x, "observed": y})
+    return failures, counts
+
+
+def run_case(key):
+    base = evaluate(key, 0)
+    diffs, cells = compare_rows(REFERENCE[key], base, False)
+    method = {family: row["method"] for (family, _), row in base.items()}
+    stats = {"baseline_fields": cells, "stability_fields": Counter(),
+             "baseline_differences": diffs, "unstable_orders": Counter(), "unstable_fields": {},
+             "method": method}
+    for order in range(1, ORDERS + 1):
+        mismatch, n = compare_rows(base, evaluate(key, order), True)
+        stats["stability_fields"].update(n)
+        stats["unstable_orders"].update(mismatch.keys())
+        for family, values in mismatch.items():
+            for field, example in values.items():
+                stats["unstable_fields"].setdefault(family, {}).setdefault(field, dict(example, order=order))
+    return key, stats
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("checkout", type=Path)
+    parser.add_argument("--jobs", type=int, default=1)
+    parser.add_argument("--orders", type=int, default=20)
+    parser.add_argument("--out", required=True, type=Path)
+    args = parser.parse_args()
+    if args.jobs < 1 or not 1 <= args.orders <= 20:
+        parser.error("positive jobs and 1–20 orders required")
+    if args.out.exists() or args.out.is_symlink():
+        parser.error("the output path already exists")
+    root = args.checkout.resolve()
+    load_modules(root)
+    global CASES, REFERENCE, ORDERS
+    with tempfile.TemporaryDirectory() as temp:
+        CASES = collect_cases(root, Path(temp))
+    REFERENCE = reference(root)
+    if CASES.keys() != REFERENCE.keys():
+        raise ValueError(f"model inventory mismatch: {CASES.keys() ^ REFERENCE.keys()}")
+    ORDERS = args.orders
+    for size in {len(response) for _, response, _ in CASES.values()}:
+        distinct = {row_order(size, order).tobytes() for order in range(1, ORDERS + 1)}
+        if len(distinct) != ORDERS or np.arange(size).tobytes() in distinct:
+            raise ValueError(f"repeated or original ordering for {size} rows")
+    print(f"Loaded {len(CASES)} specifications including paired count/logit. Checking {ORDERS} orders.", flush=True)
+    totals = defaultdict(Counter)
+    methods = defaultdict(Counter)
+    groups = defaultdict(Counter)
+    mismatches = []
+    with multiprocessing.get_context("fork").Pool(args.jobs) as pool:
+        for i, (key, stat) in enumerate(pool.imap_unordered(run_case, CASES, chunksize=4), 1):
+            for family, method in stat["method"].items():
+                g = totals[family]
+                g["models"] += 1
+                g["permuted_fits"] += ORDERS
+                g["baseline_fields_compared"] += stat["baseline_fields"][family]
+                g["permuted_fields_compared"] += stat["stability_fields"][family]
+                g["models_differing_from_table"] += family in stat["baseline_differences"]
+                g["unstable_model_orders"] += stat["unstable_orders"][family]
+                g["models_with_any_unstable_order"] += family in stat["unstable_fields"]
+                methods[family][method] += 1
+                groups["/".join(key[:2])][family] += 1
+                if family in stat["baseline_differences"] or family in stat["unstable_fields"]:
+                    mismatches.append(dict(key=[*key, family], table=stat["baseline_differences"].get(family, {}),
+                                           instability=stat["unstable_fields"].get(family, {}),
+                                           unstable_orders=stat["unstable_orders"][family]))
+            if i % 500 == 0:
+                print(f"Completed {i}/{len(CASES)} specifications.", flush=True)
+    source = root / "data/fit_validation.json"
+    output = dict(baseline=REVISION, python=platform.python_version(), numpy=np.__version__,
+                  original=json.loads(source.read_bytes()), original_sha256=hashlib.sha256(source.read_bytes()).hexdigest(),
+                  rng="NumPy PCG64([seed, cohort size, order 1..N])", seed=SEED, orders=ORDERS,
+                  stability_relative_tolerance=1e-6, stability_absolute_tolerance=0,
+                  table_relative_tolerance=compare.REL_TOL, table_absolute_tolerance=compare.ABS_TOL,
+                  numeric_fields=NUMERIC, exact_fields=CATEGORICAL, totals=totals, methods=methods, groups=groups,
+                  discrepancies=sorted(mismatches, key=lambda item: item["key"]))
+    rendered = json.dumps(output, indent=2, sort_keys=True, allow_nan=False) + "\n"
+    with args.out.open("x", encoding="utf-8") as stream:
+        stream.write(rendered)
+    print(json.dumps(totals, sort_keys=True), flush=True)
+
+
+if __name__ == "__main__":
+    main()

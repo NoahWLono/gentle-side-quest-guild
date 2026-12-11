@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "entries": [
+    {
+      "id": "RC-COR-0001",
+      "date": "2026-12-11",
+      "status": "source-verified",
+      "first_corrected_edition": "2026-12-11.5",
+      "affected_editions": [
+        "2026-12-11",
+        "2026-12-11.2",
+        "2026-12-11.3",
+        "2026-12-11.4"
+      ],
+      "subject": "Congressional roll-call coverage for nine monitored bills",
+      "affected_bill": "117hr4346",
+      "prior": {
+        "distinct_roll_calls": 9,
+        "member_choices": 2554,
+        "source_url": "https://noahwlono.github.io/gentle-side-quest-guild/ratcheck/editions/5772f179f77c8a25095bb0f1aa25cd3488e8b4f46b8eb73ccc203282e79126aa/reports/research--congress--README.md.html"
+      },
+      "corrected": {
+        "distinct_roll_calls": 13,
+        "member_choices": 3614
+      },
+      "new_rolls": [
+        {
+          "roll_call_id": "117-house-1-236",
+          "vote_id": "2021-roll236",
+          "source_url": "https://clerk.house.gov/evs/2021/roll236.xml",
+          "document_sha256": "6432fb0a74efc7e12ed5f86ef6611d638d959eb3d6413601c0ef0ac4dc1882fc",
+          "retrieved_at": "2026-12-11T03:52:33Z"
+        },
+        {
+          "roll_call_id": "117-house-1-237",
+          "vote_id": "2021-roll237",
+          "source_url": "https://clerk.house.gov/evs/2021/roll237.xml",
+          "document_sha256": "94b5fb6ecbc8864e9feb34fce623da9a308994372e3492542589a0657e6bf792",
+          "retrieved_at": "2026-12-11T03:52:33Z"
+        },
+        {
+          "roll_call_id": "117-senate-2-269",
+          "vote_id": "vote1172-vote_117_2_00269",
+          "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00269.xml",
+          "document_sha256": "cc8e6f0082e27abe0d116218e9722452b844c253be509846ee15a434c107649f",
+          "retrieved_at": "2026-12-11T03:52:34Z"
+        },
+        {
+          "roll_call_id": "117-senate-2-270",
+          "vote_id": "vote1172-vote_117_2_00270",
+          "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00270.xml",
+          "document_sha256": "b5f68aebe6ba1babca7b70d239fee6cb8b9be02c2a2908267ba972b108cc60d1",
+          "retrieved_at": "2026-12-11T03:52:35Z"
+        }
+      ],
+      "review": {
+        "method": "Compared the official chamber XML ballots and published tallies for every supplemented roll.",
+        "verifier": "research/congress-legislation/verify.py",
+        "source_revision": "b5106e0bd6b40bf52a166078e61be2bd71912cf5",
+        "human_review": "pending"
+      }
+    }
+  ]
+}

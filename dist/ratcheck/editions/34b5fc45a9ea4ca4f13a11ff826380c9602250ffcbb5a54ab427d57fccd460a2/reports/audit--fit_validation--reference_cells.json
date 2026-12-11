@@ -1,0 +1,1684 @@
+{
+  "cell_rule": "All expected TSV data cells in row order, including empty cells. Header cells are excluded. The release comparator supplies column-specific equality (relative tolerance 2e-6, absolute 2e-9 for designated estimates).",
+  "comparison": "Same b162c7d collection, coverage and cohorts with 4ada96e fit routines, against b162c7d expected TSVs. The pinned releases do not identify the original intermediate comparison pair or ship its validation harness.",
+  "expected_table_count": 96,
+  "git_revisions": {
+    "added_expected_tsv_paths_in_author_commit": 7,
+    "author": "b162c7d10f7f3f256f55c14eba8d12aa1a89ebb4",
+    "baseline": "21b28d83765dc225e925a9ecd3c5376c863866f4",
+    "deleted_expected_tsv_paths_in_author_commit": 0,
+    "expected_tree_author": "41e92a7e8afe9b928eb43e6cf3f95c1ebc4563e0",
+    "expected_tree_baseline": "41e92a7e8afe9b928eb43e6cf3f95c1ebc4563e0",
+    "expected_tree_parent": "3036b798825e25745768760c4d9b15be98be4cf4",
+    "modified_expected_tsv_paths_in_author_commit": 58,
+    "parent": "4ada96e7f82274a38ef5b2b6027bf820b32a627c",
+    "parent_expected_table_inventory": {
+      "data_cells": 9909338,
+      "header_cells_excluded": 2308,
+      "tables": 89
+    }
+  },
+  "published_claim": {
+    "expected_cells_changed": 0,
+    "expected_cells_checked": 15148806
+  },
+  "runtime": {
+    "architecture": "x86_64",
+    "blas_threads": 1,
+    "numpy": "2.3.5",
+    "python": "3.12.14",
+    "system": "Linux"
+  },
+  "same_input_replay_matches_published_counts": true,
+  "source_sha256_in_parent_fitter_replay": {
+    "reproduce.py": "d80434bd982e1d2880b652a90641eab6c7c60509ebaf7ae761c77d832b32b297",
+    "src/analysis/joint.py": "9bc54b9226e3d17720ddef1f83a2095d8c74009c86a858719a5fcc996f356fe4",
+    "src/analysis/methods.py": "adf3982f7122b986aff255e40eff5bdeb8e6a96c6f0cef3abf1b633ed1bc2c19",
+    "src/controls/methods.py": "adf3982f7122b986aff255e40eff5bdeb8e6a96c6f0cef3abf1b633ed1bc2c19",
+    "src/figures/numeric_compare.py": "245f9453adb64b4105f41c9e113cabdfc2259df74e61d2f8f46849318a755d11"
+  },
+  "tables": {
+    "analysis_both/agreement.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "columns": 13,
+      "data_cells": 936,
+      "data_rows": 72,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 0
+      }
+    },
+    "analysis_both/agreement_confusion.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "columns": 11,
+      "data_cells": 13134,
+      "data_rows": 1194,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 0
+      }
+    },
+    "analysis_both/coded_posts.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "columns": 97,
+      "data_cells": 132599,
+      "data_rows": 1367,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 0
+      }
+    },
+    "analysis_both/committee_rosters.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "columns": 6,
+      "data_cells": 792,
+      "data_rows": 132,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 0
+      }
+    },
+    "analysis_both/member_table.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "columns": 173,
+      "data_cells": 91344,
+      "data_rows": 528,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 0
+      }
+    },
+    "analysis_both/posted_by_group.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "columns": 6,
+      "data_cells": 420,
+      "data_rows": 70,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 0
+      }
+    },
+    "analysis_both/results_corr.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "columns": 13,
+      "data_cells": 38220,
+      "data_rows": 2940,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 0
+      }
+    },
+    "analysis_both/results_crosstab.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "columns": 21,
+      "data_cells": 302400,
+      "data_rows": 14400,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 0
+      }
+    },
+    "analysis_both/results_decomposition.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "columns": 17,
+      "data_cells": 29988,
+      "data_rows": 1764,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 0
+      }
+    },
+    "analysis_both/results_dose.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "columns": 17,
+      "data_cells": 8568,
+      "data_rows": 504,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 0
+      }
+    },
+    "analysis_both/results_groups_profile.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "columns": 14,
+      "data_cells": 21280,
+      "data_rows": 1520,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 0
+      }
+    },
+    "analysis_both/results_joint.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 13438
+      },
+      "columns": 28,
+      "data_cells": 450240,
+      "data_rows": 16080,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 1559
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 12457
+      }
+    },
+    "analysis_both/results_mirror.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "columns": 28,
+      "data_cells": 2102688,
+      "data_rows": 75096,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 0
+      }
+    },
+    "analysis_both/results_models.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 1860
+      },
+      "columns": 23,
+      "data_cells": 123648,
+      "data_rows": 5376,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 1838
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 1158
+      }
+    },
+    "analysis_both/results_or.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "columns": 23,
+      "data_cells": 595056,
+      "data_rows": 25872,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 0
+      }
+    },
+    "analysis_both/results_robust.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 501
+      },
+      "columns": 50,
+      "data_cells": 1545600,
+      "data_rows": 30912,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 485
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 331
+      }
+    },
+    "analysis_both/results_stratified.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "columns": 30,
+      "data_cells": 648000,
+      "data_rows": 21600,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 0
+      }
+    },
+    "analysis_both/top_posters.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "columns": 52,
+      "data_cells": 18200,
+      "data_rows": 350,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 0
+      }
+    },
+    "analysis_both/who_posted.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "columns": 50,
+      "data_cells": 47600,
+      "data_rows": 952,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 0
+      }
+    },
+    "analysis_extra/subject_by_source.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "columns": 18,
+      "data_cells": 90,
+      "data_rows": 5,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 0
+      }
+    },
+    "analysis_w1/agreement.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "columns": 13,
+      "data_cells": 468,
+      "data_rows": 36,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 0
+      }
+    },
+    "analysis_w1/agreement_confusion.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "columns": 11,
+      "data_cells": 6567,
+      "data_rows": 597,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 0
+      }
+    },
+    "analysis_w1/coded_posts.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "columns": 97,
+      "data_cells": 77503,
+      "data_rows": 799,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 0
+      }
+    },
+    "analysis_w1/committee_rosters.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "columns": 6,
+      "data_cells": 792,
+      "data_rows": 132,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 0
+      }
+    },
+    "analysis_w1/member_table.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "columns": 173,
+      "data_cells": 92209,
+      "data_rows": 533,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 0
+      }
+    },
+    "analysis_w1/posted_by_group.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "columns": 6,
+      "data_cells": 420,
+      "data_rows": 70,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 0
+      }
+    },
+    "analysis_w1/results_corr.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "columns": 13,
+      "data_cells": 6370,
+      "data_rows": 490,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 0
+      }
+    },
+    "analysis_w1/results_crosstab.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "columns": 21,
+      "data_cells": 75600,
+      "data_rows": 3600,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 0
+      }
+    },
+    "analysis_w1/results_decomposition.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "columns": 17,
+      "data_cells": 4998,
+      "data_rows": 294,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 0
+      }
+    },
+    "analysis_w1/results_dose.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "columns": 17,
+      "data_cells": 1428,
+      "data_rows": 84,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 0
+      }
+    },
+    "analysis_w1/results_groups_profile.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "columns": 14,
+      "data_cells": 5320,
+      "data_rows": 380,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 0
+      }
+    },
+    "analysis_w1/results_joint.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 4664
+      },
+      "columns": 28,
+      "data_cells": 112560,
+      "data_rows": 4020,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 372
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 4622
+      }
+    },
+    "analysis_w1/results_mirror.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "columns": 28,
+      "data_cells": 350448,
+      "data_rows": 12516,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 0
+      }
+    },
+    "analysis_w1/results_models.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 250
+      },
+      "columns": 23,
+      "data_cells": 20608,
+      "data_rows": 896,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 260
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 124
+      }
+    },
+    "analysis_w1/results_or.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "columns": 23,
+      "data_cells": 99176,
+      "data_rows": 4312,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 0
+      }
+    },
+    "analysis_w1/results_robust.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 329
+      },
+      "columns": 50,
+      "data_cells": 1236900,
+      "data_rows": 24738,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 319
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 228
+      }
+    },
+    "analysis_w1/results_stratified.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "columns": 30,
+      "data_cells": 162000,
+      "data_rows": 5400,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 0
+      }
+    },
+    "analysis_w1/top_posters.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "columns": 52,
+      "data_cells": 18200,
+      "data_rows": 350,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 0
+      }
+    },
+    "analysis_w1/who_posted.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "columns": 50,
+      "data_cells": 36900,
+      "data_rows": 738,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 0
+      }
+    },
+    "analysis_w2/agreement.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "columns": 13,
+      "data_cells": 1872,
+      "data_rows": 144,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 0
+      }
+    },
+    "analysis_w2/agreement_confusion.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "columns": 11,
+      "data_cells": 26268,
+      "data_rows": 2388,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 0
+      }
+    },
+    "analysis_w2/coded_posts.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "columns": 97,
+      "data_cells": 55775,
+      "data_rows": 575,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 0
+      }
+    },
+    "analysis_w2/committee_rosters.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "columns": 6,
+      "data_cells": 792,
+      "data_rows": 132,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 0
+      }
+    },
+    "analysis_w2/member_table.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "columns": 173,
+      "data_cells": 91344,
+      "data_rows": 528,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 0
+      }
+    },
+    "analysis_w2/posted_by_group.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "columns": 6,
+      "data_cells": 420,
+      "data_rows": 70,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 0
+      }
+    },
+    "analysis_w2/results_corr.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "columns": 13,
+      "data_cells": 38220,
+      "data_rows": 2940,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 0
+      }
+    },
+    "analysis_w2/results_crosstab.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "columns": 21,
+      "data_cells": 302400,
+      "data_rows": 14400,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 0
+      }
+    },
+    "analysis_w2/results_decomposition.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "columns": 17,
+      "data_cells": 29988,
+      "data_rows": 1764,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 0
+      }
+    },
+    "analysis_w2/results_dose.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "columns": 17,
+      "data_cells": 8568,
+      "data_rows": 504,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 0
+      }
+    },
+    "analysis_w2/results_groups_profile.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "columns": 14,
+      "data_cells": 21280,
+      "data_rows": 1520,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 0
+      }
+    },
+    "analysis_w2/results_joint.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 19459
+      },
+      "columns": 28,
+      "data_cells": 450240,
+      "data_rows": 16080,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 735
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 19382
+      }
+    },
+    "analysis_w2/results_mirror.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 2
+      },
+      "columns": 28,
+      "data_cells": 2102688,
+      "data_rows": 75096,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 2
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 0
+      }
+    },
+    "analysis_w2/results_models.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 1622
+      },
+      "columns": 23,
+      "data_cells": 123648,
+      "data_rows": 5376,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 1577
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 1236
+      }
+    },
+    "analysis_w2/results_or.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "columns": 23,
+      "data_cells": 595056,
+      "data_rows": 25872,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 0
+      }
+    },
+    "analysis_w2/results_robust.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 546
+      },
+      "columns": 50,
+      "data_cells": 1545600,
+      "data_rows": 30912,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 482
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 419
+      }
+    },
+    "analysis_w2/results_stratified.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "columns": 30,
+      "data_cells": 648000,
+      "data_rows": 21600,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 0
+      }
+    },
+    "analysis_w2/top_posters.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "columns": 52,
+      "data_cells": 18200,
+      "data_rows": 350,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 0
+      }
+    },
+    "analysis_w2/who_posted.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "columns": 50,
+      "data_cells": 31950,
+      "data_rows": 639,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 0
+      }
+    },
+    "author_posts_in_collection.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "columns": 24,
+      "data_cells": 48,
+      "data_rows": 2,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 0
+      }
+    },
+    "author_posts_sensitivity.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "columns": 26,
+      "data_cells": 78,
+      "data_rows": 3,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 0
+      }
+    },
+    "cards/both/a/cards_text.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "columns": 3,
+      "data_cells": 168,
+      "data_rows": 56,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 0
+      }
+    },
+    "cards/both/a/numbers.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 12
+      },
+      "columns": 6,
+      "data_cells": 1674,
+      "data_rows": 279,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 12
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 0
+      }
+    },
+    "cards/both/c/cards_text.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "columns": 3,
+      "data_cells": 147,
+      "data_rows": 49,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 0
+      }
+    },
+    "cards/both/c/numbers.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "columns": 6,
+      "data_cells": 2208,
+      "data_rows": 368,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 0
+      }
+    },
+    "cards/both/d/cards_text.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "columns": 3,
+      "data_cells": 315,
+      "data_rows": 105,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 0
+      }
+    },
+    "cards/both/d/derived.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 17
+      },
+      "columns": 8,
+      "data_cells": 2160,
+      "data_rows": 270,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 17
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 0
+      }
+    },
+    "cards/both/d/numbers.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 100
+      },
+      "columns": 7,
+      "data_cells": 6713,
+      "data_rows": 959,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 100
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 0
+      }
+    },
+    "cards/window1/a/cards_text.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "columns": 3,
+      "data_cells": 171,
+      "data_rows": 57,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 0
+      }
+    },
+    "cards/window1/a/numbers.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 12
+      },
+      "columns": 6,
+      "data_cells": 1542,
+      "data_rows": 257,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 12
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 0
+      }
+    },
+    "cards/window1/c/cards_text.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "columns": 3,
+      "data_cells": 147,
+      "data_rows": 49,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 0
+      }
+    },
+    "cards/window1/c/numbers.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "columns": 6,
+      "data_cells": 2016,
+      "data_rows": 336,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 0
+      }
+    },
+    "cards/window1/d/cards_text.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "columns": 3,
+      "data_cells": 315,
+      "data_rows": 105,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 0
+      }
+    },
+    "cards/window1/d/derived.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 16
+      },
+      "columns": 8,
+      "data_cells": 2160,
+      "data_rows": 270,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 16
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 0
+      }
+    },
+    "cards/window1/d/numbers.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 97
+      },
+      "columns": 7,
+      "data_cells": 6370,
+      "data_rows": 910,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 97
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 0
+      }
+    },
+    "cards/window2/a/cards_text.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "columns": 3,
+      "data_cells": 168,
+      "data_rows": 56,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 0
+      }
+    },
+    "cards/window2/a/numbers.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 12
+      },
+      "columns": 6,
+      "data_cells": 1662,
+      "data_rows": 277,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 12
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 0
+      }
+    },
+    "cards/window2/c/cards_text.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "columns": 3,
+      "data_cells": 144,
+      "data_rows": 48,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 0
+      }
+    },
+    "cards/window2/c/numbers.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "columns": 6,
+      "data_cells": 2124,
+      "data_rows": 354,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 0
+      }
+    },
+    "cards/window2/d/cards_text.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "columns": 3,
+      "data_cells": 315,
+      "data_rows": 105,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 0
+      }
+    },
+    "cards/window2/d/derived.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 20
+      },
+      "columns": 8,
+      "data_cells": 2160,
+      "data_rows": 270,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 20
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 0
+      }
+    },
+    "cards/window2/d/numbers.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 109
+      },
+      "columns": 7,
+      "data_cells": 6734,
+      "data_rows": 962,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 109
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 0
+      }
+    },
+    "controls/results_controls_dose.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 72
+      },
+      "columns": 14,
+      "data_cells": 504,
+      "data_rows": 36,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 72
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 0
+      }
+    },
+    "controls/results_controls_groups.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "columns": 33,
+      "data_cells": 1089,
+      "data_rows": 33,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 0
+      }
+    },
+    "controls/results_controls_models.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 986
+      },
+      "columns": 19,
+      "data_cells": 4332,
+      "data_rows": 228,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 985
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 10
+      }
+    },
+    "controls/results_controls_or.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "columns": 20,
+      "data_cells": 4500,
+      "data_rows": 225,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 0
+      }
+    },
+    "controls/results_fundraising_terciles.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "columns": 9,
+      "data_cells": 81,
+      "data_rows": 9,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 0
+      }
+    },
+    "coverage_balance.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "columns": 7,
+      "data_cells": 840,
+      "data_rows": 120,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 0
+      }
+    },
+    "coverage_counts.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "columns": 5,
+      "data_cells": 25,
+      "data_rows": 5,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 0
+      }
+    },
+    "coverage_members.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "columns": 15,
+      "data_cells": 7995,
+      "data_rows": 533,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 0
+      }
+    },
+    "sensitivity_members/analysis-both/accepted register handles without alias clause.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "columns": 173,
+      "data_cells": 89614,
+      "data_rows": 518,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 0
+      }
+    },
+    "sensitivity_members/analysis-both/every register handle finished.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "columns": 173,
+      "data_cells": 81656,
+      "data_rows": 472,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 0
+      }
+    },
+    "sensitivity_members/analysis-both/previous release members with updated posts.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "columns": 173,
+      "data_cells": 87884,
+      "data_rows": 508,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 0
+      }
+    },
+    "sensitivity_members/analysis-w2/accepted register handles without alias clause.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "columns": 173,
+      "data_cells": 89614,
+      "data_rows": 518,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 0
+      }
+    },
+    "sensitivity_members/analysis-w2/every register handle finished.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "columns": 173,
+      "data_cells": 81656,
+      "data_rows": 472,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 0
+      }
+    },
+    "sensitivity_members/analysis-w2/previous release members with updated posts.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "columns": 173,
+      "data_cells": 87884,
+      "data_rows": 508,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 0
+      }
+    },
+    "third_reader.tsv": {
+      "author_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "columns": 2,
+      "data_cells": 14,
+      "data_rows": 7,
+      "parent_fitter_vs_expected": {
+        "outside_rule": 0,
+        "text_differences": 0
+      },
+      "parent_vs_author_fitter": {
+        "outside_rule": 0,
+        "text_differences": 0
+      }
+    }
+  },
+  "totals": {
+    "author_fitter_vs_expected_outside_rule": 0,
+    "author_fitter_vs_expected_text_differences": 44124,
+    "data_cells": 15148806,
+    "header_cells_excluded": 3354,
+    "parent_fitter_vs_expected_outside_rule": 0,
+    "parent_fitter_vs_expected_text_differences": 9081,
+    "parent_vs_author_fitter_outside_rule": 0,
+    "parent_vs_author_fitter_text_differences": 39967
+  }
+}

@@ -1,0 +1,117 @@
+[
+  {
+    "baseline_attributed_committee_id": "C00577999",
+    "baseline_row": 49,
+    "baseline_table": "frozen_employee_gifts",
+    "committee_ids_named_on_line": [
+      "C00577999"
+    ],
+    "corroborating_range_sha256": "34fda25dc640d0a888a10408e72c5a179db0baa8c2bee8cec998418ff0de341f",
+    "document_sha256": "e8ef70c448b30eea7b9330f126a632aaac736f79537af6d3c229df1f699474d5",
+    "filing_committee_id": "C00694323",
+    "filing_id": "2038450",
+    "first_byte": 0,
+    "last_byte": 8388607,
+    "physical_line": 14650,
+    "same_date": true,
+    "same_employer_as_filed": true,
+    "same_signed_amount": true,
+    "schedule": "SA11AI",
+    "source_url": "https://docquery.fec.gov/dcdev/posted/2038450.fec",
+    "status": "located",
+    "transaction_id": "A078D6A38E56B4638A93",
+    "upstream_allocation_type": "conduit"
+  },
+  {
+    "baseline_attributed_committee_id": "C00767871",
+    "baseline_row": 1283,
+    "baseline_table": "frozen_employee_gifts",
+    "committee_ids_named_on_line": [
+      "C00767871"
+    ],
+    "corroborating_range_sha256": "8484c641e6800b6f9b5c6e9de047545b4795289ea32dd40e7435be5e5a75ecd8",
+    "document_sha256": "0ec11a3f8a5354c877556851b3e2db101e14c36d990173c54b017342cd07b8c1",
+    "filing_committee_id": "C00401224",
+    "filing_id": "2038132",
+    "first_byte": 587192832,
+    "last_byte": 595581439,
+    "physical_line": 2680695,
+    "same_date": true,
+    "same_employer_as_filed": true,
+    "same_signed_amount": true,
+    "schedule": "SA11AI",
+    "source_url": "https://docquery.fec.gov/dcdev/posted/2038132.fec",
+    "status": "located",
+    "transaction_id": "SA11AI_845025973",
+    "upstream_allocation_type": "conduit_conflict"
+  },
+  {
+    "baseline_attributed_committee_id": "C00767871",
+    "baseline_row": 1286,
+    "baseline_table": "frozen_employee_gifts",
+    "committee_ids_named_on_line": [
+      "C00767871"
+    ],
+    "corroborating_range_sha256": "19d31b8e69b390d0fe9b491260fe9c18778edb3827cf0c01a14c8794046dcd9d",
+    "document_sha256": "0ec11a3f8a5354c877556851b3e2db101e14c36d990173c54b017342cd07b8c1",
+    "filing_committee_id": "C00401224",
+    "filing_id": "2038132",
+    "first_byte": 570415936,
+    "last_byte": 578804543,
+    "physical_line": 2621275,
+    "same_date": true,
+    "same_employer_as_filed": true,
+    "same_signed_amount": true,
+    "schedule": "SA11AI",
+    "source_url": "https://docquery.fec.gov/dcdev/posted/2038132.fec",
+    "status": "located",
+    "transaction_id": "SA11AI_847371696",
+    "upstream_allocation_type": "conduit_conflict"
+  },
+  {
+    "baseline_attributed_committee_id": "C00436998",
+    "baseline_row": 1316,
+    "baseline_table": "frozen_employee_gifts",
+    "committee_ids_named_on_line": [
+      "C00436998"
+    ],
+    "corroborating_range_sha256": "dfcf43ed02f03250a649d7191a13619fc7787bb21e840008a800189bcd7c3182",
+    "document_sha256": "0ec11a3f8a5354c877556851b3e2db101e14c36d990173c54b017342cd07b8c1",
+    "filing_committee_id": "C00401224",
+    "filing_id": "2038132",
+    "first_byte": 125827200,
+    "last_byte": 134215807,
+    "physical_line": 587684,
+    "same_date": true,
+    "same_employer_as_filed": true,
+    "same_signed_amount": true,
+    "schedule": "SA11AI",
+    "source_url": "https://docquery.fec.gov/dcdev/posted/2038132.fec",
+    "status": "located",
+    "transaction_id": "SA11AI_845060294",
+    "upstream_allocation_type": "conduit"
+  },
+  {
+    "baseline_attributed_committee_id": "C00436998",
+    "baseline_row": 1317,
+    "baseline_table": "frozen_employee_gifts",
+    "committee_ids_named_on_line": [
+      "C00436998"
+    ],
+    "corroborating_range_sha256": "332bf00a8f86bbcf3c62b7bc820f9832dcc01395b31d96773dc03e8d577ee637",
+    "document_sha256": "0ec11a3f8a5354c877556851b3e2db101e14c36d990173c54b017342cd07b8c1",
+    "filing_committee_id": "C00401224",
+    "filing_id": "2038132",
+    "first_byte": 914343424,
+    "last_byte": 922732031,
+    "physical_line": 4177770,
+    "same_date": true,
+    "same_employer_as_filed": true,
+    "same_signed_amount": true,
+    "schedule": "SA11AI",
+    "source_url": "https://docquery.fec.gov/dcdev/posted/2038132.fec",
+    "status": "located",
+    "transaction_id": "SA11AI_847856309",
+    "upstream_allocation_type": "conduit"
+  }
+]

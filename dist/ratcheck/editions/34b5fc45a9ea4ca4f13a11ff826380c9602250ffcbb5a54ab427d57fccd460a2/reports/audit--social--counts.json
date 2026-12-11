@@ -1,0 +1,112 @@
+{
+  "account_decisions": {
+    "collected": 955,
+    "rejected": 13,
+    "unreachable": 36
+  },
+  "account_ids_under_multiple_members": 0,
+  "account_register_unmapped_rows": 0,
+  "batches": {
+    "_e": {
+      "a_b_agree_critical_or_hostile": 165,
+      "agreed_critical_pure_reposts": 57,
+      "basis_verbatim_or_length_exceptions": {
+        "a": [],
+        "b": [
+          "E0061"
+        ],
+        "c": []
+      },
+      "selected": 445,
+      "target_disagreements_among_both_about": 43,
+      "third_reader_agrees_among_critical": 164
+    },
+    "_f": {
+      "a_b_agree_critical_or_hostile": 57,
+      "agreed_critical_pure_reposts": 16,
+      "basis_verbatim_or_length_exceptions": {
+        "a": [
+          "F0108"
+        ],
+        "b": [],
+        "c": []
+      },
+      "selected": 129,
+      "target_disagreements_among_both_about": 15,
+      "third_reader_agrees_among_critical": 57
+    },
+    "_g": {
+      "a_b_agree_critical_or_hostile": 1,
+      "agreed_critical_pure_reposts": 0,
+      "basis_verbatim_or_length_exceptions": {
+        "a": [],
+        "b": [],
+        "c": []
+      },
+      "selected": 4,
+      "target_disagreements_among_both_about": 0,
+      "third_reader_agrees_among_critical": 1
+    },
+    "p": {
+      "a_b_agree_critical_or_hostile": 273,
+      "agreed_critical_pure_reposts": 97,
+      "basis_verbatim_or_length_exceptions": {
+        "a": [],
+        "b": [],
+        "c": []
+      },
+      "selected": 799,
+      "target_disagreements_among_both_about": 122,
+      "third_reader_agrees_among_critical": 269
+    }
+  },
+  "members": 533,
+  "windows": {
+    "first": {
+      "both_passes_every_handle": {
+        "no": 367,
+        "yes": 166
+      },
+      "both_passes_official_handle": {
+        "no": 228,
+        "none": 3,
+        "yes": 302
+      },
+      "member_count_with_observed_posts": 524,
+      "missing_account_register_pair": 0,
+      "missing_member_mapping": 0,
+      "posts": 42642,
+      "reposts_by_time_basis": {
+        "original_in_window": 9410,
+        "position": 140
+      },
+      "text_retained": 2109,
+      "unmatched_nonempty_retained_hash": 3
+    },
+    "hearing": {
+      "alias_adjusted_coverage": {
+        "no": 5,
+        "yes": 528
+      },
+      "both_passes_every_handle": {
+        "no": 61,
+        "yes": 472
+      },
+      "both_passes_official_handle": {
+        "no": 14,
+        "none": 3,
+        "yes": 516
+      },
+      "member_count_with_observed_posts": 486,
+      "missing_account_register_pair": 2,
+      "missing_member_mapping": 0,
+      "posts": 8872,
+      "reposts_by_time_basis": {
+        "original_in_window": 1742,
+        "position": 43
+      },
+      "text_retained": 954,
+      "unmatched_nonempty_retained_hash": 0
+    }
+  }
+}

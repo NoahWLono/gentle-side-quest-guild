@@ -618,6 +618,63 @@ function financeList(rows) {
     "financial records",
   );
 }
+function employerDiscoveries(rows) {
+  const discoveries = rows.filter(
+    (r) =>
+      r.kind === "disclosure" && r.payload.category === "schedule_a_receipt_discovery",
+  );
+  if (!discoveries.length) return null;
+  const box = node("details");
+  box.append(
+    node(
+      "summary",
+      "Schedule A employer-receipt discoveries (" + discoveries.length +
+        (discoveries.length === 1 ? " filing subtotal)" : " filing subtotals)"),
+    ),
+    p(
+      "Each subtotal covers observed individual receipts for one committee, filing and receipt date. " +
+        "The employer field matched an accepted spelling after normalization. " +
+        "Amendments, memo lines, conduits and refunds still need reconciliation. Campaign totals exclude these discoveries. " +
+        "Linking a committee receipt to a member requires separate candidate evidence.",
+      "note",
+    ),
+    panel(
+      discoveries.sort((a, b) =>
+        (b.payload.receipt_date || "").localeCompare(a.payload.receipt_date || ""),
+      ),
+      (r) => {
+        const d = r.payload;
+        const employer = (d.ecosystems || [])
+          .map((id) => scopes[id]?.[0] || id)
+          .join(", ");
+        return [
+          d.receipt_date,
+          d.recipient_committee_id,
+          join(node("div"), node("strong", employer), p(d.attribution_basis)),
+          money({ amount_cents: d.reported_positive_cents }),
+          money({ amount_cents: d.reported_negative_cents }),
+          human(r.verification),
+          join(
+            node("div"),
+            citation(d.filing_url, "FEC filing " + r.filing_id),
+            join(node("div"), link("Observed lines and provenance", recLink(r))),
+          ),
+        ];
+      },
+      [
+        "Receipt date",
+        "Recipient committee ID",
+        "Employer field match",
+        "Observed positive subtotal",
+        "Observed negative subtotal",
+        "Verification",
+        "Filing evidence",
+      ],
+      "employer-receipt discoveries",
+    ),
+  );
+  return box;
+}
 function securityList(records) {
   const rows = records
     .filter((r) => r.kind === "disclosure" && r.payload.asset)
@@ -749,6 +806,8 @@ function evidence(params, isGraph = false) {
     graph(rows, sel, params, selected);
     return;
   }
+  const discoverySection = employerDiscoveries(rows);
+  if (discoverySection) main.append(discoverySection);
   const finances = rows.filter((r) => r.kind === "financial");
   const categories = [
     ...new Set(finances.map((r) => r.payload.category).filter(Boolean)),
@@ -1653,6 +1712,86 @@ function billList(rows) {
     "bills",
   );
 }
+function versionFiles(version) {
+  const files = node("div", null, "refs");
+  const captured = new Set();
+  for (const doc of version.documents || []) {
+    if (!doc.source_url) continue;
+    captured.add(doc.source_url);
+    files.append(
+      citation(
+        doc.source_url,
+        "Official XML" + (doc.package_id ? " · " + doc.package_id : ""),
+      ),
+    );
+    if (doc.title) files.append(node("span", doc.title.trim()));
+    if (doc.document_sha256)
+      files.append(node("span", "SHA-256"), node("code", doc.document_sha256));
+  }
+  for (const url of version.urls || []) {
+    if (!captured.has(url)) files.append(citation(url, "Official text"));
+  }
+  if (!files.childNodes.length) files.append(node("span", "Text unavailable"));
+  return files;
+}
+
+function billRolls(bill) {
+  const billId = bill.bill_id || bill.id;
+  const amendments = new Map(
+    (bill.amendments || [])
+      .filter((a) => a.amendment_id)
+      .map((a) => [a.amendment_id, a]),
+  );
+  const rows = allVotes().filter((v) =>
+    v.bill_events?.some((event) => event.bill_id === billId),
+  );
+  return panel(
+    rows,
+    (v) => {
+      const events = v.bill_events.filter((event) => event.bill_id === billId);
+      const ids = [
+        ...new Set(events.map((event) => event.amendment_id).filter(Boolean)),
+      ];
+      const provision = node("div", null, "refs");
+      if (v.amendment_as_filed)
+        provision.append(node("strong", v.amendment_as_filed));
+      for (const id of ids) {
+        const a = amendments.get(id);
+        provision.append(node("span", id));
+        if (a?.purpose || a?.description)
+          provision.append(node("span", a.purpose || a.description));
+      }
+      if (!provision.childNodes.length)
+        provision.append(
+          node("span", "No amendment identified in this record"),
+        );
+      const question = node("div", null, "refs");
+      question.append(
+        node("span", v.question || v.title || "See chamber filing"),
+      );
+      if (v.question_detail && v.question_detail !== v.question)
+        question.append(node("span", v.question_detail));
+      return [
+        v.date || v.vote_date || events[0]?.date,
+        citation(
+          v.source_url,
+          v.roll_call_id || v.vote_id || v.id || "Chamber roll call",
+        ),
+        question,
+        provision,
+        v.result || v.position || events[0]?.action || "See source",
+      ];
+    },
+    [
+      "Date",
+      "Chamber roll-call record",
+      "Question as filed",
+      "Amendment or provision",
+      "Recorded result",
+    ],
+    "bill roll calls",
+  );
+}
 function billDetail(params) {
   const b = allBills().find((b) => (b.bill_id || b.id) === params.get("id"));
   main.append(breadcrumb("#bills", "Legislative activity"));
@@ -1705,14 +1844,7 @@ function billDetail(params) {
       section("Bill versions"),
       panel(
         b.versions || [],
-        (v) => [
-          v.date?.slice(0, 10),
-          v.type,
-          join(
-            node("div", null, "refs"),
-            ...(v.urls || []).map((url) => citation(url)),
-          ),
-        ],
+        (v) => [v.date?.slice(0, 10), v.type, versionFiles(v)],
         ["Date", "Version", "Text"],
         "bill versions",
       ),
@@ -1724,10 +1856,18 @@ function billDetail(params) {
       panel(
         b.amendments || [],
         (a) => [
-          a.number || a.amendmentNumber || "See source",
-          a.purpose || a.description || format(a),
+          a.amendment_id || a.number || a.amendmentNumber || "See source",
+          a.submitted?.slice(0, 10) || "Date unavailable",
+          a.purpose || a.description || "Purpose unavailable in this edition",
+          [a.latest_action_date, a.latest_action].filter(Boolean).join(" · ") ||
+            "See status file",
         ],
-        ["Number", "Amendment"],
+        [
+          "Amendment ID",
+          "Submitted",
+          "Purpose or description",
+          "Latest collected action",
+        ],
         "amendments",
       ),
     ),
@@ -1735,11 +1875,11 @@ function billDetail(params) {
   main.append(
     join(
       section("Roll calls"),
-      voteList(
-        allVotes().filter((v) =>
-          v.bill_events?.some((e) => e.bill_id === b.bill_id),
-        ),
+      p(
+        "Each chamber record identifies the question put to a vote. An amendment, a procedural motion and final passage can address different provisions.",
+        "note",
       ),
+      billRolls(b),
     ),
   );
   if (b.cosponsorship_history?.length) {
@@ -1857,12 +1997,282 @@ function policy(kind) {
   update();
   main.append(join(node("div", null, "fields"), fieldQ), results);
 }
+const coverageCadences = new Map([
+  ["weekly", "Weekly"],
+  ["monthly", "Monthly"],
+  ["quarterly", "Quarterly"],
+  ["annual", "Annual"],
+]);
+function countText(value) {
+  return Number.isSafeInteger(value) && value >= 0
+    ? value.toLocaleString("en-US")
+    : "Unavailable";
+}
+function historicalCoverage(params) {
+  main.append(breadcrumb("#research", "Research & downloads"));
+  heading(
+    "Historical evidence coverage",
+    "Inspect what RatCheck had observed by the end of a calendar period and which dated records it identified later.",
+  );
+  const report = data.period_reports;
+  if (!report || !Array.isArray(report.periods)) {
+    main.append(
+      p(
+        "This edition predates the historical coverage explorer. Its source checks and release downloads remain available.",
+        "empty",
+      ),
+      link("Browse recorded source checks", "#health"),
+    );
+    return;
+  }
+  const requested = params.get("cadence");
+  const cadence = coverageCadences.has(requested) ? requested : "monthly";
+  const available = report.periods
+    .filter((period) => period.cadence === cadence)
+    .sort((a, b) => b.end.localeCompare(a.end));
+  const start = params.get("start") || available[0]?.start || "";
+  const period = available.find((p) => p.start === start);
+  const [frequency, fieldFrequency] = select(
+    "Cadence",
+    [...coverageCadences],
+    cadence,
+  );
+  const [dates, fieldDates] = select(
+    "Closed period",
+    available.map((p) => [p.start, p.start + " through " + p.end]),
+    start,
+  );
+  frequency.addEventListener("change", () => {
+    location.hash = route("coverage", { cadence: frequency.value });
+  });
+  dates.addEventListener("change", () => {
+    location.hash = route("coverage", { cadence, start: dates.value });
+  });
+  main.append(
+    join(node("div", null, "fields"), fieldFrequency, fieldDates),
+    p(
+      "Retrospective edition as of " +
+        report.as_of +
+        ". Only closed periods are included. The same record can appear in weekly, monthly, quarterly and annual views.",
+      "muted",
+    ),
+  );
+  if (!period) {
+    main.append(
+      p(
+        "The selected calendar period is unavailable in this edition.",
+        "empty",
+      ),
+    );
+    if (available.length)
+      main.append(
+        link("Most recent closed period", route("coverage", { cadence })),
+      );
+    return;
+  }
+  const checks = section("Collection during this period");
+  checks.append(
+    table(
+      [
+        "Distinct source IDs",
+        "Successful checks",
+        "Partial checks",
+        "Blocked checks",
+      ],
+      [
+        [
+          period.sources_checked,
+          period.source_checks?.ok,
+          period.source_checks?.partial,
+          period.source_checks?.blocked,
+        ].map(countText),
+      ],
+      "Source collection during the selected period",
+    ),
+  );
+  checks.append(
+    p(
+      "A source ID can identify an individual filing or endpoint. Internal job and maintenance checks are excluded." +
+        (report.first_check_day
+          ? " The earliest source check in this edition was " +
+            report.first_check_day +
+            "."
+          : " No dated source check is available in this edition."),
+      "muted",
+    ),
+  );
+  if (period.sources_checked === 0)
+    checks.append(
+      p(
+        "RatCheck recorded no source checks during this period. Financial activity may have occurred, and filings can surface later.",
+        "note",
+      ),
+    );
+  main.append(checks);
+  const revisions = section("Ledger history during this period");
+  revisions.append(
+    table(
+      ["Observation revisions", "First-seen records", "Withdrawal revisions"],
+      [
+        [
+          period.observation_revisions,
+          period.first_seen_records,
+          period.withdrawal_revisions,
+        ].map(countText),
+      ],
+      "Ledger revision counts",
+    ),
+  );
+  revisions.append(
+    p(
+      "Revisions use retrieval dates. First observations and withdrawals are included in the revision count.",
+      "muted",
+    ),
+  );
+  main.append(revisions);
+  const entries = Object.entries(period.financial_dates || {}).sort(
+    ([a], [b]) => a.localeCompare(b),
+  );
+  const financial = section("Financial records by transaction date");
+  financial.append(
+    p(
+      "Coverage uses active records in this edition with an exact reported transaction date in the selected period. A record was known by close when its active version then had the same category and date. Later identification includes amendments that changed either field.",
+      "note",
+    ),
+  );
+  if (entries.length)
+    financial.append(
+      table(
+        ["Reported category", "Known by period close", "Identified later"],
+        entries.map(([category, row]) => [
+          link(
+            categoryLabel(category),
+            route("coverage", { cadence, start, category }),
+          ),
+          countText(row.known_by_close),
+          countText(row.identified_later),
+        ]),
+        "Dated financial observations by category",
+      ),
+    );
+  else
+    financial.append(
+      p(
+        "This edition contains no active financial records with an exact reported transaction date in the selected period.",
+        "empty",
+      ),
+    );
+  financial.append(
+    p(
+      "As of " +
+        report.as_of +
+        ", " +
+        countText(report.undated_financial_records) +
+        " active financial records lack an exact transaction date.",
+      "muted",
+    ),
+  );
+  main.append(financial);
+
+  const category = params.get("category");
+  if (category) {
+    const found = entries.find(([k]) => k === category);
+    const group = section(
+      "Supporting records",
+      link("Clear category", route("coverage", { cadence, start })),
+    );
+    group.id = "period-evidence";
+    group.tabIndex = -1;
+    if (!found)
+      group.append(
+        p("This category has no entry in the selected period.", "empty"),
+      );
+    else {
+      group.append(p(categoryLabel(category)));
+      const rows = found[1].evidence;
+      if (Array.isArray(rows)) {
+        const records = new Map(
+          data.ledger.map((r) => [JSON.stringify([r.source, r.id]), r]),
+        );
+        group.append(
+          panel(
+            rows,
+            (item) => {
+              const record = records.get(
+                JSON.stringify([item.source, item.id]),
+              );
+              const matches =
+                record && record.retrieved_at === item.retrieved_at;
+              const historyFile = data.downloads.find(
+                (file) => file.name === "history.ndjson",
+              );
+              const timing =
+                {
+                  known_by_close: "Known by close",
+                  identified_later: "Identified later",
+                }[item.timing] || human(item.timing);
+              return [
+                item.date,
+                timing,
+                item.closing_retrieved_at || "No retained revision by close",
+                item.retrieved_at,
+                matches
+                  ? link(item.source + " · " + item.id, recLink(record))
+                  : item.source + " · " + item.id,
+                matches
+                  ? citation(record.source_url, "Source document")
+                  : historyFile
+                    ? link(
+                        "Look up dated revision in ledger history",
+                        historyFile.url,
+                      )
+                    : "Dated revision unavailable",
+              ];
+            },
+            [
+              "Transaction date",
+              "Timing",
+              "Closing revision retrieved",
+              "Report-date revision retrieved",
+              "Ledger record",
+              "Source",
+            ],
+            "supporting financial records",
+          ),
+        );
+      } else
+        group.append(
+          p(
+            "Item-level evidence is unavailable for this category in this edition.",
+            "empty",
+          ),
+        );
+    }
+    main.append(group);
+  }
+  const provenance = section("Coverage snapshot");
+  const manifest = (data.downloads || []).find(
+    (d) => d.name === "manifest.json" && d.sha256 === report.manifest_sha256,
+  );
+  provenance.append(
+    p("Release manifest SHA-256", "muted"),
+    node("code", report.manifest_sha256 || "Unavailable"),
+  );
+  if (manifest)
+    provenance.append(
+      p(""),
+      link("Open matching release manifest", manifest.url),
+    );
+  main.append(provenance);
+}
+
 function research() {
   heading(
     "Research & downloads",
     "Read the methods, inspect the frozen study and download the evidence behind this edition.",
   );
   const list = node("div", null, "doclist");
+  list.append(link("Historical evidence coverage", "#coverage"));
   for (const r of data.reports) list.append(link(r.title + "  →", r.url));
   list.append(
     citation(
@@ -1965,6 +2375,7 @@ function render() {
     votes: () => policy("votes"),
     statements: () => policy("statements"),
     research,
+    coverage: () => historicalCoverage(params),
     health,
   };
   if (Object.hasOwn(handlers, path)) handlers[path]();
@@ -1976,22 +2387,24 @@ function render() {
     "header nav a,header .healthlink",
   )) {
     const tab =
-      path === "member"
-        ? "members"
-        : [
-              "graph",
-              "bills",
-              "bill",
-              "votes",
-              "statements",
-              "record",
-              "lobbying",
-              "receipts",
-              "securities",
-              "institutions",
-            ].includes(path)
-          ? "evidence"
-          : path;
+      path === "coverage"
+        ? "research"
+        : path === "member"
+          ? "members"
+          : [
+                "graph",
+                "bills",
+                "bill",
+                "votes",
+                "statements",
+                "record",
+                "lobbying",
+                "receipts",
+                "securities",
+                "institutions",
+              ].includes(path)
+            ? "evidence"
+            : path;
     if (a.hash === "#" + tab) a.setAttribute("aria-current", "page");
     else a.removeAttribute("aria-current");
   }
@@ -1999,8 +2412,17 @@ function render() {
     (path === "overview"
       ? "Financial transparency observatory"
       : main.querySelector("h1")?.textContent || "Evidence") + " · RatCheck";
-  main.focus({ preventScroll: true });
-  window.scrollTo(0, 0);
+  const detail =
+    path === "coverage" && params.has("category")
+      ? document.getElementById("period-evidence")
+      : null;
+  if (detail) {
+    detail.focus({ preventScroll: true });
+    detail.scrollIntoView({ block: "start" });
+  } else {
+    main.focus({ preventScroll: true });
+    window.scrollTo(0, 0);
+  }
 }
 document.querySelector(".skip").addEventListener("click", (e) => {
   e.preventDefault();

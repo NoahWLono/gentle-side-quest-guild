@@ -1,0 +1,77 @@
+# Evidence ledger and portable releases
+
+Python 3.11+ and its SQLite library are sufficient. Run commands from the checkout. The local database is a working index. Portable releases are UTF-8 NDJSON with an integrity manifest. All times in a release use UTC and all USD amounts use integer cents.
+
+## Use the ledger
+
+```sh
+python -m ratcheck.ledger --db var/ledger.sqlite ingest /path/to/adapter-batch.json
+python -m ratcheck.ledger --db var/ledger.sqlite checkpoint SOURCE
+python -m ratcheck.ledger --db var/ledger.sqlite release var/releases/RELEASE-ID
+python -m ratcheck.ledger verify var/releases/RELEASE-ID
+python -m ratcheck.ledger --db var/rebuilt.sqlite replay var/releases/RELEASE-ID
+```
+
+The release command prints the SHA-256 of the manifest. Supply an independently obtained digest using `verify --manifest-sha256 DIGEST` or `replay --manifest-sha256 DIGEST` after the directory argument. Verify checks each file, length and record count. Replay additionally reconstructs the indexed history in a fresh database and checks the derived current records and deterministic exports against the manifest. A digest from the same untrusted download only checks internal consistency. Neither check establishes that the original filing is true.
+
+## Source adapter contract
+
+Each batch has one source namespace, a UTC-offset timestamp `checked_at`, an explicit coverage `detail`, a status, a checkpoint and a `records` array. See [the machine-readable schema](../schemas/batch.schema.json). Persist one page at a time. A blocked attempt has an empty array and null checkpoint. A partial page may store a resume token after its validated observations. A null checkpoint leaves the previous cursor in force. Adapters doing cursor-based paging should submit the cursor used to retrieve the page as `expected_checkpoint` (including null at startup). A stale worker's write then fails atomically if another worker moved that cursor. Concurrent workers should reuse the original captured batch for exact retries.
+
+A revision's identity consists of the source, source-stable record ID and retrieval timestamp. The raw filing ID is separate. Adapters must establish stable transaction keys across amendments and mark source-supported withdrawals with `withdrawn: true` and the superseding source citation. Reappearance uses a newer active version. Missing observations during incomplete collection cannot establish withdrawal. The latest observed revision of each ID determines the active snapshot. An adapter handling multiple filings must resolve filing precedence before assigning that revision. Conflicting content at an existing identity or check time rolls back the entire transaction.
+
+- `data.ndjson` holds active observations in source and ID order.
+- `history.ndjson` holds every observed revision including withdrawals, sorted by source, ID and retrieval time.
+- `health.ndjson` holds collection checks, scope, cursor and the observed revision keys attached to each check. An empty or blocked response cannot establish zero activity.
+- `manifest.json` records schema version and the SHA-256, byte length and row count of each dataset. An unchanged release reproduces the same bytes. Publishing different data into an existing release path fails.
+
+Each observation has an HTTPS citation, source-document SHA-256, retrieval timestamp and verification status. Use `filing_id: null` when unavailable. Financial rows require the payer, recipient, category, attribution confidence, documented purpose, dates, and an amount or reported range. Use null for unavailable purpose, dates and monetary values. A refund or reversal needs its own category. Retain source gross/refund meaning when computing net within a single reviewed scope. Mark the transaction date unknown for a grant disclosed only by reporting period and carry the period in separate fields. Verify a zipped filing against the specific member bytes identified in its payload. Verification labels are supplied by the adapter or reviewer. A schema check alone cannot certify a transaction or an entity mapping.
+
+The ledger rejects credential-bearing citation URLs and selected private fields. Source adapters must allowlist their published payload fields, omit unnecessary personal information and keep all source bytes inert. `save_receipt(folder, raw_bytes)` is available to adapters needing a private, compressed SHA-256-addressed cache. Archive retention depends on the source's terms and restrictions. Distribute only reviewed public exports.
+
+## Temporal graph
+
+```sh
+python -m ratcheck.graph var/releases/RELEASE-ID --include-reported edges
+python -m ratcheck.graph var/releases/RELEASE-ID --known-at 2026-01-01T00:00:00Z paths org:source org:recipient
+python -m ratcheck.graph var/releases/RELEASE-ID duplicates
+```
+
+The default graph shows verified financial and relationship rows. The optional flag includes reported observations and preserves the status on each edge. Each edge retains its category, dates, filing and source-document hash. `--known-at` reconstructs the latest evidence observed by the specified instant, including withdrawals. This differs from an edge's transaction date or operational period.
+
+Traversal requires an explicit canonical entity ID at each join. FEC committee IDs use their own namespace. Unqualified identifiers are scoped to the source adapter. Display names alone cannot connect records. A dated path uses transaction dates, relationship start dates or complete reporting periods and excludes cycles. For separate records, the latest possible day of one step must be on or before the earliest possible day of the next. A tie can identify only the same calendar day. Multiple steps drawn from one quarterly lobbying report were disclosed together. A grant with only a fiscal period can establish an order across disjoint periods. A record without usable dates remains visible in the edge list. Tracing a particular grant into a downstream payment requires separate allocation evidence.
+
+The graph never sums across paths. `duplicates` returns records a reviewer or adapter explicitly mapped to the same `economic_event_id` for reconciliation. Unmapped duplicate filings, conduits, or cross-source transfers can still exist. Aggregate reports must use a reviewed scope and resolved active transaction keys before adding amounts.
+
+## Monthly audit draws and weekly coverage
+
+```sh
+python -m ratcheck.quality var/releases/RELEASE-ID --period 2026-12 --out var/coverage.json
+python -m ratcheck.quality var/releases/RELEASE-ID --period 2026-12 --out var/receipt-audit.json --fetch-primary
+```
+
+The quality report publishes source freshness, the latest successful check, coverage details, verification labels and missing financial fields. For each kind, category, ecosystem set and verification status, it selects the two lowest SHA-256 draws over the fixed month seed and record identity. An empty source contributes coverage information and produces no sampled observations. Small strata can be completely sampled. Interpret the selected cases within their strata.
+
+The monthly live option checks as many as 12 distinct URLs in each of three groups. The FEC audit verifies original e-filing bytes and independently parses a cited F3X Schedule B line to check amounts, dates, purpose, filer and recipient identifiers. The LDA audit compares the exact bytes of the named-client filing search page or the identified LD-203 disclosure. The congressional audit checks native House and Senate roster and roll-call XML and GovInfo BILLSTATUS XML. Bill and vote identifiers must agree with their URLs. Each live case includes a retrieval timestamp and, for a retrieved document within the size limit, the observed SHA-256. Other sampled sources, deferred checks and HTTP failures carry explicit statuses.
+
+The fetcher requests one copy of each eligible URL, refuses redirects, reads up to 16 MiB per document and stops contacting a host after an access or rate-limit response. LDA requests are spaced at least 4.2 seconds apart. FEC and congressional requests are spaced at least one second apart within each group. The report retains digests and dispositions. A changed digest raises a review alert. An LDA search page may change when its results are reordered. An identical congressional XML document verifies the cited bytes. Amount attribution, individual votes and other extracted fields still require their own checks. Use `--fetch-fec` for a FEC-only live audit and `--receipts PATH` for a deterministic audit against saved gzip receipts.
+
+The December sample of public edition four included 59 records. Four Schedule B rows passed the filed-field comparisons. Fourteen LDA observations and five congressional XML observations matched their original source bytes. The other 36 draws fell outside the live audit scope. The saved receipt identifies the edition, each rechecked record, its source URL, the retrieval time and both checksums. [Edition four primary-source sample](../audit/sampling/primary-edition-4-2026-12.json)
+
+The [December FEC seed sample](../audit/sampling/fec-seed-2026-12.json) includes its input batch and snapshot checksums. Recreate that release by ingesting only the named seed into an empty ledger. A future source check can reflect changes at the original filing host.
+
+## Reconstruct completed calendar periods
+
+Every new collection report includes the last completed calendar week (Monday through Sunday), month, quarter and year. A source check uses its recorded UTC check date. Each distinct ledger source ID can have multiple checks; an individual filing or endpoint may have its own source ID. Internal job and scheduler markers are excluded. The first check date gives the earliest retained check in the edition by the requested cutoff. A window without checks has no measured collection coverage.
+
+Financial counts use the exact transaction date on the latest active revision available as of the report date. “Known by close” requires an active financial record with the same category and transaction date in the ledger at the close of the period. A first observation or a change to that category or date after close appears under “Identified later.” Each item links the source ID, record ID and revision timestamp. A reversal is a separate record category. Unknown transaction dates, filing-only amounts and LD-203 comparison items do not enter these counts. The calendar windows can overlap. Adding them would count records more than once.
+
+To reproduce the four windows from the release alone, run the following command and compare its result with the period_reports field in quality.json.
+
+```sh
+python -m ratcheck.periods release --as-of 2026-12-11
+```
+
+## Live restart verification
+
+On December 11, 2026 two live daily collector runs restored successive snapshots from empty source caches. The first restored the public fourth edition. The second retained its intermediate observations, applied the legislative supplement and refreshed the sources. All 481 previously published checks and 2,185 historical revisions were preserved. Across both runs, the ledger gained 154 source checks and 1,724 revisions. The 30 additional active records comprise 26 unresolved Schedule A receipt-discovery groups and four chamber roll calls. Public reports compare edition five directly with edition four. [Collector commits, archive hashes and observed outcomes](../audit/operations/restart-2026-12-11.json)

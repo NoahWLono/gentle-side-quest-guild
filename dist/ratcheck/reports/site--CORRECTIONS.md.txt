@@ -1,5 +1,11 @@
 # Public corrections log
 
-RatCheck's initial edition has no published corrections. Coverage limitations and unresolved source checks appear in the replication audit and source health view.
+## RC-COR-0001 · December 11, 2026
 
-To request a correction, open an issue on the RatCheck repository. Include the record identifier, the disputed field, and a citation to the public filing or official source. Omit private contact information. A published correction should identify the affected release, old and new values, reviewer, date and source, and link to the historical record.
+Editions 1 through 4 listed nine roll calls and 2,554 recorded member choices across nine monitored bills. The congressional collector missed four links under amendment actions on H.R. 4346. Edition 5 includes all four, bringing coverage to **13 roll calls and 3,614 member choices** for the same bills. Two House votes concerned en bloc amendments to an earlier appropriations version. A position on those amendments does not establish a position on the semiconductor provisions in the later law. [Archived fourth-edition report](https://noahwlono.github.io/gentle-side-quest-guild/ratcheck/editions/5772f179f77c8a25095bb0f1aa25cd3488e8b4f46b8eb73ccc203282e79126aa/reports/research--congress--README.md.html) · [Corrected evidence and four chamber files](../research/congress-legislation/README.md)
+
+An independent program checked the recorded member choices and chamber tallies against official XML. The machine-readable log identifies each added roll, source checksum and verification revision. Independent human review is pending. [Correction record](corrections.json)
+
+## Reporting a discrepancy
+
+Include the edition or catalog hash, the source and record ID, the disputed field, and a link to the underlying public filing. Omit private contact information. Maintainers record verified changes here and preserve earlier editions at their original addresses. The dedicated RatCheck issue tracker is pending repository provisioning.

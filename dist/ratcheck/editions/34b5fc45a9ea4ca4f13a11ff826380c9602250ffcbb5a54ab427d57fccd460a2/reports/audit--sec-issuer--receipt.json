@@ -1,0 +1,612 @@
+{
+  "amazon_10k_excerpt": "investments in convertible notes from Anthropic, PBC",
+  "checked_at": "2026-12-11T03:42:30.180312+00:00",
+  "commercial_terms_excerpt": "Anthropic, PBC if Customer resides anywhere else.",
+  "comparison_form_d": {
+    "accession": "0002154504-26-000001",
+    "cik": "0002154504",
+    "entityName": "ANTHROPIC SPV",
+    "entityType": "Limited Liability Company",
+    "industry_group": "Pooled Investment Fund"
+  },
+  "edgar_indexes": {
+    "candidate_distinct_accessions": 103,
+    "candidate_distinct_ciks": 83,
+    "exact_or_bare_matches": [],
+    "quarters": {
+      "2020q1": {
+        "amendments": 5594,
+        "form_d": 7276,
+        "index_last_data_received": "March 31, 2020"
+      },
+      "2020q2": {
+        "amendments": 4318,
+        "form_d": 6014,
+        "index_last_data_received": "June 30, 2020"
+      },
+      "2020q3": {
+        "amendments": 4171,
+        "form_d": 6825,
+        "index_last_data_received": "September 30, 2020"
+      },
+      "2020q4": {
+        "amendments": 4238,
+        "form_d": 8300,
+        "index_last_data_received": "December 31, 2020"
+      },
+      "2021q1": {
+        "amendments": 5691,
+        "form_d": 9384,
+        "index_last_data_received": "March 31, 2021"
+      },
+      "2021q2": {
+        "amendments": 4637,
+        "form_d": 10635,
+        "index_last_data_received": "June 30, 2021"
+      },
+      "2021q3": {
+        "amendments": 4424,
+        "form_d": 10569,
+        "index_last_data_received": "September 30, 2021"
+      },
+      "2021q4": {
+        "amendments": 4477,
+        "form_d": 12286,
+        "index_last_data_received": "December 31, 2021"
+      },
+      "2022q1": {
+        "amendments": 6164,
+        "form_d": 12675,
+        "index_last_data_received": "March 31, 2022"
+      },
+      "2022q2": {
+        "amendments": 5290,
+        "form_d": 11029,
+        "index_last_data_received": "June 30, 2022"
+      },
+      "2022q3": {
+        "amendments": 4710,
+        "form_d": 9678,
+        "index_last_data_received": "September 30, 2022"
+      },
+      "2022q4": {
+        "amendments": 4781,
+        "form_d": 9153,
+        "index_last_data_received": "December 31, 2022"
+      },
+      "2023q1": {
+        "amendments": 6024,
+        "candidate_rows": 1,
+        "form_d": 8755,
+        "index_last_data_received": "March 31, 2023"
+      },
+      "2023q2": {
+        "amendments": 5839,
+        "candidate_rows": 4,
+        "form_d": 8507,
+        "index_last_data_received": "June 30, 2023"
+      },
+      "2023q3": {
+        "amendments": 5043,
+        "candidate_rows": 2,
+        "form_d": 8084,
+        "index_last_data_received": "September 30, 2023"
+      },
+      "2023q4": {
+        "amendments": 4668,
+        "form_d": 7951,
+        "index_last_data_received": "December 31, 2023"
+      },
+      "2024q1": {
+        "amendments": 6440,
+        "candidate_rows": 7,
+        "form_d": 8091,
+        "index_last_data_received": "March 31, 2024"
+      },
+      "2024q2": {
+        "amendments": 5540,
+        "candidate_rows": 17,
+        "form_d": 8349,
+        "index_last_data_received": "June 30, 2024"
+      },
+      "2024q3": {
+        "amendments": 5314,
+        "candidate_rows": 7,
+        "form_d": 8122,
+        "index_last_data_received": "September 30, 2024"
+      },
+      "2024q4": {
+        "amendments": 5201,
+        "candidate_rows": 1,
+        "form_d": 8677,
+        "index_last_data_received": "December 31, 2024"
+      },
+      "2025q1": {
+        "amendments": 6195,
+        "candidate_rows": 4,
+        "form_d": 8779,
+        "index_last_data_received": "March 31, 2025"
+      },
+      "2025q2": {
+        "amendments": 5456,
+        "candidate_rows": 3,
+        "form_d": 7868,
+        "index_last_data_received": "June 30, 2025"
+      },
+      "2025q3": {
+        "amendments": 5077,
+        "candidate_rows": 6,
+        "form_d": 9059,
+        "index_last_data_received": "September 30, 2025"
+      },
+      "2025q4": {
+        "amendments": 5449,
+        "candidate_rows": 10,
+        "form_d": 9435,
+        "index_last_data_received": "December 31, 2025"
+      },
+      "2026q1": {
+        "amendments": 5857,
+        "candidate_rows": 15,
+        "form_d": 10121,
+        "index_last_data_received": "March 31, 2026"
+      },
+      "2026q2": {
+        "amendments": 6171,
+        "candidate_rows": 14,
+        "form_d": 10680,
+        "index_last_data_received": "June 30, 2026"
+      },
+      "2026q3": {
+        "amendments": 5753,
+        "candidate_rows": 12,
+        "form_d": 10406,
+        "index_last_data_received": "September 30, 2026"
+      },
+      "2026q4": {
+        "amendments": 4614,
+        "candidate_rows": 3,
+        "form_d": 8356,
+        "index_last_data_received": "December 10, 2026"
+      }
+    },
+    "totals": {
+      "amendments": 147136,
+      "candidate_rows": 106,
+      "form_d": 255064
+    }
+  },
+  "issuer_tables": {
+    "candidate_distinct_accessions": 101,
+    "candidate_distinct_ciks": 80,
+    "exact_or_bare_matches": [],
+    "quarters": {
+      "2020q1": {
+        "other_issuer_rows": 167,
+        "primary_rows": 12703
+      },
+      "2020q2": {
+        "other_issuer_rows": 129,
+        "primary_rows": 10202
+      },
+      "2020q3": {
+        "other_issuer_rows": 140,
+        "primary_rows": 10856
+      },
+      "2020q4": {
+        "other_issuer_rows": 211,
+        "primary_rows": 12328
+      },
+      "2021q1": {
+        "other_issuer_rows": 195,
+        "primary_rows": 14880
+      },
+      "2021q2": {
+        "other_issuer_rows": 155,
+        "primary_rows": 15115
+      },
+      "2021q3": {
+        "other_issuer_rows": 150,
+        "primary_rows": 14843
+      },
+      "2021q4": {
+        "other_issuer_rows": 179,
+        "primary_rows": 16583
+      },
+      "2022q1": {
+        "other_issuer_rows": 281,
+        "primary_rows": 18558
+      },
+      "2022q2": {
+        "other_issuer_rows": 195,
+        "primary_rows": 16124
+      },
+      "2022q3": {
+        "other_issuer_rows": 202,
+        "primary_rows": 14187
+      },
+      "2022q4": {
+        "other_issuer_rows": 363,
+        "primary_rows": 13571
+      },
+      "2023q1": {
+        "candidate_rows": 1,
+        "other_issuer_rows": 552,
+        "primary_rows": 14227
+      },
+      "2023q2": {
+        "candidate_rows": 4,
+        "other_issuer_rows": 563,
+        "primary_rows": 13783
+      },
+      "2023q3": {
+        "candidate_rows": 2,
+        "other_issuer_rows": 449,
+        "primary_rows": 12678
+      },
+      "2023q4": {
+        "other_issuer_rows": 338,
+        "primary_rows": 12281
+      },
+      "2024q1": {
+        "candidate_rows": 7,
+        "other_issuer_rows": 322,
+        "primary_rows": 14208
+      },
+      "2024q2": {
+        "candidate_rows": 17,
+        "other_issuer_rows": 190,
+        "primary_rows": 13699
+      },
+      "2024q3": {
+        "candidate_rows": 7,
+        "other_issuer_rows": 217,
+        "primary_rows": 13222
+      },
+      "2024q4": {
+        "candidate_rows": 1,
+        "other_issuer_rows": 268,
+        "primary_rows": 13611
+      },
+      "2025q1": {
+        "candidate_rows": 4,
+        "other_issuer_rows": 216,
+        "primary_rows": 14757
+      },
+      "2025q2": {
+        "candidate_rows": 3,
+        "other_issuer_rows": 179,
+        "primary_rows": 13146
+      },
+      "2025q3": {
+        "candidate_rows": 6,
+        "other_issuer_rows": 159,
+        "primary_rows": 13979
+      },
+      "2025q4": {
+        "candidate_rows": 10,
+        "other_issuer_rows": 248,
+        "primary_rows": 14637
+      },
+      "2026q1": {
+        "candidate_rows": 15,
+        "other_issuer_rows": 247,
+        "primary_rows": 15734
+      },
+      "2026q2": {
+        "candidate_rows": 14,
+        "other_issuer_rows": 211,
+        "primary_rows": 16640
+      },
+      "2026q3": {
+        "candidate_rows": 13,
+        "other_issuer_rows": 208,
+        "primary_rows": 15952
+      }
+    },
+    "totals": {
+      "candidate_rows": 104,
+      "other_issuer_rows": 6734,
+      "primary_rows": 382504
+    }
+  },
+  "sources": {
+    "2020q1-master.gz": {
+      "bytes": 4000734,
+      "sha256": "9782d905383cf66bbbf3dbf8bcc3231576cc3a86b4974ff12e6e3a2cc9980a9a",
+      "url": "https://www.sec.gov/Archives/edgar/full-index/2020/QTR1/master.gz"
+    },
+    "2020q1_d.zip": {
+      "bytes": 3320988,
+      "sha256": "dfc29b5dc5b358a5481cf78a54bed78bfe5393801f357b3f6958434b9d91dfe1",
+      "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2020q1_d.zip"
+    },
+    "2020q2-master.gz": {
+      "bytes": 3358436,
+      "sha256": "17f28fbf905ee05ffa6e65d1df8dc18985f43b2e8b2e6ee14362a67bad95dcd5",
+      "url": "https://www.sec.gov/Archives/edgar/full-index/2020/QTR2/master.gz"
+    },
+    "2020q2_d.zip": {
+      "bytes": 2751314,
+      "sha256": "2d821e724cd81b435446a4cab7deaf31885df09f572f44190a0e286d60388c6e",
+      "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2020q2_d.zip"
+    },
+    "2020q3-master.gz": {
+      "bytes": 2917217,
+      "sha256": "0e6d9cc2d853833359a68d08c03804a272975abbdb69ce50a3e2272634626062",
+      "url": "https://www.sec.gov/Archives/edgar/full-index/2020/QTR3/master.gz"
+    },
+    "2020q3_d.zip": {
+      "bytes": 2815170,
+      "sha256": "b5d011b4edc6aff4c75bffadf1b17136acf37a1b35485a3f6f85425b1d6c15e8",
+      "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2020q3_d.zip"
+    },
+    "2020q4-master.gz": {
+      "bytes": 3051770,
+      "sha256": "ea371f9874097a3c97db918a47cd21e88b76d0aacbc322ffd27d3d30b9c62bea",
+      "url": "https://www.sec.gov/Archives/edgar/full-index/2020/QTR4/master.gz"
+    },
+    "2020q4_d.zip": {
+      "bytes": 3122617,
+      "sha256": "5e4ed8620104e248bc2e1e32bc2774c1f1747e91f3e0e605e307f0328640434b",
+      "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2020q4_d.zip"
+    },
+    "2021q1-master.gz": {
+      "bytes": 4473075,
+      "sha256": "7b58c52693e9d027e7ef8121c1c81c2e51e6fff443a7da4c8148394eb3e4a650",
+      "url": "https://www.sec.gov/Archives/edgar/full-index/2021/QTR1/master.gz"
+    },
+    "2021q1_d.zip": {
+      "bytes": 3664218,
+      "sha256": "93b80fb8e002e408ebcdce919224b85a2cac8fdd1324655d8019156f7b0f52b0",
+      "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2021q1_d.zip"
+    },
+    "2021q2-master.gz": {
+      "bytes": 3840658,
+      "sha256": "fef6c03a8339ed959f27458ce29938cecbc86768afed61b7d70dfae92c629adf",
+      "url": "https://www.sec.gov/Archives/edgar/full-index/2021/QTR2/master.gz"
+    },
+    "2021q2_d.zip": {
+      "bytes": 3571492,
+      "sha256": "83d20adf2d10b8b8aa5b9c011bf61e6038448a390184f80a249c41b0565ced20",
+      "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2021q2_d.zip"
+    },
+    "2021q3-master.gz": {
+      "bytes": 3328050,
+      "sha256": "5295c68812fd076a85f29e3da220832993768293ac3b483a32dddaebdac27ac7",
+      "url": "https://www.sec.gov/Archives/edgar/full-index/2021/QTR3/master.gz"
+    },
+    "2021q3_d.zip": {
+      "bytes": 3474904,
+      "sha256": "b22012256a8171c15c47dc421e548a9d500d2436747355676056a6e8cf334b38",
+      "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2021q3_d.zip"
+    },
+    "2021q4-master.gz": {
+      "bytes": 3388535,
+      "sha256": "dc591c3552132e2390914b3565f5572390a38aeb4d4fee8535da390f563065c7",
+      "url": "https://www.sec.gov/Archives/edgar/full-index/2021/QTR4/master.gz"
+    },
+    "2021q4_d.zip": {
+      "bytes": 3837921,
+      "sha256": "7c20d2aed8d93dae9d940f66d97bd161ba78225844afc41f35373f1a7132d048",
+      "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2021q4_d.zip"
+    },
+    "2022q1-master.gz": {
+      "bytes": 4464120,
+      "sha256": "c847369b32818e26d1c8f010a14de0afb7fb2e90a05766af9228831f66fcf6f2",
+      "url": "https://www.sec.gov/Archives/edgar/full-index/2022/QTR1/master.gz"
+    },
+    "2022q1_d.zip": {
+      "bytes": 4261542,
+      "sha256": "3bbb882850eae7fffcb8c947790c49b0e74bc3e7695f83608853fa732b6a253c",
+      "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2022q1_d.zip"
+    },
+    "2022q2-master.gz": {
+      "bytes": 3764374,
+      "sha256": "52892aecf3cacba7d4936f3c8e2ecc9765e2994a0ebb35a6cb7cf166d9050832",
+      "url": "https://www.sec.gov/Archives/edgar/full-index/2022/QTR2/master.gz"
+    },
+    "2022q2_d.zip": {
+      "bytes": 3739716,
+      "sha256": "469e3afb49a7ead9cbaf48a07292c4da9725ca91b497feb91ed17b21586c55ab",
+      "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2022q2_d.zip"
+    },
+    "2022q3-master.gz": {
+      "bytes": 3140917,
+      "sha256": "7e802ec0e7fcd5fc7fc87c117400de4895b9b0c4f26735e8253908b88efa9c54",
+      "url": "https://www.sec.gov/Archives/edgar/full-index/2022/QTR3/master.gz"
+    },
+    "2022q3_d.zip": {
+      "bytes": 3342501,
+      "sha256": "e6a9ab5d8b8ccb3b6c70a78728e76ae633e36d06d07ebe54cb30d95560a0087b",
+      "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2022q3_d.zip"
+    },
+    "2022q4-master.gz": {
+      "bytes": 3037563,
+      "sha256": "906ec8cd5f6ef03481b07bca0b85bac5bf4981501a3ec19205d6de3eefb1adaa",
+      "url": "https://www.sec.gov/Archives/edgar/full-index/2022/QTR4/master.gz"
+    },
+    "2022q4_d.zip": {
+      "bytes": 3292156,
+      "sha256": "e92e61ab5356ab27c912e999d6b61e9fa58c4047cf0f6aaf4ffce92e90fefd17",
+      "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2022q4_d.zip"
+    },
+    "2023q1-master.gz": {
+      "bytes": 4310751,
+      "sha256": "a5c63670e656ec637c8101ef43047a231a2853d3a47a99847f0cd4aac66179ff",
+      "url": "https://www.sec.gov/Archives/edgar/full-index/2023/QTR1/master.gz"
+    },
+    "2023q1_d.zip": {
+      "bytes": 3473211,
+      "sha256": "f2a102182122278aaf53c8342823afcee5c879239ca4601659f1cee4e36e6c17",
+      "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2023q1_d.zip"
+    },
+    "2023q2-master.gz": {
+      "bytes": 3905095,
+      "sha256": "57fc9df28fbc785bb6c4d39918b756f44c491a30cdeaf393f4d2cde669d84742",
+      "url": "https://www.sec.gov/Archives/edgar/full-index/2023/QTR2/master.gz"
+    },
+    "2023q2_d.zip": {
+      "bytes": 3316314,
+      "sha256": "0d968c8a5a030b1132fe0d2a17ea72261d09d501ed65c14fe53b096c4cb4e091",
+      "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2023q2_d.zip"
+    },
+    "2023q3-master.gz": {
+      "bytes": 3252738,
+      "sha256": "fcc6a520b7ffd4f9b96f872f76916a1049fd4884dde14af40b43b698f7b5910a",
+      "url": "https://www.sec.gov/Archives/edgar/full-index/2023/QTR3/master.gz"
+    },
+    "2023q3_d.zip": {
+      "bytes": 3080036,
+      "sha256": "0d6837d2cff478acaa3d564a05e4f307c8eae3b04bb20516c4b1cb7366aad515",
+      "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2023q3_d.zip"
+    },
+    "2023q4-master.gz": {
+      "bytes": 3229394,
+      "sha256": "37a507ecbfbbcfe74d5dc886bcd511dbc6ce29555f651a90befca7b57e1693f5",
+      "url": "https://www.sec.gov/Archives/edgar/full-index/2023/QTR4/master.gz"
+    },
+    "2023q4_d.zip": {
+      "bytes": 3037424,
+      "sha256": "f849e596219aa419bde549c370f7d0b52f0b7eef17ae21043b48543c70fcdc0b",
+      "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2023q4_d.zip"
+    },
+    "2024q1-master.gz": {
+      "bytes": 4492182,
+      "sha256": "15b384d2e9b2db4c4dd4f318a8e492683390a3b32b71fc30bbc306c1b81acea8",
+      "url": "https://www.sec.gov/Archives/edgar/full-index/2024/QTR1/master.gz"
+    },
+    "2024q1_d.zip": {
+      "bytes": 3428140,
+      "sha256": "c8101d66b5c1070f249c2b7a26500e48a1dd490e70b4b18bbcf5b836948ebe3e",
+      "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2024q1_d.zip"
+    },
+    "2024q2-master.gz": {
+      "bytes": 3949763,
+      "sha256": "cc6f9a71fb53c0e7dbebaefa9c8b5b401c1631d06b63249e6fd7058a5cbea77b",
+      "url": "https://www.sec.gov/Archives/edgar/full-index/2024/QTR2/master.gz"
+    },
+    "2024q2_d.zip": {
+      "bytes": 3296028,
+      "sha256": "cded813f6a8a1f258a032b9602e078d4b6cec327b14cb0e76d38a4af2a6718f3",
+      "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2024q2_d.zip"
+    },
+    "2024q3-master.gz": {
+      "bytes": 3425267,
+      "sha256": "97091c8c3dfc7c956d485160f8f8207024824e619fb26feb8bb8f70d26f9d59f",
+      "url": "https://www.sec.gov/Archives/edgar/full-index/2024/QTR3/master.gz"
+    },
+    "2024q3_d.zip": {
+      "bytes": 3149649,
+      "sha256": "40d78ab710a12ca8c180855e69ca3d19fd4162e05d8f0dcab25d140ec035ac06",
+      "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2024q3_d.zip"
+    },
+    "2024q4-master.gz": {
+      "bytes": 3508646,
+      "sha256": "fd023e3c1ff9c635294b3d3ca27cac52705c6cddd287508ebb71ca3ab79ecd87",
+      "url": "https://www.sec.gov/Archives/edgar/full-index/2024/QTR4/master.gz"
+    },
+    "2024q4_d.zip": {
+      "bytes": 3278867,
+      "sha256": "931e1ec5f8777d4d276690de3b8b688cfc72c852bea3c6f06d8ddae0b8080696",
+      "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2024q4_d.zip"
+    },
+    "2025q1-master.gz": {
+      "bytes": 4212898,
+      "sha256": "dcc497bfcf854c8962f3b0686d33ab1e19bb19727d25de4826cf79207591767e",
+      "url": "https://www.sec.gov/Archives/edgar/full-index/2025/QTR1/master.gz"
+    },
+    "2025q1_d.zip": {
+      "bytes": 3519235,
+      "sha256": "d98c166e1b7995a2daf0632028825cd3217186299912ae4cdee0e1e3dd7c281c",
+      "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2025q1_d.zip"
+    },
+    "2025q2-master.gz": {
+      "bytes": 4153565,
+      "sha256": "6dcea36b6796eb850a5bdee23f2d78e55a95f8980782fc97958a75eef8cde384",
+      "url": "https://www.sec.gov/Archives/edgar/full-index/2025/QTR2/master.gz"
+    },
+    "2025q2_d.zip": {
+      "bytes": 3171828,
+      "sha256": "ea133398badf32d0abf6ecc92bdcd7db4c6daafd901f007b380dc5fccee64ff2",
+      "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2025q2_d.zip"
+    },
+    "2025q3-master.gz": {
+      "bytes": 3617071,
+      "sha256": "8e61a1b8f3ecdba7ac259d2ed989777ca3dd94dafeaebce5b97628346a3b075c",
+      "url": "https://www.sec.gov/Archives/edgar/full-index/2025/QTR3/master.gz"
+    },
+    "2025q3_d.zip": {
+      "bytes": 3358303,
+      "sha256": "18c57a72d6d19b65b51ad55a43c18bfd78aadf88643437fcfca2a279a9f0a26b",
+      "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2025q3_d.zip"
+    },
+    "2025q4-master.gz": {
+      "bytes": 3411704,
+      "sha256": "c9142c4836798f1541ddbb8bb978b6d9b054f04b7cf0612cc45dcf5a010aac95",
+      "url": "https://www.sec.gov/Archives/edgar/full-index/2025/QTR4/master.gz"
+    },
+    "2025q4_d.zip": {
+      "bytes": 3490382,
+      "sha256": "74cd9fc70ef008e5cbd27ffa7fab7c715947d8a712d3a28dcda98790248a0f29",
+      "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2025q4_d.zip"
+    },
+    "2026q1-master.gz": {
+      "bytes": 4460498,
+      "sha256": "9de63eb91c9693eb5ef06c5a8e75352a4fca4243e16a19394390582f32a2309b",
+      "url": "https://www.sec.gov/Archives/edgar/full-index/2026/QTR1/master.gz"
+    },
+    "2026q1_d.zip": {
+      "bytes": 3648126,
+      "sha256": "3d2fb8915fd6c22747b7935f05d1cc66523d2bc1134896d1f03c6f1c16fad9d8",
+      "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2026q1_d.zip"
+    },
+    "2026q2-master.gz": {
+      "bytes": 4289934,
+      "sha256": "5c282108b037e8c71632546573f2be2275a5101aa1d39e122e62cde1d501425d",
+      "url": "https://www.sec.gov/Archives/edgar/full-index/2026/QTR2/master.gz"
+    },
+    "2026q2_d.zip": {
+      "bytes": 3805493,
+      "sha256": "e7a08365a5600d1e72357687c76cda20075c00e6817008fcd9fa7064a984592a",
+      "url": "https://www.sec.gov/files/datastandardsinnovation/data/form-d-data-sets/2026q2_d.zip"
+    },
+    "2026q3-master.gz": {
+      "bytes": 3683553,
+      "sha256": "bdc1d105ff5395dd5e6bf7d1d4076117e03dfec7e02f3813afb584bab22d6790",
+      "url": "https://www.sec.gov/Archives/edgar/full-index/2026/QTR3/master.gz"
+    },
+    "2026q3_d.zip": {
+      "bytes": 3652689,
+      "sha256": "03669a23e724645a8bbcad51822cf7f4b27f91c3f2bedac9dcff3c23e68e84bf",
+      "url": "https://www.sec.gov/files/datastandardsinnovation/data/form-d-data-sets/2026q3_d.zip"
+    },
+    "2026q4-master.gz": {
+      "bytes": 2857766,
+      "sha256": "986d77861ba302086c0e356a999f999f9d9f81cd3820170a9a7151dd74cac93a",
+      "url": "https://www.sec.gov/Archives/edgar/full-index/2026/QTR4/master.gz"
+    },
+    "amazon-10k.htm": {
+      "bytes": 1968456,
+      "sha256": "b394a7af4d343f936515db0f1dff3c73abd4d075a68283bf4243d891dcd91d38",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm"
+    },
+    "anthropic-terms.html": {
+      "bytes": 213852,
+      "sha256": "057fddf6864c2eea4b95bdbe3c350dec06be84139caa3f7b666aebae98062dbf",
+      "url": "https://www.anthropic.com/legal/commercial-terms"
+    },
+    "quarter-list.html": {
+      "bytes": 123568,
+      "sha256": "95a3d704b1e07a17230c8abcfa59e871df3b8dbc2facf12e8af7aea53e6c005d",
+      "url": "https://www.sec.gov/data-research/sec-markets-data/form-d-data-sets"
+    },
+    "vehicle-formd.txt": {
+      "bytes": 7893,
+      "sha256": "60f7eafbebe6fd40a2ba4446ac3c45a5f87a38affddd73a7d7da1fb3fbfc71f6",
+      "url": "https://www.sec.gov/Archives/edgar/data/2154504/0002154504-26-000001.txt"
+    }
+  },
+  "start": "2020-01-01",
+  "through": "2026-12-10"
+}

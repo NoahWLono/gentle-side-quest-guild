@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "evaluations": [
+    {
+      "id": "v1",
+      "passes": [],
+      "packet_sha256": "73218d63b6f49c6dfadd9046683bd036c141ced5395aa50337310d470eb3d6a1",
+      "source_key_sha256": "93aac1fac5c0b5c22f6f448dff57e278386206dad65d0257546ceb07a42fdef0",
+      "sampling_sha256": "275d52fd592eada1c449f718306c309628f2e7ee85994fb9f5eeb3e1e266577c"
+    }
+  ]
+}
