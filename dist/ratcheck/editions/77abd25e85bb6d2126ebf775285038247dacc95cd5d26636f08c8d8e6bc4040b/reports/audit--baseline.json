@@ -1,0 +1,23 @@
+{
+  "by_directory": {
+    "(root)": 9,
+    "cards": 175,
+    "data": 125,
+    "expected": 98,
+    "figures": 1253,
+    "src": 72
+  },
+  "commit": "21b28d83765dc225e925a9ecd3c5376c863866f4",
+  "delimited_files": 722,
+  "files": 1732,
+  "png_headers": 134,
+  "python_modules": 260,
+  "tabular_data_rows": {
+    "data": 218038,
+    "expected": 471948,
+    "figures": 30721
+  },
+  "total_bytes": 543936550,
+  "tree": "ef7b72a491eb469eda41db548155ef1286204769",
+  "upstream_manifest_sha256": "9a6e77c7550a1f47afa9b83ddd4bc6163595297d6516d2705961fc9b3f3ccac0"
+}

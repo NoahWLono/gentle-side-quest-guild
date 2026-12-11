@@ -1,0 +1,15 @@
+# Source directory
+
+| Source | What RatCheck can verify | Coverage boundary |
+|---|---|---|
+| [FEC filings](https://www.fec.gov/data/filings/) and [OpenFEC](https://api.open.fec.gov/developers/) | Filed PAC disbursements, sampled employee receipts, filing and transaction IDs, amendment evidence. | Filing access, contribution reporting thresholds, allocated receipts, refunds and inconsistent historical employer spellings. |
+| [LDA filings](https://lda.gov/api/v1/filings/) | Exact client-name matches from 2020. Individual filing, period, issue and registrant. | Additional clients, subcontractors, renamed registrants and cross-filing totals require review. |
+| [IRS Form 990 series](https://www.irs.gov/charities-non-profits/form-990-series-downloads) | Good Ventures Foundation annual indices and cited XML paid-grant lines matching reviewed legal names. | One foundation and a limited recipient list. Fiscal periods and disclosure lags vary. |
+| [House Clerk](https://clerk.house.gov/) and [Senate](https://www.senate.gov/) | Dated membership directories and selected roll calls. | Current roster, selected historical members and available stable-ID joins. |
+| [GovInfo](https://www.govinfo.gov/) and official committees | Bill status, linked versions, roll-call questions, selected published statements and hearings. | Topic matching and nine-bill starting watchlist require ongoing coverage review. |
+| [House financial disclosures](https://disclosures-clerk.house.gov/FinancialDisclosure) | Indexed periodic transaction reports and selected source PDF lines. | Machine-readable sample. Amount ranges, joint ownership, amendments and unmatched names require separate review. |
+| Official AT Protocol, X and office websites | Public posts, reposts and receipts for source checks, selected press releases. | One Bluesky feed initially, limited X sample and archived X corpus. X full-archive requires authorized access. |
+
+The source health ledger reports the last successful or partial observation and failed attempts. A source can return a valid page while large parts of the intended population remain unobserved. [Audit](AUDIT.md) · [Congressional sources](research/congress/README.md) · [Securities sources](research/disclosures/README.md)
+
+The institutional collector also reads official Coefficient Giving disclosures, Companies House, the UK Charity Commission, and Nvidia SEC filings. It retains issuer and accession identities. The available Anthropic issuer-name results did not resolve a reliable Form D mapping. [Source inventory and search limitations](docs/institutions.md)

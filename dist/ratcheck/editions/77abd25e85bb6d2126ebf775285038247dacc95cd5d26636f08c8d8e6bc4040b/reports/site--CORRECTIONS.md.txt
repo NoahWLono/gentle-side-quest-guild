@@ -1,0 +1,5 @@
+# Public corrections log
+
+RatCheck's initial edition has no published corrections. Coverage limitations and unresolved source checks appear in the replication audit and source health view.
+
+To request a correction, open an issue on the RatCheck repository. Include the record identifier, the disputed field, and a citation to the public filing or official source. Omit private contact information. A published correction should identify the affected release, old and new values, reviewer, date and source, and link to the historical record.

@@ -783,3 +783,10 @@ summary {
   padding: 14px;
   overflow-x: auto;
 }
+
+.edition-status {
+  padding: 8px 0;
+  border-bottom: 1px solid var(--line);
+  font: 0.82rem/1.5 var(--mono);
+  color: var(--muted);
+}

@@ -1,0 +1,13 @@
+RatCheck source revision c93e20f9f2c735b1366656081b3666a10dfb733e
+Upstream baseline 21b28d83765dc225e925a9ecd3c5376c863866f4
+
+Download ratcheck-source.bundle. Fetch the upstream repository and apply this edition's commits:
+
+git clone https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts RatCheck
+cd RatCheck
+git bundle verify /absolute/path/to/ratcheck-source.bundle
+git fetch /absolute/path/to/ratcheck-source.bundle HEAD:refs/heads/ratcheck-published
+git switch ratcheck-published
+git rev-parse HEAD
+
+Compare the result to the revision above. See README.md and RATCHECK.md.

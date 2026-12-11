@@ -1,14 +1,14 @@
 {
   "by_verification": {
-    "reported": 1753
+    "reported": 1804
   },
   "collection_sources_latest_status": {
     "blocked": 2,
-    "ok": 65,
-    "partial": 6
+    "ok": 79,
+    "partial": 8
   },
   "counts": {
-    "current_records": 1753,
+    "current_records": 1804,
     "financial_records": 728,
     "unknown_amount": 0,
     "unknown_disclosure_date": 608,
@@ -46,6 +46,22 @@
     "congress-ff58982cd9e455b8": 1,
     "fec": 120,
     "fec_employee_audit": 517,
+    "fec_large_filing_audit_1561124": 3,
+    "fec_large_filing_audit_1585746": 3,
+    "fec_large_filing_audit_1613572": 3,
+    "fec_large_filing_audit_1746037": 3,
+    "fec_large_filing_audit_1751875": 2,
+    "fec_large_filing_audit_1775915": 4,
+    "fec_large_filing_audit_1829586": 3,
+    "fec_large_filing_audit_1856467": 3,
+    "fec_large_filing_audit_1902829": 3,
+    "fec_large_filing_audit_1940481": 5,
+    "fec_large_filing_audit_1941858": 3,
+    "fec_large_filing_audit_1965001": 3,
+    "fec_large_filing_audit_2003883": 3,
+    "fec_large_filing_audit_2023789": 3,
+    "fec_large_filing_audit_2026162": 5,
+    "fec_large_filing_audit_2026660": 2,
     "house-stock-disclosures": 5,
     "irs-good-ventures": 104,
     "lda-anthropic": 80,
@@ -77,14 +93,14 @@
     "sec-nvidia-0001045810-26-000021": 1,
     "sec-nvidia-0001045810-26-000036": 1
   },
-  "history_records": 1753,
+  "history_records": 1804,
   "interpretation": "Smallest SHA-256 draws per stratum under a public month seed. Byte matches, field comparisons and pending reviews have separate statuses. Coverage refers only to ingested records and checked sources.",
-  "manifest_sha256": "a497c74928a92e689a92cb296c127dff140a9d071b3f3d6ffb18bb3d72a0c7a7",
+  "manifest_sha256": "01c23f5267b617c5266c955ef67f1566573e162e507ad4491f00760eb70c673e",
   "method": "ratcheck-audit-v1",
   "period": "2026-12",
   "review_alerts": 0,
   "sample_results": {
-    "receipt_review_pending": 42
+    "receipt_review_pending": 46
   },
   "source_health": {
     "bluesky": {
@@ -321,6 +337,102 @@
       "latest_ok": null,
       "status": "partial"
     },
+    "fec_large_filing_audit_1561124": {
+      "checked_at": "2026-12-11T03:19:04.360082Z",
+      "detail": "All source bytes hashed; row-level audit dispositions available.",
+      "latest_ok": "2026-12-11T03:19:04.360082Z",
+      "status": "ok"
+    },
+    "fec_large_filing_audit_1585746": {
+      "checked_at": "2026-12-11T03:19:10.193823Z",
+      "detail": "All source bytes hashed; row-level audit dispositions available.",
+      "latest_ok": "2026-12-11T03:19:10.193823Z",
+      "status": "ok"
+    },
+    "fec_large_filing_audit_1613572": {
+      "checked_at": "2026-12-11T03:19:08.814361Z",
+      "detail": "All source bytes hashed; row-level audit dispositions available.",
+      "latest_ok": "2026-12-11T03:19:08.814361Z",
+      "status": "ok"
+    },
+    "fec_large_filing_audit_1746037": {
+      "checked_at": "2026-12-11T03:19:08.113367Z",
+      "detail": "All source bytes hashed; row-level audit dispositions available.",
+      "latest_ok": "2026-12-11T03:19:08.113367Z",
+      "status": "ok"
+    },
+    "fec_large_filing_audit_1751875": {
+      "checked_at": "2026-12-11T03:19:10.910885Z",
+      "detail": "Receipt checks through byte 11972240 of 15325384. SHA-256 applies to the retrieved range.",
+      "latest_ok": null,
+      "status": "partial"
+    },
+    "fec_large_filing_audit_1775915": {
+      "checked_at": "2026-12-11T03:19:54.701257Z",
+      "detail": "All source bytes hashed; row-level audit dispositions available.",
+      "latest_ok": "2026-12-11T03:19:54.701257Z",
+      "status": "ok"
+    },
+    "fec_large_filing_audit_1829586": {
+      "checked_at": "2026-12-11T03:18:35.161594Z",
+      "detail": "All source bytes hashed; row-level audit dispositions available.",
+      "latest_ok": "2026-12-11T03:18:35.161594Z",
+      "status": "ok"
+    },
+    "fec_large_filing_audit_1856467": {
+      "checked_at": "2026-12-11T03:19:07.765628Z",
+      "detail": "All source bytes hashed; row-level audit dispositions available.",
+      "latest_ok": "2026-12-11T03:19:07.765628Z",
+      "status": "ok"
+    },
+    "fec_large_filing_audit_1902829": {
+      "checked_at": "2026-12-11T03:19:07.364822Z",
+      "detail": "All source bytes hashed; row-level audit dispositions available.",
+      "latest_ok": "2026-12-11T03:19:07.364822Z",
+      "status": "ok"
+    },
+    "fec_large_filing_audit_1940481": {
+      "checked_at": "2026-12-11T03:19:57.614951Z",
+      "detail": "All source bytes hashed; row-level audit dispositions available.",
+      "latest_ok": "2026-12-11T03:19:57.614951Z",
+      "status": "ok"
+    },
+    "fec_large_filing_audit_1941858": {
+      "checked_at": "2026-12-11T03:18:36.092529Z",
+      "detail": "All source bytes hashed; row-level audit dispositions available.",
+      "latest_ok": "2026-12-11T03:18:36.092529Z",
+      "status": "ok"
+    },
+    "fec_large_filing_audit_1965001": {
+      "checked_at": "2026-12-11T03:19:06.559251Z",
+      "detail": "All source bytes hashed; row-level audit dispositions available.",
+      "latest_ok": "2026-12-11T03:19:06.559251Z",
+      "status": "ok"
+    },
+    "fec_large_filing_audit_2003883": {
+      "checked_at": "2026-12-11T03:19:05.546981Z",
+      "detail": "All source bytes hashed; row-level audit dispositions available.",
+      "latest_ok": "2026-12-11T03:19:05.546981Z",
+      "status": "ok"
+    },
+    "fec_large_filing_audit_2023789": {
+      "checked_at": "2026-12-11T03:19:06.967421Z",
+      "detail": "All source bytes hashed; row-level audit dispositions available.",
+      "latest_ok": "2026-12-11T03:19:06.967421Z",
+      "status": "ok"
+    },
+    "fec_large_filing_audit_2026162": {
+      "checked_at": "2026-12-11T03:19:56.362642Z",
+      "detail": "All source bytes hashed; row-level audit dispositions available.",
+      "latest_ok": "2026-12-11T03:19:56.362642Z",
+      "status": "ok"
+    },
+    "fec_large_filing_audit_2026660": {
+      "checked_at": "2026-12-11T03:19:58.122534Z",
+      "detail": "Receipt checks through byte 13281175 of 96878152. SHA-256 applies to the retrieved range.",
+      "latest_ok": null,
+      "status": "partial"
+    },
     "house-stock-disclosures": {
       "checked_at": "2026-12-11T03:06:28.000000Z",
       "detail": "Partial direct NVDA security search. Opaque scans, unresolved filings, amendments and unsampled PDFs require separate review. 43/3972 indexed reports checked.",
@@ -527,6 +639,76 @@
     }
   },
   "strata": [
+    {
+      "category": "fec_audit_complete",
+      "ecosystems": [],
+      "kind": "disclosure",
+      "population": 14,
+      "sample": [
+        {
+          "audit": {
+            "status": "receipt_review_pending"
+          },
+          "document_sha256": "f0432c052e49670b306d67d740ffb455dd00f1731f78bc6299f080ecacb5fb27",
+          "draw": "10c83aaa3e2e9fc99157b65a04914e01f29eae8a7b89e5f5e3361239b777672b",
+          "filing_id": "1746037",
+          "id": "whole_report",
+          "retrieved_at": "2026-12-11T03:19:08.113367Z",
+          "source": "fec_large_filing_audit_1746037",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/1746037.fec",
+          "verification": "reported"
+        },
+        {
+          "audit": {
+            "status": "receipt_review_pending"
+          },
+          "document_sha256": "f946238f9e1e0abbb90e0745221e70a64bd013f39f245fba6cf17941ed439370",
+          "draw": "18e9f5edcdd7b58ed938fd5c4e014a35e4ca55c957163cdcdcfc6475af86179c",
+          "filing_id": "1585746",
+          "id": "whole_report",
+          "retrieved_at": "2026-12-11T03:19:10.193823Z",
+          "source": "fec_large_filing_audit_1585746",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/1585746.fec",
+          "verification": "reported"
+        }
+      ],
+      "verification": "reported"
+    },
+    {
+      "category": "fec_audit_range",
+      "ecosystems": [],
+      "kind": "disclosure",
+      "population": 37,
+      "sample": [
+        {
+          "audit": {
+            "status": "receipt_review_pending"
+          },
+          "document_sha256": "deb63dd50da4995f74d464fe916557650dd742cd9fec2ca1e0abbb3f2c11776f",
+          "draw": "0609ac44a0b2ea8e023bce44eb733162e0072b01edba5649d72cdec8ea9e0d96",
+          "filing_id": "1561124",
+          "id": "range:7836992",
+          "retrieved_at": "2026-12-11T03:19:04.360082Z",
+          "source": "fec_large_filing_audit_1561124",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/1561124.fec",
+          "verification": "reported"
+        },
+        {
+          "audit": {
+            "status": "receipt_review_pending"
+          },
+          "document_sha256": "0129f502b6c6e0023a48c78a8a43e5da7709fb5f1c93c8d86a8f25790eb20d84",
+          "draw": "064cc9e2524b44d73c120e0c0ada0fe641115ea177730719306b4719089c5dab",
+          "filing_id": "1856467",
+          "id": "range:0",
+          "retrieved_at": "2026-12-11T03:19:07.629668Z",
+          "source": "fec_large_filing_audit_1856467",
+          "source_url": "https://docquery.fec.gov/dcdev/posted/1856467.fec",
+          "verification": "reported"
+        }
+      ],
+      "verification": "reported"
+    },
     {
       "category": "lobbying_filing",
       "ecosystems": [

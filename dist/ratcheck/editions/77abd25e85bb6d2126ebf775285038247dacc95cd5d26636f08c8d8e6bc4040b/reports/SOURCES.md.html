@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; base-uri 'none'">
+<title>Source directory · RatCheck</title><link rel="stylesheet" href="../style.css">
+<body><header><div class="wrap topline"><a class="wordmark" href="../index.html">RatCheck</a></div></header>
+<main class="wrap report"><a class="back" href="../index.html#research">← Research library</a>
+<article><h1>Source directory</h1>
+<div class="tablewrap"><table>
+<tr><th>Source</th><th>What RatCheck can verify</th><th>Coverage boundary</th></tr>
+<tr><td><a href="https://www.fec.gov/data/filings/">FEC filings</a> and <a href="https://api.open.fec.gov/developers/">OpenFEC</a></td><td>Filed PAC disbursements, sampled employee receipts, filing and transaction IDs, amendment evidence.</td><td>Filing access, contribution reporting thresholds, allocated receipts, refunds and inconsistent historical employer spellings.</td></tr>
+<tr><td><a href="https://lda.gov/api/v1/filings/">LDA filings</a></td><td>Exact client-name matches from 2020. Individual filing, period, issue and registrant.</td><td>Additional clients, subcontractors, renamed registrants and cross-filing totals require review.</td></tr>
+<tr><td><a href="https://www.irs.gov/charities-non-profits/form-990-series-downloads">IRS Form 990 series</a></td><td>Good Ventures Foundation annual indices and cited XML paid-grant lines matching reviewed legal names.</td><td>One foundation and a limited recipient list. Fiscal periods and disclosure lags vary.</td></tr>
+<tr><td><a href="https://clerk.house.gov/">House Clerk</a> and <a href="https://www.senate.gov/">Senate</a></td><td>Dated membership directories and selected roll calls.</td><td>Current roster, selected historical members and available stable-ID joins.</td></tr>
+<tr><td><a href="https://www.govinfo.gov/">GovInfo</a> and official committees</td><td>Bill status, linked versions, roll-call questions, selected published statements and hearings.</td><td>Topic matching and nine-bill starting watchlist require ongoing coverage review.</td></tr>
+<tr><td><a href="https://disclosures-clerk.house.gov/FinancialDisclosure">House financial disclosures</a></td><td>Indexed periodic transaction reports and selected source PDF lines.</td><td>Machine-readable sample. Amount ranges, joint ownership, amendments and unmatched names require separate review.</td></tr>
+<tr><td>Official AT Protocol, X and office websites</td><td>Public posts, reposts and receipts for source checks, selected press releases.</td><td>One Bluesky feed initially, limited X sample and archived X corpus. X full-archive requires authorized access.</td></tr>
+</table></div>
+<p>The source health ledger reports the last successful or partial observation and failed attempts. A source can return a valid page while large parts of the intended population remain unobserved. <a href="AUDIT.md.html">Audit</a> · <a href="research--congress--README.md.html">Congressional sources</a> · [Securities sources](research/disclosures/README.md)</p>
+<p>The institutional collector also reads official Coefficient Giving disclosures, Companies House, the UK Charity Commission, and Nvidia SEC filings. It retains issuer and accession identities. The available Anthropic issuer-name results did not resolve a reliable Form D mapping. <a href="docs--institutions.md.html">Source inventory and search limitations</a></p></article><a href="SOURCES.md.txt">Download original text</a></main></body></html>

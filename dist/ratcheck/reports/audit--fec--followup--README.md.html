@@ -1,0 +1,28 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; base-uri 'none'">
+<title>Supplemental FEC filing audit · RatCheck</title><link rel="stylesheet" href="../style.css">
+<body><header><div class="wrap topline"><a class="wordmark" href="../index.html">RatCheck</a></div></header>
+<main class="wrap report"><a class="back" href="../index.html#research">← Research library</a>
+<article><h1>Supplemental FEC filing audit, edition 1</h1>
+<p>On December 11, 2026, RatCheck completed whole-file SHA-256 checks for <strong>14 more filings</strong> spanning 234,789,719 bytes. These were previously above the first audit’s size budget. The checks locate nine more frozen employee lines and 52 more matched employee replay lines on Schedule A or Form 6. One further replay pointer lands on another schedule. The earlier audit and published historical sample retain their original versions. <a href="audit--fec--followup--edition-01.ndjson">Supplemental evidence and resumable checkpoints</a> · <a href="audit--fec--README.md.html">First audit</a></p>
+<div class="tablewrap"><table>
+<tr><th>Measure</th><th>Original audit</th><th>Added in this edition</th><th>Across both editions</th></tr>
+<tr><td>Whole electronic reports read</td><td>1,015</td><td>14</td><td>1,029</td></tr>
+<tr><td>Frozen employee gift lines located</td><td>1,246</td><td>9</td><td>1,255 of 1,317</td></tr>
+<tr><td>Frozen date, amount and filer matches</td><td>1,222</td><td>9</td><td>1,231</td></tr>
+<tr><td>Employee replay lines located on Schedule A or Form 6</td><td>2,395</td><td>52</td><td>2,447 of 4,548</td></tr>
+<tr><td>Replay date, amount and filer matches</td><td>2,376</td><td>51</td><td>2,427</td></tr>
+</table></div>
+<p>Of the 123 originally size-limited filings, 109 still require a completed whole-document audit. This includes two partially read files. Their saved ranges establish which bytes were checked. Supplemental totals use completed documents only. The overlapping upstream tables have separate denominators. Neither line matches nor filing checksums establish actual employment, the source of funds in an earmark, or the disposition of later amendments.</p>
+<p>Each completed filing has an evidence record with ID <code>whole_report</code>, source URL, full SHA-256, byte and line counts, and row dispositions. Search those records inside the NDJSON batches. A row disposition identifies the upstream table and row, FEC transaction ID, actual physical line when uniquely located, and the checks performed. Duplicated transaction IDs are flagged. An independent single-stream Python hashlib pass returned identical digests for filings 1561124, 1746037 and 1829586. <a href="https://docquery.fec.gov/dcdev/posted/1561124.fec">Example filing</a></p>
+<h2>Run or resume</h2>
+<p>Use Python 3.11+ with OpenSSL libcrypto on Linux. Weekly collection runs this adapter via the main observatory workflow. The default successful read allowance is 128 MiB per ISO week. Set the nonsecret environment variable <code>RATCHECK_FEC_AUDIT_MIB</code> or pass <code>--budget-mib</code> to override it. Replaying the portable ledger restores prior checkpoints. The adapter imports this supplemental edition idempotently before undertaking additional work.</p>
+<pre>
+python -m audit.fec.followup.run --db ./audit-work.sqlite --budget-mib 0
+python -m audit.fec.followup.run --db ./audit-work.sqlite --budget-mib 128 --week 2026-W51
+python -m ratcheck.ledger --db ./audit-work.sqlite release ./supplemental-release
+python -m unittest discover -s tests -p &#x27;test_fec_large_audit.py&#x27;
+</pre>
+<p>A network read requests at most eight MiB. Every continuation requires the same strong HTTP ETag, the expected byte interval and an identity-encoded response. The parser stops at a complete physical line. To resume a cumulative hash, the ledger stores eight OpenSSL SHA-256 chaining words at the preceding 64-byte boundary, plus numeric offsets and counts. The next request rereads the short overlap directly from the source. No pending source bytes, donor text, or partial line are persisted. An on-start test checks the platform’s OpenSSL continuation against hashlib. Changed validators and incomplete responses leave the last committed checkpoint intact. A failed or interrupted request may transfer bytes again on retry.</p>
+<p>For each range, <code>document_sha256</code> applies only to the HTTP response at the specified first and last byte. The final <code>whole_report</code> record contains the cumulative SHA-256 of the entire original FEC document. Source sizes measured from FEC headers prioritize a queue of small filings with frozen employee references before larger files. <a href="audit--fec--followup--report-sizes.json">Queue and measured sizes</a></p></article><a href="audit--fec--followup--README.md.txt">Download original text</a></main></body></html>

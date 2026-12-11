@@ -6,6 +6,7 @@ const scopes = {
   nvidia: ["Nvidia", "Political contributions and semiconductor policy"],
 };
 let data;
+let edition;
 
 function node(tag, content, className) {
   const el = document.createElement(tag);
@@ -1185,7 +1186,7 @@ function research() {
   );
   const downloads = section("Public datasets");
   downloads.append(
-    link("Download dashboard catalog (JSON) ↓", "catalog.json", "download"),
+    link("Download dashboard catalog (JSON) ↓", edition.catalogUrl, "download"),
     p(
       "The catalog includes the roster, cited records, source checks and upstream statement index.",
       "muted",
@@ -1204,6 +1205,10 @@ function research() {
     );
   else
     downloads.append(p("This build has no attached ledger release.", "empty"));
+  if (edition.archiveUrl)
+    downloads.append(
+      link("Complete archive for this edition", edition.archiveUrl, "download"),
+    );
   main.append(downloads);
 }
 function health() {
@@ -1309,13 +1314,24 @@ document.querySelector(".skip").addEventListener("click", (e) => {
   main.focus();
 });
 window.addEventListener("hashchange", render);
-fetch("catalog.json")
-  .then((r) => {
-    if (!r.ok) throw Error();
-    return r.json();
-  })
-  .then((json) => {
-    data = json;
+RatCheckEdition.load(document.documentElement.dataset.edition === "mirror")
+  .then((loaded) => {
+    edition = loaded;
+    data = edition.data;
+    if (edition.mode !== "local") {
+      const status = document.getElementById("edition-status");
+      const dates = [...data.health, ...data.coverage]
+        .map((r) => r.checked_at || r.as_of || "")
+        .filter((d) => /^\d{4}-\d{2}-\d{2}/.test(d))
+        .sort();
+      const checked = dates.at(-1);
+      status.textContent =
+        (edition.mode === "live"
+          ? "GitHub Pages edition"
+          : "Live edition unavailable. Showing the bundled edition") +
+        (checked ? " · Latest source check " + checked.slice(0, 10) : "");
+      status.hidden = false;
+    }
     render();
   })
   .catch(() => {

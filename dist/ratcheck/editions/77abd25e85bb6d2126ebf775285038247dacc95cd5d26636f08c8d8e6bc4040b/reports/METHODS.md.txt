@@ -1,0 +1,15 @@
+# RatCheck research methods
+
+A source observation has an immutable source URL, retrieval time and document digest. A record can carry a filing identity, transaction date, disclosure date, stated purpose, reported value or range, a dated relationship and source confidence. Unknown dates and amounts remain null. Queries can distinguish what happened in a period from what had been disclosed by a particular date. [Evidence contract](docs/evidence.md)
+
+For campaign finance, reconcile the committee and filing cycle, transaction ID, schedule, signed amount, memo status, conduit and any amendment or refund. The employer in an individual's filing is a self-report with a date. The frozen audited employee sample contains only positive direct receipts under restrictive inclusion rules. PAC disbursements, personal receipts, refunds and estimates of net receipts have different meanings and denominators. [Primary FEC audit](audit/fec/README.md)
+
+For lobbying, preserve the client, registrant, reporting period, filing type, issue descriptions, reported expenses and reported income. A client's expenses can include payments a retained firm reports as income. Treat registrations, amendments, subcontracting layers and quarterly reports as separate disclosures. Amounts are period estimates. Do not allocate a quarterly amount to each issue or sum across filing versions.
+
+For institutional grants, extract the paid-grant schedule of Form 990-PF, identify the filing organization by EIN and retain the ZIP member name, XML digest, row position, legal name as filed, fiscal period and stated grant purpose. A filing timestamp or fiscal end cannot establish a payment day. An intermediary can receive funds for a program without being the final grantee. For unrestricted grants, preserve the institution as the endpoint. Resolve successive amended returns before estimating totals.
+
+For policy activity, retain bill versions, action and roll identifiers and the specific question voted on. Public statements carry a speaker role and quotation/repost provenance. Analyze the target separately from sentiment and the position on a provision separately from the position on a whole bill. Topic filters generate candidates requiring review. [Congressional coverage](research/congress/README.md) · [Classification protocol](audit/social/classification.md)
+
+For longitudinal statistics, publish the time unit, population, denominator, exposure window, historical controls, missingness and estimating method. Inspect pre-trends, selection and negative controls before interpretation. Review only complete, receipt-linked panels. Every interval, null result, omitted test and post-registration change belongs in the release. [Panel methods](research/PANEL.md) · [Prospective register](HYPOTHESES.md)
+
+The original study's methods are preserved independently. [Original methods](UPSTREAM-METHODS.md) · [Independent replication](AUDIT.md)

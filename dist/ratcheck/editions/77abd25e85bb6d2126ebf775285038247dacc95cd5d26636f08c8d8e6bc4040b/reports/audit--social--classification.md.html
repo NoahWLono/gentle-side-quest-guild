@@ -1,0 +1,26 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; base-uri 'none'">
+<title>Blinded classification protocol · RatCheck</title><link rel="stylesheet" href="../style.css">
+<body><header><div class="wrap topline"><a class="wordmark" href="../index.html">RatCheck</a></div></header>
+<main class="wrap report"><a class="back" href="../index.html#research">← Research library</a>
+<article><h1>Blind annotation and evaluation</h1>
+<p>Build a packet from the verified release&#x27;s current statement records. A new private study directory holds the source-to-PID map and a separate reader directory. Copy only <code>reader/packet.json</code> into two fresh isolated workspaces. The packer retains source text, quoted text, statement kind and an opaque random ID. The packet contains the full instructions and versioned policy vocabulary. Metadata about authorship, money and source organizations is withheld. A conservative financial-language filter holds rows for review in the private key. Indirect financial references and identifying words inside statements require a human blinding check before assignment.</p>
+<pre>
+python -m ratcheck.classification pack release/data.ndjson study
+</pre>
+<p>Readers see the same packet independently. For local AI passes, use two already installed, versioned Ollama models in workspaces with no finance records or access to another reader&#x27;s files. Supply the exact installed model digest for each pass. The runner sends a fresh conversation per item to the loopback runtime, with tools disabled. It never downloads models or calls a billing endpoint. The worker saves each validated result before continuing. An incompatible response halts the pass for review.</p>
+<pre>
+python -m ratcheck.local_reader packet.json runs/a --reader A --model &quot;$MODEL_A&quot; --digest &quot;$DIGEST_A&quot; --seed 1101
+python -m ratcheck.local_reader packet.json runs/b --reader B --model &quot;$MODEL_B&quot; --digest &quot;$DIGEST_B&quot; --seed 2213
+python -m ratcheck.classification compare packet.json runs/a/pass.json runs/b/pass.json
+</pre>
+<p>For external readers, record one JSON object per input PID in UTF-8 NDJSON. All label names, vocabulary and output constraints are in the packet prompt. Run <code>seal</code> with reader identity or pseudonym, exact model version or adjudication protocol version, actual completion time and reader kind. Preserve the sealed files and packet with a versioned data release. Changed inputs, prompts, models or adjudications get a new study/run directory. Categorical disagreements stay visible.</p>
+<pre>
+python -m ratcheck.classification seal packet.json human.ndjson runs/human.json --reader H1 --kind human --version manual-v1 --finished-at &quot;$COMPLETED_AT&quot;
+python -m ratcheck.classification compare packet.json runs/a/pass.json runs/human.json --human-reference
+</pre>
+<p>For the evaluation set, draw records independently of financial exposure and include replies, quotes, pure reposts and poorly represented topics. Retain each annotator&#x27;s first pass and any adjudicated reference separately. Require exact supporting spans, explicit policy scope, separate organization/official fields and separate target and judgment labels. A pure repost carries no author position in the new codebook. Run a second blind read for repeatability. Compare outputs with exact agreement and unweighted Cohen&#x27;s kappa, using complete sets for multi-label agreement. Human-reference comparisons also report per-class precision, recall and their support. Empty denominators serialize as null. Report the sampling frame, per-stratum counts, abstentions and uncertainty alongside each metric.</p>
+<p>The pilot exposes a repeatable evaluation interface. An independent human reference corpus is still pending. No new human annotations or classification accuracy estimates have been claimed.</p>
+<p>The initial [three-record pilot packet](pilot/packet.json) and [source index](pilot/key.json) exercise the new schema. Only the packet belongs in a reader&#x27;s workspace. This convenience sample is too small for estimating classifier validity across platforms or policy domains.</p>
+<p>On December 11, 2026, two separately started GPT-6 readers classified the pilot packet with no prior project conversation or access to financial data. The service did not expose the exact model build. The sealed passes agree on all eight categorical fields for these three records. These are same-family reader agreements on selected items. Human reference labels, per-class precision and recall remain outstanding. [Pass A](pilot/pass-a.json) · [Pass B](pilot/pass-b.json) · [Field agreement](pilot/agreement.json)</p></article><a href="audit--social--classification.md.txt">Download original text</a></main></body></html>
